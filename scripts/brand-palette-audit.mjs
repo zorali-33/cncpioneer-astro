@@ -5,6 +5,7 @@ import * as css from 'css-tree';
 import {parse,walkSync,ELEMENT_NODE,TEXT_NODE} from 'ultrahtml';
 import {decodeHTML} from 'entities';
 import {palette,readColor} from '../src/brand-palette.mjs';
+import {isGoogleVerificationDocument} from './google-verification-document.mjs';
 const build=path.resolve(process.argv[2]||'dist'), reportFile=path.resolve(process.argv[3]||'seo-migration/reports/brand-palette.json');
 const allowed=new Set(Object.values(palette).map(c=>c.toLowerCase()));
 const issues=[],cssFiles=new Set();let pageCount=0,inlineCount=0,values=0;
@@ -42,7 +43,9 @@ function addCss(href,from){
   checkCss(fs.readFileSync(file,'utf8'),file);
 }
 for(const file of files(build).filter(f=>f.endsWith('.html'))){
-  pageCount++; const html=fs.readFileSync(file,'utf8');
+  const html=fs.readFileSync(file,'utf8');
+  if(isGoogleVerificationDocument(path.relative(build,file),html))continue;
+  pageCount++;
   if((html.match(/id="cncpioneer-brand-theme"/g)||[]).length!==1)issues.push({file,error:'Expected exactly one shared theme'});
   walkSync(parse(html),n=>{
     if(n.type!==ELEMENT_NODE)return;

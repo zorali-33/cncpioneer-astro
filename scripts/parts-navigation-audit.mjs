@@ -7,12 +7,15 @@ import {partCategoryHref} from '../src/data/partTaxonomy.mjs';
 import {equipmentDocuments} from '../src/data/equipmentDocument.mjs';
 import {industryNavigation} from '../src/data/industryNavigation.mjs';
 import {createHash} from 'node:crypto';
+import {isGoogleVerificationDocument} from './google-verification-document.mjs';
 const build=path.resolve(process.argv[2]||'dist'),output=path.resolve(process.argv[3]||'seo-migration/reports/parts-navigation.json');
 const errors=[];let pages=0;
 function files(dir){return fs.readdirSync(dir,{withFileTypes:true}).flatMap(e=>e.isDirectory()?files(path.join(dir,e.name)):[path.join(dir,e.name)]);}
 function text(n){return decodeHTML(n.value||(n.children||[]).map(text).join('')).replace(/\s+/g,' ').trim();}
 for(const file of files(build).filter(f=>f.endsWith('.html'))){
-  pages++;const navs=[];walkSync(parse(fs.readFileSync(file,'utf8')),n=>{if(n.type===ELEMENT_NODE&&n.name==='nav'&&/(?:^|\s)primary-nav(?:\s|$)/.test(n.attributes.class||''))navs.push(n);});
+  const html=fs.readFileSync(file,'utf8');
+  if(isGoogleVerificationDocument(path.relative(build,file),html))continue;
+  pages++;const navs=[];walkSync(parse(html),n=>{if(n.type===ELEMENT_NODE&&n.name==='nav'&&/(?:^|\s)primary-nav(?:\s|$)/.test(n.attributes.class||''))navs.push(n);});
   if(navs.length!==1){errors.push({file,issue:'Expected one primary navigation',count:navs.length});continue;}
   const links=[];walkSync(navs[0],n=>{if(n.name==='a')links.push({href:decodeHTML(n.attributes.href||''),text:text(n)});});
   const resourcesButtons=[];

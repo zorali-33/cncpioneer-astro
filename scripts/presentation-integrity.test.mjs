@@ -5,6 +5,17 @@ import path from 'node:path';
 import {parse, walkSync, ELEMENT_NODE} from 'ultrahtml';
 import {addArchiveContentTarget, repairBlogLinkIds, repairBlogMedia} from '../src/blog-link-repairs.mjs';
 import {applyImageDimensions} from '../src/image-layout.mjs';
+import {isGoogleVerificationDocument} from './google-verification-document.mjs';
+
+test('only root Google verification documents with matching tokens skip UI audits',()=>{
+  const filename='googlefe16edad33a2c540.html';
+  const token='google-site-verification: '+filename;
+  assert.equal(isGoogleVerificationDocument(filename,token+'\n'),true);
+  assert.equal(isGoogleVerificationDocument(filename,'<html>'+token+'</html>'),false);
+  assert.equal(isGoogleVerificationDocument(filename,'google-site-verification: google0000000000000000.html'),false);
+  assert.equal(isGoogleVerificationDocument('blog/'+filename,token),false);
+  assert.equal(isGoogleVerificationDocument('index.html',token),false);
+});
 
 test('archive content is a single main landmark and retains the real footer',()=>{
   const original='<html><body><header>Menu</header><footer data-elementor-type="archive" class="elementor-location-archive"><div>Cards</div></footer><footer data-elementor-type="footer">Contact</footer></body></html>';

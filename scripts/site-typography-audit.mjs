@@ -4,6 +4,7 @@ import postcss from 'postcss';
 import {parse,walkSync,ELEMENT_NODE,TEXT_NODE} from 'ultrahtml';
 import {decodeHTML} from 'entities';
 import {siteFontUrl,headingFontUrl,siteFonts,headingType} from '../src/site-typography.mjs';
+import {isGoogleVerificationDocument} from './google-verification-document.mjs';
 const build=path.resolve(process.argv[2]||'dist'),output=path.resolve(process.argv[3]||'seo-migration/reports/site-typography.json');
 const errors=[],stylesheets=new Set(),fontFaces=[];let pages=0,declarations=0,headingDeclarations=0;
 const foreignFont=/fonts\.(?:googleapis|gstatic)\.com|Poppins|Montserrat|Archivo|Merriweather|Roboto/i;
@@ -36,8 +37,10 @@ function stylesheet(href){
   const file=path.join(build,href.split('?')[0]);if(stylesheets.has(file))return;stylesheets.add(file);checkCss(fs.readFileSync(file,'utf8'),file);
 }
 for(const file of files(build).filter(f=>f.endsWith('.html'))){
+  const html=fs.readFileSync(file,'utf8');
+  if(isGoogleVerificationDocument(path.relative(build,file),html))continue;
   pages++;let preload=0,theme=0;
-  walkSync(parse(fs.readFileSync(file,'utf8')),n=>{
+  walkSync(parse(html),n=>{
     if(n.type!==ELEMENT_NODE)return;
     if(n.name==='link'){
       const href=decodeHTML(n.attributes.href||'');
