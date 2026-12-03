@@ -228,7 +228,7 @@ export const blogContextLinks = {
         "after": "<p>While both <a href=\"/blog/chamfer-cnc-machining\">chamfers</a> and fillets break sharp edges, they differ in geometry and purpose.</p>"
       }
     ],
-    "appendHtml": "<p>For parts with turned interfaces and milled internal corners, review our <a href=\"/services/cnc-turning-and-milling\">CNC turning and milling service</a> with the part drawing, material, quantity, and inspection requirements.</p>",
+    "appendHtml": "<p>For plates or brackets with open pockets, the internal radius and pocket depth help determine which cutters will fit. See <a href=\"/services/3-axis-cnc-machining\">three-axis milling for pockets and profiles</a> for part examples. For cylindrical parts that also have milled features, review <a href=\"/services/cnc-turning-and-milling\">CNC turning and milling</a>.</p>",
     "insertionBefore": "<h2 class=\"wp-block-heading\" id=\"section-10-conclusion\">Conclusion</h2>"
   },
   "chamfer-cnc-machining": {
@@ -304,8 +304,8 @@ export const blogContextLinks = {
         "after": "<p>At CNC Pioneer, we are a professional precision machining company headquartered in Shenzhen, China, specializing in <a class=\"blog-post-link\" href=\"/services/cnc-turning-and-milling\" target=\"_blank\" rel=\"noreferrer noopener\">CNC turning and milling</a>, <a class=\"blog-post-link\" href=\"/services/swiss-machining\" id=\"/services/swiss-machining\">Swiss-type machining</a>, and rapid prototyping services. With ISO 9001 and AS9100D certifications, we operate state-of-the-art 3–5 axis machining centers from DMG MORI, Mazak, Haas, and other leading brands, supported by advanced CMM inspection, real-time monitoring, and full traceability. We serve global clients in aerospace, defense, <a href=\"/industries/medical\">medical devices</a>, automotive &amp; EV, consumer electronics, semiconductor, oil &amp; gas, and more, delivering prototypes in as little as 3 days and cost-effective production runs with secure IP protection and seamless international logistics.</p>"
       }
     ],
-    "appendHtml": "",
-    "insertionBefore": null
+    "appendHtml": "<p>For prismatic parts with accessible flat faces, slots and pockets, see our <a href=\"/services/3-axis-cnc-machining\">three-axis CNC milling service</a>. The part examples show how tool access and the number of setups affect the route.</p>",
+    "insertionBefore": "<h2 class=\"wp-block-heading\" id=\"section-5-types-of-cnc-milling-machines\">Types of CNC Milling Machines</h2>"
   },
   "precision-cnc-turning": {
     "changes": [
@@ -328,7 +328,7 @@ export const blogContextLinks = {
   },
   "cnc-drilling": {
     "changes": [],
-    "appendHtml": "<p>For turned parts with axial or cross-drilled holes, review our <a href=\"/services/cnc-turning-and-milling\">CNC turning and milling service</a> with the part drawing, material, quantity, and inspection requirements.</p><p>For a component example, review the drawing requirements for <a href=\"/custom-cnc-parts/flanges\">machined flanges with hole patterns</a>.</p><p>For the related process and design context, see the <a href=\"/blog/cnc-boring\">boring versus drilling guide</a>.</p>",
+    "appendHtml": "<p>On a fixture plate, drill and mill accessible features from the same setup when the drawing permits it. For examples of this work, see <a href=\"/services/3-axis-cnc-machining\">three-axis machining for hole patterns and pockets</a>. For turned parts with axial or cross-drilled holes, review <a href=\"/services/cnc-turning-and-milling\">CNC turning and milling</a>.</p><p>See <a href=\"/custom-cnc-parts/flanges\">machined flanges with hole patterns</a> for a component drawing example, and the <a href=\"/blog/cnc-boring\">boring versus drilling guide</a> for finished-bore considerations.</p>",
     "insertionBefore": "<h2 class=\"wp-block-heading\" id=\"section-11-conclusion\">Conclusion</h2>"
   },
   "inconel-vs-monel": {

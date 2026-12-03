@@ -2,7 +2,7 @@
 export const spmBlogPost = {
   "slug": "spm-machined-vs-bought-parts",
   "title": "Special Purpose Machines (SPM): What Parts Are Machined vs Bought",
-  "seoTitle": "SPM Parts: What Is Machined vs Bought in a Special Purpose Machine",
+  "seoTitle": "SPM Parts: What Is Machined vs Bought",
   "description": "Which parts of a special purpose machine are bought from catalogues, which are machined to drawing, and how machine builders decide between the two.",
   "published": "2026-11-05T09:00:00+08:00",
   "modifiedTime": "2026-11-18T00:00:00+08:00",

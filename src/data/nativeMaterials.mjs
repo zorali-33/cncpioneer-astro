@@ -111,7 +111,7 @@ export const nativeMaterials = [
     "hero": {
       "title": "ABS CNC Machining Service",
       "image": "/wp-content/uploads/2026/01/abs-cnc-machining-service-banner.jpg",
-      "description": "Get instant quotes for custom CNC machined ABS parts. Rapid prototyping and production with fast times. ISO 9001:2015, ISO 13485, and AS9100D certified for superior quality and reliability."
+      "description": "Request a quote for custom CNC machined ABS parts. Rapid prototyping and production with fast times. ISO 9001:2015, ISO 13485, and AS9100D certified for superior quality and reliability."
     },
     "material": {
       "heading": "Why Choose ABS for Precision Machining Parts?",
@@ -153,7 +153,7 @@ export const nativeMaterials = [
       },
       {
         "question": "What are the minimum and maximum sizes for cutting ABS?",
-        "answer": "When ordering ABS plastic through us, keep the following size limits in mind: For instant quotes, the smallest supported part size is 1\" × 2\" , and the largest is 30\" × 44\" . For larger projects, you can request a custom quote for parts up to 30\" × 47\" ."
+        "answer": "Send the ABS part drawing with the overall dimensions, stock thickness and required tolerances so we can confirm the machining envelope and setup."
       }
     ]
   },
@@ -168,7 +168,7 @@ export const nativeMaterials = [
     "hero": {
       "title": "Acrylic CNC Machining Service",
       "image": "/wp-content/uploads/2026/02/acrylic-cnc-machining-service.jpg",
-      "description": "Get instant quotes for custom CNC machined Acrylic parts. Ultra-precision prototyping and full production with exceptionally fast turnaround times. ISO 9001:2015 certified job shop delivering complex, high-clarity components with proven optical quality and in-house expertise."
+      "description": "Request a quote for custom CNC machined Acrylic parts. Ultra-precision prototyping and full production with exceptionally fast turnaround times. ISO 9001:2015 certified job shop delivering complex, high-clarity components with proven optical quality and in-house expertise."
     },
     "material": {
       "heading": "Why Choose Acrylic for Precision Machining Parts?",
@@ -229,7 +229,7 @@ export const nativeMaterials = [
     "hero": {
       "title": "Alloy Steel CNC Machining Service",
       "image": "/wp-content/uploads/2026/01/alloy-steel-cnc-machining-service-banner.jpg",
-      "description": "Get instant quotes for custom CNC machined alloy steel parts. Rapid prototyping and full production with lightning-fast lead times. ISO 9001:2015, ISO 13485, and AS9100D certified for exceptional quality and dependability."
+      "description": "Request a quote for custom CNC machined alloy steel parts. Rapid prototyping and full production with lightning-fast lead times. ISO 9001:2015, ISO 13485, and AS9100D certified for exceptional quality and dependability."
     },
     "material": {
       "heading": "Why Choose Alloy Steel for Precision Machining Parts?",
@@ -655,7 +655,7 @@ export const nativeMaterials = [
     "hero": {
       "title": "Carbon Steel CNC Machining Service",
       "image": "/wp-content/uploads/2026/01/carbon-steel-cnc-machining-service-banner.jpg",
-      "description": "Get instant quotes for custom CNC machined carbon steel parts. Ultra-precision prototyping and full production with exceptionally fast turnaround times. ISO 9001:2015 certified job shop delivering complex, high-accuracy components with proven reliability and in-house expertise."
+      "description": "Request a quote for custom CNC machined carbon steel parts. Ultra-precision prototyping and full production with exceptionally fast turnaround times. ISO 9001:2015 certified job shop delivering complex, high-accuracy components with proven reliability and in-house expertise."
     },
     "material": {
       "heading": "Why Choose Carbon Steel for Precision Machining Parts?",
@@ -777,7 +777,7 @@ export const nativeMaterials = [
     "hero": {
       "title": "HDPE CNC Machining Service",
       "image": "/wp-content/uploads/2026/02/hdpe-cnc-machining-service.jpg",
-      "description": "Get instant quotes for custom CNC machined HDPE parts. Ultra-precision prototyping and full production with exceptionally fast turnaround times. ISO 9001:2015 certified job shop delivering complex, wear-resistant components with proven chemical resistance and in-house expertise."
+      "description": "Request a quote for custom CNC machined HDPE parts. Ultra-precision prototyping and full production with exceptionally fast turnaround times. ISO 9001:2015 certified job shop delivering complex, wear-resistant components with proven chemical resistance and in-house expertise."
     },
     "material": {
       "heading": "Why Choose HDPE for Precision Machining Parts?",
@@ -1627,7 +1627,7 @@ export const nativeMaterials = [
     "hero": {
       "title": "Nylon CNC Machining Service",
       "image": "/wp-content/uploads/2026/01/nylon-cnc-machining-service-banner.jpg",
-      "description": "Get instant quotes for custom CNC machined Nylon parts. High-precision prototyping and full production with remarkably quick turnaround times. ISO 9001:2015 certified job shop delivering tough, low-friction components with proven durability and in-house expertise."
+      "description": "Request a quote for custom CNC machined Nylon parts. High-precision prototyping and full production with remarkably quick turnaround times. ISO 9001:2015 certified job shop delivering tough, low-friction components with proven durability and in-house expertise."
     },
     "material": {
       "heading": "Why Choose Nylon for Precision Machining Parts?",
@@ -1688,7 +1688,7 @@ export const nativeMaterials = [
     "hero": {
       "title": "Peek CNC Machining Service",
       "image": "/wp-content/uploads/2026/01/peek-cnc-machining-service-banner.jpg",
-      "description": "Get instant quotes for custom CNC machined PEEK parts. Ultra-precision prototyping and full production with exceptionally fast turnaround times. ISO 9001:2015 certified job shop delivering complex, high-performance components with proven reliability and in-house expertise."
+      "description": "Request a quote for custom CNC machined PEEK parts. Ultra-precision prototyping and full production with exceptionally fast turnaround times. ISO 9001:2015 certified job shop delivering complex, high-performance components with proven reliability and in-house expertise."
     },
     "material": {
       "heading": "Why Choose Peek for Precision Machining Parts?",
@@ -1857,7 +1857,7 @@ export const nativeMaterials = [
     "hero": {
       "title": "Polycarbonate CNC Machining Service",
       "image": "/wp-content/uploads/2026/02/polycarbonate-cnc-machining-service.jpg",
-      "description": "Get instant quotes for custom CNC machined Polycarbonate parts. Ultra-precision prototyping and full production with exceptionally fast turnaround times. ISO 9001:2015 certified job shop delivering complex, high-clarity components with proven impact resistance and in-house expertise."
+      "description": "Request a quote for custom CNC machined Polycarbonate parts. Ultra-precision prototyping and full production with exceptionally fast turnaround times. ISO 9001:2015 certified job shop delivering complex, high-clarity components with proven impact resistance and in-house expertise."
     },
     "material": {
       "heading": "Why Choose Polycarbonate for Precision Machining Parts?",
@@ -1918,7 +1918,7 @@ export const nativeMaterials = [
     "hero": {
       "title": "Polypropylene CNC Machining Service",
       "image": "/wp-content/uploads/2026/02/polypropylene-cnc-machining-service-1.jpg",
-      "description": "Get instant quotes for custom CNC machined Polypropylene parts. High-accuracy prototyping and volume production with remarkably quick lead times. ISO 9001:2015 certified facility providing intricate, lightweight components with dependable quality and dedicated in-house know-how."
+      "description": "Request a quote for custom CNC machined Polypropylene parts. High-accuracy prototyping and volume production with remarkably quick lead times. ISO 9001:2015 certified facility providing intricate, lightweight components with dependable quality and dedicated in-house know-how."
     },
     "material": {
       "heading": "Why Choose Polypropylene for Precision Machining Parts?",
@@ -1979,7 +1979,7 @@ export const nativeMaterials = [
     "hero": {
       "title": "POM CNC Machining Service",
       "image": "/wp-content/uploads/2026/01/pom-cnc-machining-service-banner.jpg",
-      "description": "Get instant quotes for custom CNC machined POM parts. High-precision prototyping and full production with exceptionally fast lead times. ISO 9001:2015 certified facility providing strong, wear-resistant components with excellent dimensional stability and dedicated in-house engineering support."
+      "description": "Request a quote for custom CNC machined POM parts. High-precision prototyping and full production with exceptionally fast lead times. ISO 9001:2015 certified facility providing strong, wear-resistant components with excellent dimensional stability and dedicated in-house engineering support."
     },
     "material": {
       "heading": "Why Choose POM for Precision Machining Parts?",
@@ -2040,7 +2040,7 @@ export const nativeMaterials = [
     "hero": {
       "title": "PTFE CNC Machining Service",
       "image": "/wp-content/uploads/2026/01/ptfe-cnc-machining-service-banner.jpg",
-      "description": "Get instant quotes for custom CNC machined PTFE parts. High-precision prototyping and full production with exceptionally fast lead times. ISO 9001:2015 certified facility providing low-friction, chemically inert components with outstanding thermal stability and dedicated in-house engineering support."
+      "description": "Request a quote for custom CNC machined PTFE parts. High-precision prototyping and full production with exceptionally fast lead times. ISO 9001:2015 certified facility providing low-friction, chemically inert components with outstanding thermal stability and dedicated in-house engineering support."
     },
     "material": {
       "heading": "Why Choose PTFE for Precision Machining Parts?",
@@ -2366,7 +2366,7 @@ export const nativeMaterials = [
     "hero": {
       "title": "Ultem CNC Machining Service",
       "image": "/wp-content/uploads/2026/01/ultem-cnc-machining-service-banner.jpg",
-      "description": "Get instant quotes for custom CNC machined Ultem parts. High-precision prototyping and full production with exceptionally fast lead times. ISO 9001:2015 certified facility providing high-strength, heat-resistant components with superior dielectric properties and dedicated in-house engineering support."
+      "description": "Request a quote for custom CNC machined Ultem parts. High-precision prototyping and full production with exceptionally fast lead times. ISO 9001:2015 certified facility providing high-strength, heat-resistant components with superior dielectric properties and dedicated in-house engineering support."
     },
     "material": {
       "heading": "Why Choose Ultem for Precision Machining Parts?",

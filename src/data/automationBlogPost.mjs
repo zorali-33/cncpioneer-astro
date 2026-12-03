@@ -2,6 +2,7 @@
 export const automationBlogPost = {
   "slug": "what-is-automation-equipment",
   "title": "What Is Automation Equipment? Types, Components and Examples",
+  "seoTitle": "What Is Automation Equipment? Types & Examples",
   "description": "What automation equipment is, how fixed, programmable and flexible automation differ, what sits inside a machine, and how custom equipment is built.",
   "published": "2026-11-05T09:00:00+08:00",
   "modifiedTime": "2026-11-06T09:00:00+08:00",
