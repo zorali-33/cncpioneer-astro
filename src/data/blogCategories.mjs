@@ -7,6 +7,7 @@ export const blogCategories = [
     "title": "CNC Machining Processes & Comparisons",
     "href": "/blog/category/machining-processes",
     "articleSlugs": [
+      "3-axis-vs-5-axis-cnc-machining",
       "cnc-milling-machine-parts",
       "slot-milling",
       "thread-milling-vs-tapping",
@@ -64,6 +65,7 @@ export const blogCategories = [
     "title": "CNC Part Design & Quality Guides",
     "href": "/blog/category/design-quality",
     "articleSlugs": [
+      "3-axis-cnc-machining-design-guide",
       "cnc-locating-pins",
       "precision-cnc-milling-parts",
       "cnc-precision-parts",
@@ -100,6 +102,7 @@ export const blogCategories = [
     "title": "CNC Machining Industry Applications",
     "href": "/blog/category/industry-applications",
     "articleSlugs": [
+      "parts-suitable-for-3-axis-cnc-machining",
       "spm-machined-vs-bought-parts",
       "what-is-automation-equipment",
       "robot-hands",

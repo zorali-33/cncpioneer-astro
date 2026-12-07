@@ -20,6 +20,12 @@ export const ryanAuthorBio = "Ryan Wang is the CNC Machining Expert at Cncpionee
 const siteUrl = "https://www.cncpioneer.com";
 
 const blogAuthors = {
+  'cncpioneer-editorial': {
+    name: 'CNCPioneer Editorial Team',
+    href: '/about-us',
+    schemaType: 'Organization',
+    bio: 'The CNCPioneer editorial team writes about machining processes, part design and sourcing.',
+  },
   zora: {
     name: 'Zora',
     bio: 'Zora writes about automation equipment, machine components and custom automation projects.',
@@ -39,7 +45,7 @@ const blogAuthors = {
 export function getBlogAuthor(slug) {
   const author = blogAuthors[slug];
   if (!author) throw new Error(`Unknown native blog author: ${slug}`);
-  return { ...author, href: `/author/${slug}` };
+  return { href: `/author/${slug}`, ...author };
 }
 
 export function getNativeBlogRoutes(pages) {

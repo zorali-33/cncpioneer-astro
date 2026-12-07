@@ -7,8 +7,10 @@ export const jsonLd = (value) => JSON.stringify(value).replaceAll('<', '\\u003c'
 export function createArticleSchema(article, author, contributors = []) {
   const canonical = canonicalPageUrl(article.canonical);
   const category=blogCategoryFor(new URL(canonical).pathname.split('/').pop());
-  const person = (value) => ({
-    '@type': 'Person', '@id': canonicalPageUrl(value.href) + '#person',
+  const contributor = (value) => ({
+    ...(value.schemaType === 'Organization'
+      ? { '@type': 'Organization', '@id': canonicalPageUrl(value.href) + '#editorial-team' }
+      : { '@type': 'Person', '@id': canonicalPageUrl(value.href) + '#person' }),
     name: value.name, url: canonicalPageUrl(value.href),
   });
   return {
@@ -20,8 +22,8 @@ export function createArticleSchema(article, author, contributors = []) {
     ...(article.image ? { image: [absoluteAssetUrl(article.image)] } : {}),
     ...(article.publishedTime ? { datePublished: article.publishedTime } : {}),
     dateModified: getPageModifiedTime(canonical, article.modifiedTime, article.publishedTime),
-    author: person(author),
-    ...(contributors.length ? { contributor: contributors.map(person) } : {}),
+    author: contributor(author),
+    ...(contributors.length ? { contributor: contributors.map(contributor) } : {}),
     publisher: { '@type': 'Organization', '@id': SITE_URL + '/#organization', name: 'CNCPioneer', url: SITE_URL + '/' },
     inLanguage: 'en-US',
   };

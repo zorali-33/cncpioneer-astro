@@ -1,6 +1,21 @@
 // Reviewed after the 12-group consolidation on 2026-10-16.
 // Each active article has three distinct canonical related posts.
 export const curatedRelatedPosts = {
+  '3-axis-vs-5-axis-cnc-machining': [
+    ['3-axis-cnc-machining-design-guide', 'Review tool access and datum references before choosing a route.'],
+    ['parts-suitable-for-3-axis-cnc-machining', 'See plates, brackets, fixtures and open frame examples.'],
+    ['cnc-machining-costs', 'Compare the costs of machining, finishing and inspection.'],
+  ],
+  '3-axis-cnc-machining-design-guide': [
+    ['3-axis-vs-5-axis-cnc-machining', 'Compare fixed and indexed setups for features on multiple faces.'],
+    ['parts-suitable-for-3-axis-cnc-machining', 'Apply the drawing checks to common milled parts.'],
+    ['cnc-machining-fillets', 'Review corner radius requirements in more detail.'],
+  ],
+  'parts-suitable-for-3-axis-cnc-machining': [
+    ['3-axis-cnc-machining-design-guide', 'Prepare drawings for milled plates and fixtures.'],
+    ['3-axis-vs-5-axis-cnc-machining', 'Choose a route when access or clamping changes.'],
+    ['cnc-locating-pins', 'Choose locating features for fixture plates and nests.'],
+  ],
   'automation-parts-supplied-inspected-as-sets': [
     ['automation-parts-one-supplier-or-several', 'Allocate the remaining BOM lines between suppliers.'],
     ['cnc-machining-quality-testing', 'Define inspection methods and reports for machined parts.'],
