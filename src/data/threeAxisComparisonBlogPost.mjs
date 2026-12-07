@@ -32,7 +32,7 @@ export const threeAxisComparisonBlogPost = {
 <h2 id="drawing-first">Read the drawing in setup order</h2>
 <p>Pick up the drawing at the assembly interface. Mark the face that seats against the mating part, the features that establish location and the dimensions that have to agree across faces. Then group the machining features by the directions from which a tool can reach them. A hole with an ordinary diameter becomes a routing decision when its axis is angled relative to the face you clamp and locate on.</p>
 <h3>A plate with a pocket, two dowel holes and holes on the back</h3>
-<p>Machine the pocket, locating holes and their common reference features together where the setup allows it. Flip the plate and locate from machined references for the underside. An extra clamping can be inexpensive if the back only needs clearance holes or a light face cut. When a back-side hole must line up with the front dowel pattern, ask how the shop will locate the plate after the flip. Start with a <a href="/services/3-axis-cnc-machining">3-axis milling review</a>.</p>
+<p>With <a href="/services/3-axis-cnc-machining">3-axis milling</a>, the pocket and dowel holes can often be cut from above before the plate is flipped. An extra clamping can be inexpensive if the back only needs clearance holes or a light face cut. When a back-side hole must line up with the front dowel pattern, use machined references to locate the plate after the flip.</p>
 <figure>
   <img src="/assets/images/three-axis-guides/axis-comparison-vertical-setup.webp" width="1200" height="800" alt="Vertical spindle above an upward-facing aluminum pocket in a milling vise" loading="lazy" decoding="async">
   <figcaption>A vertical setup gives direct access to the pocket from above. AI-generated illustration.</figcaption>
@@ -44,7 +44,7 @@ export const threeAxisComparisonBlogPost = {
   <figcaption>Rotary workholding can reorient a part between cuts. AI-generated illustration.</figcaption>
 </figure>
 <h3>A contour that crowds the cutter holder</h3>
-<p>Imagine a sculpted pocket clear at the opening but tight below a shoulder. Several indexed positions might cover the exposed areas. If they leave unreachable sections or awkward blend lines across a functional surface, a changing tool angle may help. Check whether a shorter cutter can reach the surface with the proposed orientation and how the surface will be inspected. Take those features to the <a href="/services/5-axis-cnc-machining">five-axis machining team</a> for a route review.</p>
+<p>Imagine a sculpted pocket clear at the opening but tight below a shoulder. Several indexed positions might cover the exposed areas. If they leave unreachable sections or awkward blend lines across a functional surface, <a href="/services/5-axis-cnc-machining">simultaneous five-axis milling</a> may let the tool change angle through the cut. Check whether the proposed orientation gives a shorter cutter enough clearance and how the finished surface will be inspected.</p>
 <h2 id="compare-quotes">Compare total cost at your actual quantity</h2>
 <p>The machine rate is one line in the calculation. Programming, fixtures, handling, inspection and secondary operations can change which quote is better. A simple way to compare routes is to add the one-time programming, setup and fixture charges to the per-part machining, finishing and inspection costs at the same order quantity.</p>
 <p>Suppose an indexed route has an extra $180 in one-time charges but saves $6 per accepted part. Under those assumptions the routes tie at 30 pieces. Below 30, the lower setup charge wins. Above 30, the per-part saving takes over. These are illustrative numbers. Ask whether fixture charges recur on the next order and whether the quoted inspection is included in both routes before comparing the totals.</p>
@@ -54,6 +54,6 @@ export const threeAxisComparisonBlogPost = {
   <li>Which references will you use after unclamping, and how will you verify the relationship between those faces?</li>
   <li>At our order quantity, what changes if we reuse the fixture on later orders?</li>
 </ul>
-<p>If the quote comes back with a note about one pocket or bore, pull up that section of the model with the shop. A change to a noncritical corner or a clearer datum callout may make a simpler setup possible. See the <a href="/blog/3-axis-cnc-machining-design-guide">3-axis design guide</a> for an example of what to mark.</p>
+<p>If the quote comes back with a note about one pocket or bore, pull up that section of the model with the shop. A larger <a href="/blog/3-axis-cnc-machining-design-guide#drawing-checklist">permitted corner radius</a> may let the shop use a stiffer cutter. A clearer datum callout can make the second setup easier to plan.</p>
 `,
 };

@@ -11,7 +11,7 @@ export const threeAxisPartsBlogPost = {
   imageHeight: 800,
   articleHtml: `
 <p>At a tray-loading station, a sensor confirms that the tray is seated, a removable nest holds it, and a gripper reaches through a U-shaped frame to pick it up. Each of those parts has a drawing. The sensor needs an adjustment slot, the nest has to return to its original location after removal, and the frame must leave room for the gripper throughout its travel.</p>
-<p>Plates, brackets, nests and open frames often suit 3-axis CNC machining. In this example most features are reachable with a fixed tool approach and an ordinary flip or side setup if needed. The details below show which features to review before quoting.</p>
+<p>Most features on these <a href="/services/3-axis-cnc-machining#part-examples">plates, nests and open frames</a> are reachable from above. A flip or side setup gives the cutter access to the remaining faces. The drawing needs to show which features must line up once the parts are installed.</p>
 <figure>
   <img src="/assets/images/three-axis-guides/three-axis-parts-automation-hardware.webp" width="1200" height="800" alt="Mounting plate, fixture plate and open aluminum equipment frame on a workbench" loading="eager" fetchpriority="high" decoding="async">
   <figcaption>Plate, nest and frame geometries like those used in the tray station example. AI-generated illustration.</figcaption>
@@ -26,7 +26,7 @@ export const threeAxisPartsBlogPost = {
   <img src="/assets/images/three-axis-guides/three-axis-parts-locating-plate.webp" width="1200" height="800" alt="Milled fixture plate with locating pins, a clamp and a workpiece" loading="lazy" decoding="async">
   <figcaption>A fixture showing the separate jobs of locating and clamping. AI-generated illustration.</figcaption>
 </figure>
-<p>If the spare nest must fit every station built from that revision, specify the common reference pattern and how to check it. A nest fitted to one particular base can pass the assembly test on that base and still be a poor spare. This is where the requirement for <a href="/blog/automation-parts-supplied-inspected-as-sets">matched or interchangeable parts</a> belongs on the order.</p>
+<p>A nest <a href="/blog/automation-parts-supplied-inspected-as-sets">fitted and checked with one specific base</a> can pass the assembly test there and still be a poor spare. If the spare must fit every station built from that revision, put the common locating pattern and its acceptance check on the order.</p>
 <h2 id="equipment-frames">The U-shaped frame has to clear the gripper</h2>
 <p>The open center can be profiled from above, along with the holes and pads on the arms. Support matters once those arms get long and thin. A frame that sits flat under clamp load can move when released. Identify which pads must lie in the same plane and specify the support condition when checking them. If clearance is defined with the frame bolted down, include that assembly check as well.</p>
 <figure>
@@ -34,8 +34,8 @@ export const threeAxisPartsBlogPost = {
   <figcaption>The inside contour is accessible from above. The two arms need support during the cut. AI-generated illustration.</figcaption>
 </figure>
 <h2 id="when-to-change-route">The change that can add a setup</h2>
-<p>Suppose the sensor cable has to pass through the side of the frame. A perpendicular cable hole in an accessible face might only need a side setup. If the redesign calls for an angled bore that must line up with a locating feature on the top face, ask the shop to compare a dedicated angle fixture with an indexed setup. The decisive detail is the relationship between the two features. The <a href="/blog/3-axis-vs-5-axis-cnc-machining">three-axis and five-axis comparison</a> shows how to evaluate it.</p>
-<p>The locating pins and any guide sleeves are separate BOM lines. Start with turning for custom parts whose working features are cylindrical. A connector that also needs wrench flats or a cross hole is a candidate for <a href="/services/cnc-turning-and-milling">combined turning and milling</a>.</p>
-<p>When you send the <a href="/industries/automation-equipment">automation equipment drawings</a>, include one assembly view showing the sensor position, nest references and gripper clearance. Mark the replacements that must fit without rework. The <a href="/services/3-axis-cnc-machining#part-examples">three-axis part examples</a> give you a starting point when reviewing which items can be milled from a fixed approach.</p>
+<p>Suppose the sensor cable has to pass through the side of the frame. A perpendicular hole in an accessible face might only need a side setup. If an angled bore has to line up with a locating feature on the top face, compare <a href="/blog/3-axis-vs-5-axis-cnc-machining#drawing-first">an angle fixture with an indexed setup</a>. The position of the bore relative to the locator is what you need to check on either route.</p>
+<p>Start with turning for the locating pins and guide sleeves when their working features are cylindrical. A connector with a turned diameter and wrench flats or a cross hole can use <a href="/services/cnc-turning-and-milling">turning and milling</a> to make both features to drawing.</p>
+<p>If you are sourcing <a href="/industries/automation-equipment">the machined parts for the whole station</a>, send an assembly view showing the sensor position, nest references and gripper clearance. Mark the replacements that must fit without rework.</p>
 `,
 };
