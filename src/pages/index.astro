@@ -13,13 +13,6 @@ const seo = {
 
 const services = [
   {
-    title: "3-Axis CNC Machining",
-    image: "/assets/images/cnc-aluminum-pocket-milling-process.webp",
-    href: "/services/3-axis-cnc-machining",
-    label: "Explore 3-Axis Machining",
-    text: "For prismatic parts with flat faces, pockets, slots and drilled features.",
-  },
-  {
     title: "5-Axis CNC Machining",
     image: "/assets/images/five-axis-multi-face-structural-component.webp",
     alt: "Multi-face structural component from our factory part portfolio",
@@ -44,6 +37,16 @@ const services = [
     label: "Explore Turning & Milling",
     text:
       "For parts combining turned profiles with milled flats, holes or other features.",
+  },
+  {
+    title: "Automation Equipment Parts",
+    image: "/assets/images/automation-parts-hero.webp",
+    alt: "Illustration of machined plates, shafts, brackets and fixtures for automation equipment",
+    width: 1200,
+    height: 900,
+    href: "/industries/automation-equipment",
+    label: "Explore Automation Parts",
+    text: "Custom fixtures, brackets, pins and sleeves for special-purpose machines. Send your drawings or a full BOM for review.",
   },
 ];
 
@@ -286,7 +289,7 @@ const faqSchema = {
 
     <section class="home-section home-services" id="machining-processes" aria-labelledby="processes-title">
       <h2 id="processes-title">CNC Machining Capabilities</h2>
-      <p class="home-section__intro">Choose a process based on your part’s geometry and features. We machine custom components from drawings for prototype and production orders.</p>
+      <p class="home-section__intro">We machine parts to your drawings, from individual prototypes to production orders and sets of components for automation equipment.</p>
       <div class="home-service-grid">
         {services.map((service) => (
           <article class="home-service-card">
