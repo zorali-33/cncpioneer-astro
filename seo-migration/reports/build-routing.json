@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-06T07:02:23.948Z",
+  "generatedAt": "2026-12-07T07:04:34.079Z",
   "permanentRedirects": 38,
-  "removedRoutes": 61,
-  "notFoundVariants": 183,
+  "removedRoutes": 60,
+  "notFoundVariants": 180,
   "families": [
     {
       "route": "/author/david-li",
@@ -17,22 +17,22 @@
     {
       "route": "/author/zora",
       "pages": 1,
-      "items": 2
+      "items": 4
     },
     {
       "route": "/blog/category/design-quality",
       "pages": 2,
-      "items": 12
+      "items": 13
     },
     {
       "route": "/blog/category/industry-applications",
       "pages": 3,
-      "items": 23
+      "items": 24
     },
     {
       "route": "/blog/category/machining-processes",
       "pages": 3,
-      "items": 20
+      "items": 21
     },
     {
       "route": "/blog/category/materials",
@@ -42,7 +42,7 @@
     {
       "route": "/blog/category/sourcing-production",
       "pages": 2,
-      "items": 10
+      "items": 12
     },
     {
       "route": "/blog/category/surface-finishing",
@@ -51,8 +51,8 @@
     },
     {
       "route": "/blog",
-      "pages": 10,
-      "items": 90
+      "pages": 11,
+      "items": 95
     },
     {
       "route": "/custom-cnc-parts",

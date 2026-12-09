@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-11-06T07:02:27.400Z",
-  "pages": 348,
-  "imageFiles": 3686,
-  "imgElements": 4590,
+  "generatedAt": "2026-12-07T07:04:37.113Z",
+  "pages": 354,
+  "imageFiles": 3701,
+  "imgElements": 4638,
   "srcsetCandidates": 676,
   "benefitPages": 142,
   "largestBytes": 99772,
   "strictMaxBytes": 100000,
-  "totalBytes": 85989916,
+  "totalBytes": 87297370,
   "fontFiles": [
     "/wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.svg",
     "/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.svg",

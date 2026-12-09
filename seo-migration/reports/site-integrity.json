@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2026-11-06T07:02:22.989Z",
+  "generatedAt": "2026-12-07T07:04:33.073Z",
   "build": "D:\\cncpioneer.com-astro\\dist",
-  "pages": 348,
-  "indexable": 346,
-  "sitemapUrls": 346,
-  "references": 47521,
-  "fragments": 959,
-  "searchRecords": 309,
+  "pages": 354,
+  "indexable": 352,
+  "sitemapUrls": 352,
+  "references": 48201,
+  "fragments": 994,
+  "searchRecords": 314,
   "errorCounts": {},
   "warningCounts": {
-    "description_length_review": 1,
-    "title_length_review": 4
+    "title_length_review": 4,
+    "description_length_review": 1
   },
   "errors": [],
   "warnings": [
     {
+      "page": "/blog/automation-parts-one-supplier-or-several",
+      "code": "title_length_review",
+      "length": 62
+    },
+    {
+      "page": "/blog/automation-parts-supplied-inspected-as-sets",
+      "code": "title_length_review",
+      "length": 72
+    },
+    {
       "page": "/blog/category/machining-processes",
       "code": "description_length_review",
       "length": 119
-    },
-    {
-      "page": "/blog/spm-machined-vs-bought-parts",
-      "code": "title_length_review",
-      "length": 79
-    },
-    {
-      "page": "/blog/what-is-automation-equipment",
-      "code": "title_length_review",
-      "length": 73
     },
     {
       "page": "/",
@@ -153,6 +153,22 @@
       "noindex": false
     },
     {
+      "route": "/blog/3-axis-cnc-machining-design-guide",
+      "title": "3-Axis CNC Machining Design Guide | CNCPioneer",
+      "description": "Review a 3-axis CNC drawing for cutter and holder access, pocket corners, blind holes, clamping and datums before sending it for a quote.",
+      "h1": "3-Axis CNC Machining Design Guide: Pockets, Holes and Setups",
+      "canonical": "https://www.cncpioneer.com/blog/3-axis-cnc-machining-design-guide",
+      "noindex": false
+    },
+    {
+      "route": "/blog/3-axis-vs-5-axis-cnc-machining",
+      "title": "3-Axis vs. 5-Axis CNC Machining: How to Choose | CNCPioneer",
+      "description": "Compare 3-axis, indexed 3+2 and simultaneous 5-axis CNC machining by tool access, setups, tolerance and total cost, with worked part examples.",
+      "h1": "3-Axis vs. 5-Axis CNC Machining: How to Choose",
+      "canonical": "https://www.cncpioneer.com/blog/3-axis-vs-5-axis-cnc-machining",
+      "noindex": false
+    },
+    {
       "route": "/blog/3d-printing-vs-cnc-machining",
       "title": "3D Printing vs CNC Machining: Process Selection | CNCPioneer",
       "description": "Compare additive manufacturing and CNC machining for appearance models, functional prototypes, and end-use parts by geometry, material, quality, and total cost.",
@@ -230,6 +246,22 @@
       "description": "Compare anodized aluminum and stainless steel by corrosion resistance, weight, wear, appearance and cost when selecting materials for machined parts.",
       "h1": "Anodized Aluminum vs. Stainless Steel: A Comprehensive Comparison",
       "canonical": "https://www.cncpioneer.com/blog/anodized-aluminum-vs-stainless-steel",
+      "noindex": false
+    },
+    {
+      "route": "/blog/automation-parts-one-supplier-or-several",
+      "title": "Custom Automation Parts: One Supplier or Several? | CNCPioneer",
+      "description": "Decide which custom automation parts to quote together, which to split between shops, and who checks the fit before assembly.",
+      "h1": "Custom Automation Parts: One Supplier or Several?",
+      "canonical": "https://www.cncpioneer.com/blog/automation-parts-one-supplier-or-several",
+      "noindex": false
+    },
+    {
+      "route": "/blog/automation-parts-supplied-inspected-as-sets",
+      "title": "Custom Automation Parts: Matched Sets and Acceptance Checks | CNCPioneer",
+      "description": "See which custom automation parts need matched-set control, which need assembly checks, and what inspection records to request before delivery.",
+      "h1": "Which Custom Automation Parts Should Be Ordered and Inspected as Sets?",
+      "canonical": "https://www.cncpioneer.com/blog/automation-parts-supplied-inspected-as-sets",
       "noindex": false
     },
     {
@@ -651,7 +683,7 @@
     {
       "route": "/blog/cnc-services-for-startups",
       "title": "CNC Machining for Startups & Prototypes | CNCPioneer",
-      "description": "Discover how CNC machining services help startups prototype and produce parts quickly and cheaply. Get instant quotes, 3–7 day delivery, low MOQs.",
+      "description": "Learn how startups use CNC machining for prototypes and small batches, and what to send a supplier for a drawing-based quote.",
       "h1": "CNC Machining Services for Startups: Get From Idea to Real Product",
       "canonical": "https://www.cncpioneer.com/blog/cnc-services-for-startups",
       "noindex": false
@@ -825,6 +857,14 @@
       "noindex": false
     },
     {
+      "route": "/blog/page/11",
+      "title": "CNC Machining Blog – Page 11 | CNCPioneer",
+      "description": "Browse page 11 of CNCPioneer’s CNC machining blog. Explore more guides to processes, materials, component design, and inspection.",
+      "h1": "Blog",
+      "canonical": "https://www.cncpioneer.com/blog/page/11",
+      "noindex": false
+    },
+    {
       "route": "/blog/page/2",
       "title": "CNC Machining Blog – Page 2 | CNCPioneer",
       "description": "Browse page 2 of CNCPioneer’s CNC machining blog. Explore more guides to processes, materials, component design, and inspection.",
@@ -886,6 +926,14 @@
       "description": "Browse page 9 of CNCPioneer’s CNC machining blog. Explore more guides to processes, materials, component design, and inspection.",
       "h1": "Blog",
       "canonical": "https://www.cncpioneer.com/blog/page/9",
+      "noindex": false
+    },
+    {
+      "route": "/blog/parts-suitable-for-3-axis-cnc-machining",
+      "title": "Parts Suitable for 3-Axis CNC Machining | CNCPioneer",
+      "description": "Follow a tray-loading station to see why its sensor plate, removable nest and U-shaped frame suit 3-axis milling, and what would change the setup.",
+      "h1": "Parts Suitable for 3-Axis CNC Machining: Plates, Fixtures and Frames",
+      "canonical": "https://www.cncpioneer.com/blog/parts-suitable-for-3-axis-cnc-machining",
       "noindex": false
     },
     {
@@ -954,7 +1002,7 @@
     },
     {
       "route": "/blog/spm-machined-vs-bought-parts",
-      "title": "SPM Parts: What Is Machined vs Bought in a Special Purpose Machine | CNCPioneer",
+      "title": "SPM Parts: What Is Machined vs Bought | CNCPioneer",
       "description": "Which parts of a special purpose machine are bought from catalogues, which are machined to drawing, and how machine builders decide between the two.",
       "h1": "Special Purpose Machines (SPM): What Parts Are Machined vs Bought",
       "canonical": "https://www.cncpioneer.com/blog/spm-machined-vs-bought-parts",
@@ -1042,7 +1090,7 @@
     },
     {
       "route": "/blog/what-is-automation-equipment",
-      "title": "What Is Automation Equipment? Types, Components and Examples | CNCPioneer",
+      "title": "What Is Automation Equipment? Types & Examples | CNCPioneer",
       "description": "What automation equipment is, how fixed, programmable and flexible automation differ, what sits inside a machine, and how custom equipment is built.",
       "h1": "What Is Automation Equipment? Types, Components and Examples",
       "canonical": "https://www.cncpioneer.com/blog/what-is-automation-equipment",
