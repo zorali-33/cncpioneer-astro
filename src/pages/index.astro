@@ -107,14 +107,50 @@ const homeMaterials = materialTabs.map((group, index) => ({
   caption: index === 0 ? "Stainless steel, brass, copper & titanium · Material examples" : "Engineering plastics · Illustration of rod, block & sheet stock",
 }));
 
-const parts = [
-  {slug: "metal-enclosures", category: "HOUSINGS & ENCLOSURES", image: "/assets/images/cnc-electronic-housings.webp", name: "Machined Enclosures", feature: "Pockets, mounting faces and connector interfaces for equipment housings.", alt: "Precision machined metal housings with pockets and mounting interfaces"},
-  {slug: "heat-sinks", category: "THERMAL COMPONENTS", image: "/assets/images/cnc-heat-sink.webp", name: "Heat Sinks", feature: "Finned bases and mounting surfaces for thermal assemblies.", alt: "Machined finned aluminum heat sink"},
-  {slug: "bearing-housing", category: "BEARING COMPONENTS", image: "/assets/images/custom-bearing-housing-overview.webp", name: "Bearing Housings", feature: "Bearing seats, precision bores and mounting faces made to drawing.", alt: "Machined bearing housing with a raised precision bore"},
-  {slug: "aerospace-fittings", category: "STRUCTURAL FITTINGS", image: "/assets/images/aerospace-5-axis-aluminum-structural-fitting.webp", name: "Structural Fittings", feature: "Multi-face brackets and fittings with intersecting bores and angled faces.", alt: "Complex aluminum structural fitting with multiple machined faces"},
-  {slug: "cnc-machined-flange", category: "FLUID & MOUNTING INTERFACES", image: "/assets/images/aluminum-flange-product-overview-v1.webp", name: "Machined Flanges", feature: "Concentric bores, bolt patterns and sealing faces for assembled systems.", alt: "Precision machined metal flange with central bore and bolt holes"},
-  {slug: "aerospace-connector-pins", category: "ELECTRICAL CONTACTS", image: "/assets/images/aluminum-connector-pins-white-v1.webp", name: "Connector Pins", feature: "Turned contact pins with mating surfaces, shoulders and solder cups.", alt: "Assorted machined electrical connector contact pins"},
-].map(part => ({...part, href: `/custom-cnc-parts/${part.slug}`}));
+const automationExamples = [
+  {
+    slug: "fixture-plates", category: "WORKHOLDING", name: "Fixture Plates",
+    image: "/images/three-axis/dual-pocket-aluminum-fixture-plate.webp",
+    alt: "Machined aluminum fixture plate with two pockets and a raised circular feature",
+    feature: "Open pockets, locating holes and seating pads for fixtures that position parts during assembly or inspection.",
+    href: "/services/3-axis-cnc-machining#part-examples", action: "See the milling examples",
+  },
+  {
+    slug: "locating-pins", category: "LOCATION & ALIGNMENT", name: "Locating & Shoulder Pins",
+    image: "/assets/images/cnc-shoulder-pins.webp",
+    alt: "Three machined metal shoulder pins",
+    feature: "Locating diameters and shoulders sized to your mating hole, engagement depth and fit.",
+    href: "/custom-cnc-parts/cnc-machined-pins", action: "See pin geometries",
+  },
+  {
+    slug: "sleeve-bushings", category: "GUIDANCE & WEAR", name: "Sleeve Bushings",
+    image: "/assets/images/bronze-sleeve-bushing-upright-v2.webp",
+    alt: "Straight bronze sleeve bushing with a through bore",
+    feature: "Bores and outside diameters reviewed together so the sleeve clears the shaft after installation.",
+    href: "/custom-cnc-parts/bronze-sleeve-bushings", action: "Review bushing fits",
+  },
+  {
+    slug: "thread-adapters", category: "TURNED & MILLED INTERFACES", name: "Threaded Adapters",
+    image: "/assets/images/metric-thread-adapter.webp",
+    alt: "Metal adapter with an external thread, wrench flats and a threaded bore",
+    feature: "Threaded ends, bores and wrench flats sized to the parts they connect.",
+    href: "/custom-cnc-parts/metric-thread-adapter", action: "See the adapter example",
+  },
+  {
+    slug: "mounting-plates", category: "EQUIPMENT MOUNTING", name: "Mounting Plates",
+    image: "/images/three-axis/arc-shaped-aluminum-mounting-plate.webp",
+    alt: "Arc-shaped aluminum mounting plate with milled slots and drilled holes",
+    feature: "Machined faces, bolt patterns and adjustment slots for positioning equipment and tooling.",
+    href: "/services/3-axis-cnc-machining#part-examples", action: "See the plate example",
+  },
+  {
+    slug: "bearing-housings", category: "MOTION SUPPORT", name: "Bearing Housings",
+    image: "/assets/images/custom-bearing-housing-overview.webp",
+    alt: "Machined bearing housing with a raised bore and mounting flange",
+    feature: "Bearing bores, shoulders and mounting faces that hold the shaft in position.",
+    href: "/custom-cnc-parts/bearing-housing", action: "See the housing example",
+  },
+];
 
 const projectSteps = [
   {
@@ -242,7 +278,7 @@ const faqSchema = {
         <a href="#equipment-quality">Equipment &amp; Quality</a>
         <a href="#materials">Materials</a>
         <a href="#surface-finishing">Surface Finishing</a>
-        <a href="#machined-parts">Part Types</a>
+        <a href="#machined-parts">Automation Parts</a>
         <a href="#production-workflow">Workflow</a>
         <a href="#home-faq">FAQs</a>
       </div>
@@ -349,31 +385,30 @@ const faqSchema = {
     </section>
 
     <section class="home-section home-parts" id="machined-parts" aria-labelledby="machined-parts-title">
-      <h2 id="machined-parts-title">Explore Machined Component Types</h2>
+      <h2 id="machined-parts-title">Custom CNC Parts for Automation Equipment</h2>
       <p class="home-section__intro">
-        Explore product examples across equipment housings, thermal parts, structural fittings, flanges and electrical contacts.
+        Machining examples for machine builders and automation integrators. We make each part to your drawing, with fits, finishes and inspection agreed before production.
       </p>
       <div class="home-component-grid">
-        {parts.map((part, index) => (
+        {automationExamples.map((part) => (
           <article class="home-component">
             <a class="home-component__link" href={part.href} aria-labelledby={`component-${part.slug}`}>
               <div class="home-component__visual">
                 <img src={part.image} alt={part.alt} width="640" height="480" loading="lazy" decoding="async" />
-                <span class="home-component__number" aria-hidden="true">{String(index + 1).padStart(2, "0")}</span>
               </div>
               <div class="home-component__body">
                 <p class="home-component__category">{part.category}</p>
                 <h3 id={`component-${part.slug}`}>{part.name}</h3>
                 <p>{part.feature}</p>
-                <span class="home-component__action">View Product Details <span aria-hidden="true">→</span></span>
+                <span class="home-component__action">{part.action} <span aria-hidden="true">→</span></span>
               </div>
             </a>
           </article>
         ))}
       </div>
       <div class="home-parts__footer">
-        <p>Explore component geometries and their machining considerations.</p>
-        <div><a class="home-text-link" href="/custom-cnc-parts">Browse All Custom Parts <span aria-hidden="true">→</span></a></div>
+        <p>Have several parts for the same machine? Send the drawings and quantities together.</p>
+        <div><a class="home-text-link" href="/industries/automation-equipment">Explore Automation Parts Machining <span aria-hidden="true">→</span></a><a class="home-text-link" href="/industries/automation-equipment#rfq">Send Drawings or BOM <span aria-hidden="true">→</span></a></div>
       </div>
     </section>
 
@@ -896,10 +931,9 @@ const faqSchema = {
   .home-component-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px; }
   .home-component { min-width:0; overflow:hidden; border:1px solid var(--color-border); background:var(--color-white); transition:border-color .2s,transform .2s; }
   .home-component__link { display:flex; height:100%; flex-direction:column; color:var(--color-ink); text-decoration:none; }
-  .home-component__visual { position:relative; display:grid; place-items:center; overflow:hidden; aspect-ratio:1.5; background:var(--color-surface); }
-  .home-component__visual img { display:block; box-sizing:border-box; width:100%; height:100%; padding:12px; object-fit:contain; transition:transform .2s; }
+  .home-component__visual { position:relative; overflow:hidden; aspect-ratio:1.5; background:var(--color-surface); }
+  .home-component__visual img { position:absolute; inset:0; display:block; box-sizing:border-box; width:100%; height:100%; padding:12px; object-fit:contain; transition:transform .2s; }
   .home-component__body { display:flex; flex:1; flex-direction:column; padding:22px 24px 20px; }
-  .home-component__number { position:absolute; top:14px; left:14px; display:grid; place-items:center; width:34px; height:34px; border:1px solid var(--color-border); background:var(--color-white); color:var(--color-brand); font-family:var(--font-mono); font-size:var(--type-mono); font-weight:500; }
   .home-component__category { margin:0 0 10px !important; color:var(--color-brand) !important; font-family:var(--font-sans); font-size:var(--type-label) !important; font-weight:500; letter-spacing:.04em; line-height:1.4 !important; }
   .home-component h3 { margin:0 0 8px; color:var(--color-ink); font-family:var(--font-heading); font-size:var(--type-h3); font-weight:500; line-height:1.2; }
   .home-component__body > p:not(.home-component__category) { margin:0 0 20px; color:var(--color-body); font-size:var(--type-body-small); line-height:1.6; }
@@ -1230,6 +1264,5 @@ const faqSchema = {
     .home-component__link { display:grid; grid-template-columns:112px minmax(0,1fr); min-height:0; }
     .home-component__visual { min-height:100%; aspect-ratio:auto; }
     .home-component__body { padding:16px; }
-    .home-component__number { top:8px; left:8px; width:28px; height:28px; }
   }
 </style>
