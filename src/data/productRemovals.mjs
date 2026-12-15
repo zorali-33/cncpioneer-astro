@@ -1,5 +1,8 @@
-// Removed on 2026-10-23 after the owner confirmed that large structural/wind-power flanges are not supplied.
-// No equivalent replacement: return 404 and retain the original source only for recovery.
-export const removedProductSlugs = new Set(['large-diameter-flanges']);
+// These parts are outside the confirmed supply scope.
+// Return 404 where there is no equivalent replacement, and keep the source for recovery.
+export const removedProductSlugs = new Set([
+  'large-diameter-flanges',
+  'nickel-swiss-machining-parts',
+]);
 export const removedProductRoutes = [...removedProductSlugs].map(slug => `/custom-cnc-parts/${slug}`);
 export const isRemovedProductRoute = route => removedProductRoutes.includes(`/${route.replace(/^\/+|\/+$/g, '')}`);

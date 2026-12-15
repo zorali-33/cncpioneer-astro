@@ -333,7 +333,7 @@ export const blogContextLinks = {
   },
   "inconel-vs-monel": {
     "changes": [],
-    "appendHtml": "<p>For small nickel-alloy turned parts, review our <a href=\"/services/swiss-machining\">Swiss machining service</a> with the part drawing, material, quantity, and inspection requirements.</p><p>For a component example, review the drawing requirements for <a href=\"/custom-cnc-parts/nickel-swiss-machining-parts\">nickel-alloy Swiss machined parts</a>.</p><p>For the related process and design context, see the <a href=\"/blog/inconel-vs-titanium\">Inconel versus titanium comparison</a>.</p>",
+    "appendHtml": "<p>For the related process and design context, see the <a href=\"/blog/inconel-vs-titanium\">Inconel versus titanium comparison</a>.</p>",
     "insertionBefore": null
   },
   "inconel-vs-titanium": {
