@@ -1,0 +1,160 @@
+// Example drawing values are design inputs. They are not inspection results.
+export const machiningCases = [
+  {
+    slug: "dual-pocket-fixture-plate",
+    title: "Dual-Pocket Fixture Plate",
+    application: "Assembly fixture",
+    image: "/images/three-axis/dual-pocket-aluminum-fixture-plate.webp",
+    alt: "Aluminum fixture plate with two machined pockets",
+    assemblyImage: {
+      src: "/assets/images/case-studies/fixture-plate-tool-clearance.webp",
+      alt: "Tooling finger projecting into one of two pockets in a machined aluminum fixture plate",
+      caption: "AI-generated illustration. The tooling finger needs clearance above the pocket floor.",
+    },
+    detailImages: [
+      {
+        file: "fixture-plate-inspection", title: "Pocket depth", limit: "Nominal depth ±0.05 mm", point: [78, 62], contact: "Ruby tip at the pocket floor", alt: "Coordinate measuring machine touch probe positioned over a fixture plate pocket",
+        method: "Establish the drawing’s depth reference plane first. Probe the flat floor in each pocket, away from fillets, and compare each depth with its own nominal dimension.",
+        risk: "A shallow pocket can foul the tooling. Record both depths separately.",
+      },
+      {
+        file: "fixture-plate-roughness", title: "Surface roughness", limit: "Ra 1.6 µm on the specified surface", point: [37, 57], contact: "Stylus contact on the machined pad", alt: "Contact stylus at a flat machined surface on an aluminum fixture plate",
+        method: "Run the roughness stylus across the machining lay on the marked surface, clear of holes and edge breaks. Use the cutoff and evaluation length specified for the drawing.",
+        risk: "A smooth-looking surface can still miss the roughness requirement. Confirm which face carries the Ra callout.",
+      },
+    ],
+    highlight: "240 × 100 × 20 mm · 6061 aluminum",
+    summary: "Keep the tooling clear while the plate returns to the same location after changeover.",
+    source: "Dimensions adapted from our existing illustrative fixture plate example.",
+    rows: [
+      ["Blank and finish", "6061 aluminum. 240 × 100 × 20 mm. As machined and deburred.", "Verify the material and overall dimensions. Check seating edges for burrs."],
+      ["Pocket width and depth", "±0.05 mm from each drawing dimension.", "Record the width and depth of both pockets separately."],
+      ["Selected machined surface", "Ra 1.6 µm on the surface identified on the drawing.", "Measure roughness on the marked surface."],
+    ],
+    analysis: {
+      title: "Why a pocket that passes can still foul the tooling",
+      scenario: "An 8.00 ±0.05 mm pocket accepts 7.95–8.05 mm. At the shallow limit, a tool that reaches 7.90 mm below the same reference has 0.05 mm clearance before assembly variation. If the installed stack brings the tool another 0.06 mm closer, the calculated clearance becomes −0.01 mm. The pocket can pass and the tool can still strike the floor.",
+      isolate: "First establish the drawing’s depth reference. Then seat the plate on its actual base and recheck tooling clearance in the working condition. Check for debris or burrs at the seat and for pad or plate movement under clamping. Use the locating-hole position requirement to diagnose horizontal misalignment separately.",
+      release: "Confirm pocket limits, the functional minimum clearance and the assembled inspection setup before release. Record roughness separately. Ra describes the profile along a trace and does not establish pad flatness, pad height or clearance.",
+    },
+    quote: "Include the plate drawing, the locating pattern on the machine base and the required tooling clearance.",
+    reference: ["/services/3-axis-cnc-machining#part-examples", "See the original milling example"],
+  },
+  {
+    slug: "shoulder-locating-pin",
+    title: "Shoulder Locating Pin",
+    application: "Removable fixture",
+    image: "/assets/images/cnc-shoulder-pins.webp",
+    alt: "Three machined shoulder pins with stepped diameters",
+    assemblyImage: {
+      src: "/assets/images/case-studies/shoulder-pin-fixture-assembly.webp",
+      alt: "Exploded view of a fixture plate above a shoulder locating pin seated in a steel base",
+      caption: "AI-generated assembly illustration. The pin stays in the base as the fixture plate lifts off.",
+    },
+    detailImages: [
+      {
+        file: "shoulder-pin-inspection", title: "Removable locating fit", limit: "Ø7.985–7.995 mm", point: [49, 54], contact: "Micrometer spindle on the locating land", alt: "Outside micrometer across the smaller locating diameter of a stepped steel pin",
+        method: "Place the micrometer contacts on opposite sides of the straight locating land, clear of the chamfer and shoulder. Check the pin against the fixture bore limits to confirm 5–25 µm calculated diametral clearance.",
+        risk: "An oversized pin can make the fixture bind during changeover. An undersized pin increases play.",
+      },
+      {
+        file: "shoulder-pin-projection", title: "Projection from the shoulder", limit: "7.95–8.05 mm", point: [34, 36], contact: "Height gauge contact at the pin tip", alt: "Height gauge next to a shoulder locating pin seated on a reference block",
+        method: "Set the seating shoulder on the reference block. Measure from the block’s seating plane to the flat pin tip. Confirm the seating face is free of burrs before measuring.",
+        risk: "A pin that projects too far can bottom out before the fixture seats. Too little projection reduces engagement.",
+      },
+    ],
+    highlight: "Ø10 mm mounting end · Ø8 mm locating end",
+    summary: "Hold the pin in the base and let the fixture lift off the locating end.",
+    rows: [
+      ["Fixed end", "Shank Ø10.012–10.020 mm in a Ø10.000–10.008 mm base bore.", "Measure both diameters. Calculated diametral interference is 4–20 µm."],
+      ["Removable end", "Locating end Ø7.985–7.995 mm in a Ø8.000–8.010 mm fixture bore.", "Measure both diameters. Calculated diametral clearance is 5–25 µm."],
+      ["Projection", "8.00 ±0.05 mm above the seating shoulder.", "Check 7.95–8.05 mm from the shoulder to the pin tip."],
+    ],
+    analysis: {
+      title: "Why two pins can bind when each fits on its own",
+      scenario: "A 5 µm diametral clearance gives 2.5 µm radial clearance at each round pin. For two equal round pin and hole pairs, that leaves only 5 µm total for mismatch along the line between the two centers in the simplified, rigid geometry. A 20 µm center-distance mismatch cannot be absorbed by those clearances alone.",
+      isolate: "Check one locator at a time. If each fits independently, compare the two center distances and check that the pin axes are square to the seating plane. If binding starts only near full travel, check projection against usable hole depth and remove burrs before repeating the test.",
+      release: "Agree whether the plate is matched to one base or interchangeable across stations. For interchangeable tooling, verify the paired locating pattern on a common reference. A round primary pin with a relieved secondary pin can accommodate spacing variation if the locating layout permits it.",
+    },
+    quote: "Send the pin drawing and both mating bores. Mark the end that stays in the base.",
+    reference: ["/custom-cnc-parts/cnc-machined-pins", "Explore machined pin geometries"],
+  },
+  {
+    slug: "press-fit-guide-bushing",
+    title: "Press-Fit Bronze Guide Bushing",
+    application: "Guided tooling",
+    image: "/assets/images/bronze-sleeve-bushing-upright-v2.webp",
+    alt: "Bronze sleeve bushing with a through bore",
+    assemblyImage: {
+      src: "/assets/images/case-studies/bronze-bushing-shaft-assembly.webp",
+      alt: "Steel guide shaft aligned above a bronze sleeve pressed into a steel housing",
+      caption: "AI-generated assembly illustration. Shaft clearance is checked against the bore after the sleeve is pressed into the housing.",
+    },
+    detailImages: [
+      {
+        file: "bronze-bushing-od", title: "Outside diameter before pressing", limit: "Ø16.015–16.025 mm", point: [50, 45], contact: "Micrometer spindle on the outer wall", alt: "Outside micrometer measuring the cylindrical wall of a bronze guide bushing",
+        method: "Measure across the cylindrical body, below the lead-in chamfer. Compare the OD with the housing bore of Ø16.000–16.010 mm. Calculated diametral interference is 5–25 µm.",
+        risk: "Too little interference can let the sleeve shift. Too much can distort the bore during installation.",
+      },
+      {
+        file: "bronze-bushing-inspection", title: "Bore diameter after pressing", limit: "Ø12.010–12.030 mm installed", point: [62, 60], contact: "Bore gauge contact inside the fitted sleeve", alt: "Bore gauge entering a bronze sleeve pressed into a steel housing",
+        method: "Zero the bore gauge against a suitable master and check inside the fitted sleeve below the chamfer. Check more than one depth and direction if needed to detect bore distortion. With the example shaft, calculated diametral clearance is 15–45 µm.",
+        risk: "The shaft can bind even when the loose sleeve passes inspection. The installed bore governs acceptance in this example.",
+      },
+    ],
+    highlight: "Ø16 mm housing interface · Ø12 mm shaft",
+    summary: "Check the shaft clearance in the installed bushing, where the fit matters.",
+    rows: [
+      ["Housing fit", "Bushing OD Ø16.015–16.025 mm in a Ø16.000–16.010 mm housing bore.", "Check both diameters before pressing. Calculated diametral interference is 5–25 µm."],
+      ["Running clearance", "Installed bore Ø12.010–12.030 mm for a Ø11.985–11.995 mm shaft.", "Measure the bore after fitting. Calculated diametral clearance is 15–45 µm."],
+    ],
+    analysis: {
+      title: "Why the shaft can bind after a good press fit",
+      scenario: "A 16.020 mm sleeve in a 16.005 mm housing has 15 µm diametral interference. Suppose the installed bore reads 12.023 mm on one axis and 12.007 mm at 90°, both at the same depth. The average is 12.015 mm. The smaller reading is still 3 µm below the example lower limit. With a shaft at 11.995 mm, the local diametral clearance is only 12 µm compared with the 15 µm example minimum.",
+      isolate: "Record the free bore and the installed bore at comparable depths. Check for a tight direction near the press-in end and a smaller reading towards the far end. A difference by direction suggests ovality. A change with depth can indicate taper, seating distortion or a bore alignment issue. Two directions help screen for these conditions. A specified roundness or cylindricity tolerance needs its own measurement.",
+      release: "Apply the specified size and form requirements in the agreed housing and inspection condition. Do not infer bore shrinkage by subtracting the housing interference from the free bore. Housing stiffness, wall thickness and the fit influence the actual change.",
+    },
+    quote: "Include the shaft limits, housing bore, bushing material and required installed bore.",
+    reference: ["/custom-cnc-parts/bronze-sleeve-bushings", "Review sleeve bushing configurations"],
+  },
+  {
+    slug: "threaded-actuator-adapter",
+    title: "Threaded Actuator Adapter",
+    application: "Turned and milled connection",
+    image: "/assets/images/metric-thread-adapter.webp",
+    alt: "Metal adapter with an external thread, wrench flats and a threaded bore",
+    assemblyImage: {
+      src: "/assets/images/case-studies/threaded-adapter-seating.webp",
+      alt: "Threaded adapter with a hex wrench body and an exposed seating shoulder beside a mating block",
+      caption: "AI-generated assembly illustration. The shoulder seats against the mating face, and the hex flats provide wrench access.",
+    },
+    detailImages: [
+      {
+        file: "threaded-adapter-inspection", title: "External thread fit", limit: "M10 × 1.5–6g", point: [69, 53], contact: "Ring gauge engaged on the male thread", alt: "Thread ring gauge engaged on the adapter’s external thread",
+        method: "Clean the male thread and check it with matching GO and NO-GO ring gauges. Use the drawing’s specified gauging rules. Check the M8 × 1.25–6H internal thread separately with plug gauges.",
+        risk: "Both threads can pass their gauges while the assembly still bottoms out. Confirm that the seating faces meet.",
+      },
+      {
+        file: "threaded-adapter-flats", title: "Wrench flats", limit: "16.90–17.10 mm across flats", point: [60, 61], contact: "Outside jaw at the wrench body", alt: "Caliper positioned at the adapter’s hexagonal wrench body",
+        method: "Place the outside jaws on two opposing flat faces, clear of the chamfers and corners. The across-flats check is separate from the 27.95–28.05 mm seating-face distance.",
+        risk: "The wrench may not fit if the flats are oversize. Measuring across corners gives the wrong dimension.",
+      },
+    ],
+    highlight: "M10 external · M8 internal · 17 mm flats",
+    summary: "Set the tooling position with the seating faces and leave room for wrench access.",
+    rows: [
+      ["External thread", "M10 × 1.5–6g.", "Check with thread ring gauges."],
+      ["Internal thread", "M8 × 1.25–6H. Minimum 10 mm full thread.", "Check with thread plug gauges and verify usable thread depth separately."],
+      ["Distance between seating faces", "28.00 ±0.05 mm.", "Verify 27.95–28.05 mm between the two specified faces."],
+      ["Across flats", "17.00 ±0.10 mm.", "Verify 16.90–17.10 mm across the wrench flats."],
+    ],
+    analysis: {
+      title: "Why both thread gauges can pass and the adapter still stops short",
+      scenario: "The mating stud projects 10.40 mm from its seating face. Suppose a trial check finds that it can enter the adapter only 10.00 mm before contacting the bottom or thread runout. The assembly stops 0.40 mm short even if both threads gauge correctly and the loose adapter meets its 28.00 ±0.05 mm face-to-face limit.",
+      isolate: "Verify usable full-thread depth independently of drilled depth. Check the stud projection, end chamfer and the female thread’s entry and runout. Mark or inspect the intended seat during a trial assembly to distinguish contact at the face from contact inside the threaded hole.",
+      release: "Confirm both thread fits, the face-to-face dimension and seating with the specified mating parts. If the tooling position depends on the assembled length, set a separate acceptance limit measured with both faces seated.",
+    },
+    quote: "Include the thread designations, available wrench clearance and an assembly view showing the seating faces.",
+    reference: ["/custom-cnc-parts/metric-thread-adapter", "See a related adapter geometry"],
+  },
+];

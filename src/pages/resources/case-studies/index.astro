@@ -1,0 +1,48 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import { machiningCases } from "../../../data/machiningCases.mjs";
+import "../../../styles/machining-cases.css";
+
+const seo = {
+  title: "CNC Machining Case Studies | CNCPioneer",
+  description: "Explore four custom automation part examples with drawing dimensions, fit calculations and inspection plans for CNC machining.",
+  canonical: "/resources/case-studies",
+  image: machiningCases[0].image,
+};
+---
+
+<BaseLayout seo={seo}>
+  <div class="machining-cases">
+    <header class="case-intro">
+      <div class="case-shell">
+        <nav class="case-crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/resources">Resources</a><span aria-hidden="true">/</span><span aria-current="page">Case Studies</span></nav>
+        <h1>Machining Case Studies</h1>
+        <p>See how drawings turn into parts that fit. Start with four components for special-purpose automation equipment, from a pocketed fixture plate to a turned and milled adapter.</p>
+      </div>
+    </header>
+    <section class="case-shell case-list" aria-labelledby="automation-cases-title">
+      <h2 id="automation-cases-title">Custom Automation Parts</h2>
+      <p class="case-note">The examples below include sample drawing limits and proposed inspection checks. Images show representative geometry. Verified production measurements can be added when available.</p>
+      <div class="case-grid">
+        {machiningCases.map((item) => (
+          <article class="case-card">
+            <a href={`/resources/case-studies/${item.slug}`} aria-labelledby={`case-name-${item.slug}`}>
+              <div class="case-photo"><img src={item.image} alt={item.alt} loading="lazy" decoding="async" /></div>
+              <div class="case-card-copy">
+                <p class="case-label">{item.application}</p>
+                <h3 id={`case-name-${item.slug}`}>{item.title}</h3>
+                <p class="case-spec">{item.highlight}</p>
+                <p>{item.summary}</p>
+                <span class="case-link">View dimensions and checks <span aria-hidden="true">→</span></span>
+              </div>
+            </a>
+          </article>
+        ))}
+      </div>
+      <div class="case-rfq">
+        <p>Planning a fixture or a full machine BOM? Send your drawings and quantities together for review.</p>
+        <a class="case-button" href="/industries/automation-equipment#rfq">Send Drawings or BOM <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+  </div>
+</BaseLayout>

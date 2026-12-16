@@ -17,6 +17,7 @@ export function getSiteNavigation(pathname='/') {
     {label:'Materials',href:'/materials',children:materialNavigation},
     {label:'Industries',href:'/industries',children:industryNavigation.flatMap(group=>group.children)},
     {label:'Resources',id:'resources',sectionPath:'/resources',children:[
+      {label:'Case Studies',href:'/resources/case-studies'},
       {label:'Blog',href:'/blog'},
       {label:'FAQ',href:'/resources/faqs'},
       {label:'Equipment List',href:'/resources/equipment-list'},

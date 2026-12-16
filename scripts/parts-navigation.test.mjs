@@ -26,11 +26,11 @@ test('Custom Parts navigation points to the existing directory and all eight val
   assert.equal(getSiteNavigation('/custom-cnc-parts/page/2').find(n=>n.label==='Custom Parts').active,true);
   assert.equal(getSiteNavigation('/blog').find(n=>n.label==='Custom Parts').active,false);
 });
-test('Resources is a disclosure with Blog, FAQ and Equipment List links',()=>{
-  for(const route of ['/','/blog/example','/resources/faqs','/resources/equipment-list']){
+test('Resources is a disclosure with Case Studies, Blog, FAQ and Equipment List links',()=>{
+  for(const route of ['/','/blog/example','/resources/case-studies/shoulder-locating-pin','/resources/faqs','/resources/equipment-list']){
     const resources=getSiteNavigation(route).find(item=>item.label==='Resources');
     assert.equal(resources.href,undefined);assert.equal(resources.id,'resources');
-    assert.deepEqual(resources.children.map(item=>item.href),['/blog','/resources/faqs','/resources/equipment-list']);
+    assert.deepEqual(resources.children.map(item=>item.href),['/resources/case-studies','/blog','/resources/faqs','/resources/equipment-list']);
     assert.equal(resources.active,route!=='/');
   }
 });
