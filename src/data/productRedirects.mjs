@@ -3,7 +3,8 @@ export const productRedirects = {
   "/custom-cnc-parts/cnc-turning-milling-parts": "/custom-cnc-parts/cnc-turning-and-milling-parts",
   "/custom-cnc-parts/machined-contacts": "/custom-cnc-parts/precision-connector-contacts",
   "/custom-cnc-parts/aluminum-alloy-5-axis-cnc-machining": "/custom-cnc-parts/5-axis-aluminum-cnc-machining-parts",
-  "/custom-cnc-parts/page/7": "/custom-cnc-parts/page/6",
+  "/custom-cnc-parts/page/6": "/custom-cnc-parts/page/5",
+  "/custom-cnc-parts/page/7": "/custom-cnc-parts/page/5",
 
   '/custom-cnc-parts/wire-edm-robot-gears-splines': '/custom-cnc-parts/aluminum-cnc-milling-connectors',
   '/custom-cnc-parts/titanium-evtol-machining': '/custom-cnc-parts/aluminum-cnc-machining-flanges',
