@@ -56,10 +56,6 @@ export const materialNavigation = [
       {
         "label": "Invar",
         "href": "/materials/invar-cnc-machining"
-      },
-      {
-        "label": "Nickel",
-        "href": "/materials/nickel-swiss-machining"
       }
     ]
   },

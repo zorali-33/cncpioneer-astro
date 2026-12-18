@@ -14,6 +14,7 @@ export function repairBlogArticleLinks(html, slug) {
     (_, start, path) => `${start}${path.startsWith("/") ? path : `/${path}`}"`);
 
   result = result.replace(/(href=")\/blog\/medical-swiss-machining(?=["#?])/g, "$1/industries/medical-swiss-machining");
+  result = result.replace(/<a\b[^>]*\bhref="\/materials\/nickel-swiss-machining(?:\/index\.html)?\/?(?:[?#][^"]*)?"[^>]*>([\s\S]*?)<\/a>/gi, "$1");
 
   if (!citationRepairs.has(slug)) return result;
 

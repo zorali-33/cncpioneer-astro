@@ -35,7 +35,6 @@ export const swissMaterials = [
   {name:'Aluminum',grades:'6061 · 7075',href:'/materials/aluminum-swiss-machining'},
   {name:'Carbon & Alloy Steel',grades:'45 Steel · 40Cr · 4140 · 4340'},
   {name:'Titanium',grades:'Grade 2 · Grade 5',href:'/materials/titanium-swiss-machining'},
-  {name:'Nickel Alloys',grades:'Specify the grade and supply condition',href:'/materials/nickel-swiss-machining'},
 ];
 export const swissPlastics = [
   {name:'POM / Acetal',grades:'Specify the grade and stock condition',href:'/materials/pom-cnc-machining'},
