@@ -1,3 +1,5 @@
+import { removedProductSlugs } from './productRemovals.mjs';
+
 // Reviewed 2026-10-27: replace repeated benefit text with feature-specific drawing and acceptance guidance.
 export const productBenefitCorrections = {
   "5-axis-cnc-machining-for-humanoid-robots": [
@@ -566,6 +568,7 @@ export const productBenefitCorrections = {
 
 export function applyProductBenefitCorrections(content) {
   for (const [slug, edits] of Object.entries(productBenefitCorrections)) {
+    if (removedProductSlugs.has(slug)) continue;
     const product = content[slug];
     if (!product) throw new Error(`Missing reviewed product: ${slug}`);
     for (const edit of edits) {

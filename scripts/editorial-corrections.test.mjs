@@ -1,12 +1,14 @@
 import assert from 'node:assert/strict';
 import {test} from 'node:test';
 import {productContent} from '../src/data/productContent.mjs';
+import {removedProductSlugs} from '../src/data/productRemovals.mjs';
 import {overviewHeadingCorrections} from '../src/data/productEditorialCorrections.mjs';
 import {applySpellingCorrections} from '../src/data/spellingCorrections.mjs';
 
 test('generated product data retains all reviewed headings and correct 17-4PH material statements',()=>{
  assert.equal(Object.keys(overviewHeadingCorrections).length,20);
  for(const [slug,title] of Object.entries(overviewHeadingCorrections)){
+  if(removedProductSlugs.has(slug)){assert.equal(productContent[slug],undefined);continue;}
   assert.ok(productContent[slug].overviewPoints.some(point=>point.title===title),slug);
   assert.ok(!productContent[slug].overviewPoints.some(point=>point.title==='40'),slug);
  }

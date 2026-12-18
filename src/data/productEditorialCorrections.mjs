@@ -1,3 +1,5 @@
+import { removedProductSlugs } from './productRemovals.mjs';
+
 // Reviewed 2026-10-27. Preserve route identities and commercial claims outside this correction scope.
 // 17-4PH is a magnetic precipitation-hardening martensitic stainless steel:
 // https://www.sandmeyersteel.com/wp-content/uploads/17-4PH-Spec-Sheet.pdf
@@ -26,6 +28,7 @@ export const overviewHeadingCorrections = {
 
 export function applyProductEditorialCorrections(content) {
   for(const [slug,title] of Object.entries(overviewHeadingCorrections)) {
+    if (removedProductSlugs.has(slug)) continue;
     const point=content[slug]?.overviewPoints?.find(point=>point.title==='40'||point.title===title);
     if(!point)throw new Error(`Missing reviewed overview heading: ${slug}`);
     point.title=title;

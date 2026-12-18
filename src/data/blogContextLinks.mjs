@@ -258,7 +258,7 @@ export const blogContextLinks = {
         "after": "<p>In the fast-paced landscape of contemporary manufacturing, slot milling plays a pivotal role by facilitating the creation of complex, high-tolerance components that meet the stringent demands of modern engineering. It&#8217;s especially crucial in sectors where reliable part assembly and performance are non-negotiable, such as aerospace for structural reinforcements, <a href=\"/industries/automotive\">automotive</a> for drivetrain integrations, and electronics for circuit board housings. The advent of advanced CNC technologies has further elevated slot milling&#8217;s importance, enabling greater efficiency through optimized toolpaths, reduced material waste via precise cuts, and the ability to handle intricate designs that were once prohibitively time-consuming.</p>"
       }
     ],
-    "appendHtml": "<p>For a component example, review the drawing requirements for <a href=\"/custom-cnc-parts/motor-shaft\">motor shafts with machined features</a>.</p>",
+    "appendHtml": "",
     "insertionBefore": null
   },
   "thread-milling-vs-tapping": {
@@ -318,7 +318,7 @@ export const blogContextLinks = {
         "after": "<p>Over the years, precision <a href=\"/blog/cnc-turning\">CNC turning</a> has become my go-to solution when cylindrical geometry, ultra-high accuracy, and cost efficiency are non-negotiable. Mastering it can shorten development cycles, slash scrap rates by up to 40%, and give you a genuine competitive edge.</p>"
       }
     ],
-    "appendHtml": "<p>For a component example, review the drawing requirements for <a href=\"/custom-cnc-parts/stainless-steel-precision-turning-shaft\">precision turned stainless steel shafts</a>.</p>",
+    "appendHtml": "",
     "insertionBefore": "<h2 class=\"wp-block-heading\" id=\"section-13-references\"><strong>References</strong> </h2>"
   },
   "cnc-boring": {
@@ -412,7 +412,7 @@ export const blogContextLinks = {
   },
   "cnc-lathe-vs-mill": {
     "changes": [],
-    "appendHtml": "<p>For a component example, review the drawing requirements for <a href=\"/custom-cnc-parts/motor-shaft\">custom motor shafts</a>.</p>",
+    "appendHtml": "",
     "insertionBefore": null
   },
   "choose-cnc-machining-company": {
@@ -427,7 +427,7 @@ export const blogContextLinks = {
   },
   "complex-cnc-machining-tasks": {
     "changes": [],
-    "appendHtml": "<p>For components combining difficult-to-access milled features and turned fits, review our <a href=\"/services/cnc-turning-and-milling\">CNC turning and milling service</a> with the part drawing, material, quantity, and inspection requirements.</p><p>For a component example, review the drawing requirements for <a href=\"/custom-cnc-parts/precision-actuator-parts\">precision actuator components</a>.</p>",
+    "appendHtml": "<p>For components combining difficult-to-access milled features and turned fits, review our <a href=\"/services/cnc-turning-and-milling\">CNC turning and milling service</a> with the part drawing, material, quantity, and inspection requirements.</p>",
     "insertionBefore": "<h2 class=\"wp-block-heading\" id=\"section-21-summary\">Summary</h2>"
   },
   "cnc-near-me-vs-online-cnc-machining": {
@@ -472,12 +472,12 @@ export const blogContextLinks = {
   },
   "aerospace-cnc-machining": {
     "changes": [],
-    "appendHtml": "<p>For small aerospace pins, shafts, and fittings, review our <a href=\"/services/swiss-machining\">Swiss machining service</a> with the part drawing, material, quantity, and inspection requirements.</p><p>For a component example, review the drawing requirements for <a href=\"/custom-cnc-parts/aerospace-precision-shafts\">aerospace precision shafts</a>.</p>",
+    "appendHtml": "<p>For small aerospace pins, shafts, and fittings, review our <a href=\"/services/swiss-machining\">Swiss machining service</a> with the part drawing, material, quantity, and inspection requirements.</p>",
     "insertionBefore": null
   },
   "cnc-machining-for-automotive-industry": {
     "changes": [],
-    "appendHtml": "<p>For vehicle parts with controlled diameters and milled interfaces, review our <a href=\"/services/cnc-turning-and-milling\">CNC turning and milling service</a> with the part drawing, material, quantity, and inspection requirements.</p><p>For a component example, review the drawing requirements for <a href=\"/custom-cnc-parts/motor-shaft\">custom motor shafts</a>.</p>",
+    "appendHtml": "<p>For vehicle parts with controlled diameters and milled interfaces, review our <a href=\"/services/cnc-turning-and-milling\">CNC turning and milling service</a> with the part drawing, material, quantity, and inspection requirements.</p>",
     "insertionBefore": null
   },
   "cnc-machining-robot-parts": {
@@ -585,7 +585,7 @@ export const blogContextLinks = {
   },
   "surface-roughness": {
     "changes": [],
-    "appendHtml": "<p>For parts with defined sealing, sliding, or mating surfaces, review our <a href=\"/services/cnc-turning-and-milling\">CNC turning and milling service</a> with the part drawing, material, quantity, and inspection requirements.</p><p>For a component example, review the drawing requirements for <a href=\"/custom-cnc-parts/stainless-steel-precision-turning-shaft\">precision turned stainless steel shafts</a>.</p><p>For the related process and design context, see the <a href=\"/blog/surface-finish-chart\">surface roughness reference chart</a>.</p>",
+    "appendHtml": "<p>For parts with defined sealing, sliding, or mating surfaces, review our <a href=\"/services/cnc-turning-and-milling\">CNC turning and milling service</a> with the part drawing, material, quantity, and inspection requirements.</p><p>For the related process and design context, see the <a href=\"/blog/surface-finish-chart\">surface roughness reference chart</a>.</p>",
     "insertionBefore": null
   },
   "surface-finish-symbols": {

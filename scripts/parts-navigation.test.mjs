@@ -10,13 +10,13 @@ test('every live part belongs to one nonempty category and reviewed ambiguous pa
   assert.equal(new Set(catalogParts.map(p=>p.slug)).size,catalogParts.length);
   assert.equal(catalogCategories.reduce((sum,c)=>sum+c.count,0),catalogParts.length);
   assert.equal(catalogCategories.length,8);
-  for(const [slug,expected] of Object.entries({'ev-charging-gun':'pins','ev-charging-plug':'pins','liquid-cooling-connectors':'fittings','bearing-housing':'housings','screw-threaded-sleeve':'bushings','titanium-swiss-screw-machined-parts':'components','humanoid-robot-finger-joints':'structures','hydraulic-cylinder-piston-machining':'structures'})){
+  for(const [slug,expected] of Object.entries({'connector-pins':'pins','brass-contact-pins':'pins','liquid-cooling-connectors':'fittings','bearing-housing':'housings','screw-threaded-sleeve':'bushings','titanium-swiss-screw-machined-parts':'components','humanoid-robot-finger-joints':'structures','hydraulic-cylinder-piston-machining':'structures'})){
     assert.equal(catalogParts.find(p=>p.slug===slug)?.category,expected,slug);
   }
   assert.equal(classifyPart({slug:'gearbox-housing'}).id,'housings');
 });
 test('Custom Parts navigation points to the existing directory and all eight valid category filters',()=>{
-  const nav=getSiteNavigation('/custom-cnc-parts/motor-shaft');
+  const nav=getSiteNavigation('/custom-cnc-parts/bearing-housing');
   const entry=nav.find(n=>n.label==='Custom Parts');
   assert.equal(entry.href,'/custom-cnc-parts');assert.equal(entry.active,true);
   assert.equal(entry.children.length,8);
@@ -48,14 +48,14 @@ function clientFor(search){
   return {elements,buttons,history};
 }
 test('category menu deep links render the correct parts, heading and filtered pagination',()=>{
-  const {elements}=clientFor('?type=pins&p=2');
-  const pins=catalogParts.filter(p=>p.category==='pins');
-  assert.equal(elements.get('[data-pl-heading]').textContent,'Pins & Contacts');
+  const {elements}=clientFor('?type=components&p=2');
+  const parts=catalogParts.filter(p=>p.category==='components');
+  assert.equal(elements.get('[data-pl-heading]').textContent,'Custom Machined Components');
   const html=elements.get('[data-pl-results]').innerHTML;
-  for(const part of pins.slice(24))assert.ok(html.includes(part.href));
+  for(const part of parts.slice(24))assert.ok(html.includes(part.href));
   assert.ok(!html.includes('/custom-cnc-parts/liquid-cooling-connectors'));
-  assert.match(elements.get('[data-pl-count]').textContent,new RegExp(`of ${pins.length} parts`));
-  assert.match(elements.get('[data-pl-pagination]').innerHTML,/type=pins/);
+  assert.match(elements.get('[data-pl-count]').textContent,new RegExp(`of ${parts.length} parts`));
+  assert.match(elements.get('[data-pl-pagination]').innerHTML,/type=components/);
   assert.doesNotMatch(elements.get('[data-pl-pagination]').innerHTML,/#parts-catalog/);
 });
 test('switching category from a filtered result updates the URL and displayed products',()=>{
