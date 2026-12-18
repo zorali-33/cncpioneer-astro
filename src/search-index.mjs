@@ -1,9 +1,8 @@
 import { nativeParts } from "./data/nativeParts.mjs";
 import { productContent } from "./data/productContent.mjs";
 import { nativeMaterials } from "./data/nativeMaterials.mjs";
-import { nativeIndustries } from "./data/nativeIndustries.mjs";
+import { industryCards } from "./data/industryNavigation.mjs";
 import { isRetiredProduct } from "./data/productRedirects.mjs";
-import { isRetiredIndustry } from "./data/industryRedirects.mjs";
 import {blogCategories,blogCategoryFor} from './data/blogCategories.mjs';
 
 const entities = { amp: "&", quot: '"', apos: "'", lt: "<", gt: ">", nbsp: " ", ndash: "–", mdash: "—", rsquo: "’", lsquo: "‘", ldquo: "“", rdquo: "”" };
@@ -21,7 +20,6 @@ const trimDescription = (value) => {
 export function buildSearchIndex(articles = []) {
   const pages = [
     ...blogCategories.map(category=>({title:category.title,href:category.href,type:'resources',description:category.description,keywords:`blog category guides ${category.name}`})),
-    { title: 'Automation Equipment cnc machining services', href: '/industries/automation-equipment', type: 'industries', description: 'Custom plates, brackets, shafts, fixtures and gripper fingers for special-purpose machine builders.', keywords: 'automation equipment custom machine BOM fixtures tooling gripper manifold non-standard special purpose' },
     { title: "CNC Turning and Milling", href: "/services/cnc-turning-and-milling", type: "services", description: "Combined turning and milling for custom precision components, prototypes and production.", keywords: "mill turn lathe 5 axis machining" },
     { title: "Swiss Machining", href: "/services/swiss-machining", type: "services", description: "Precision Swiss turning for small, complex parts, pins, shafts and connectors.", keywords: "swiss screw turning sliding headstock" },
     { title: "3-Axis CNC Machining Services", href: "/services/3-axis-cnc-machining", type: "services", description: "Custom milling for metal and engineering plastic plates, brackets, frames and pocketed parts.", keywords: "3 axis three axis CNC milling machining plates brackets pockets" },
@@ -29,7 +27,7 @@ export function buildSearchIndex(articles = []) {
     { title: "Custom CNC Parts Library", href: "/custom-cnc-parts", type: "parts", description: "Browse CNC machined parts by component type, material and process.", keywords: "catalog products library" },
     { title: "CNC Machining Services", href: "/services", type: "services", description: "Explore machining processes and discuss your drawing requirements." },
     { title: "CNC Machining Materials", href: "/materials", type: "materials", description: "Explore aluminum, stainless steel, titanium, brass and engineering plastics." },
-    { title: "Industries We Serve", href: "/industries", type: "industries", description: "Explore CNC machining for aerospace, medical, semiconductor, automotive and other industries." },
+    { title: "Industries We Serve", href: "/industries", type: "industries", description: "Explore CNC machining for automation, robotics, semiconductor, electronics, medical and industrial equipment." },
     { title: "Resources & Engineering Guides", href: "/resources", type: "resources", description: "Machining resources, design guidance and answers to common questions." },
     { title: "CNC Machining FAQ", href: "/resources/faqs", type: "resources", description: "Questions about drawings, materials, quotations, manufacturing and inspection." },
     { title: "Equipment List", href: "/resources/equipment-list", type: "resources", description: "Download equipment and inspection lists grouped by CNC turning and milling and Swiss machining services.", keywords: "equipment machines machine list CNC turning milling mill turn Swiss machining lathe measurement metrology inspection PDF" },
@@ -41,7 +39,7 @@ export function buildSearchIndex(articles = []) {
       keywords: `${page.slug.replaceAll("-", " ")} ${page.title} ${page.seo.title}`,
     })),
     ...nativeMaterials.map(page => ({ title: page.hero.title, href: `/materials/${page.slug}`, type: "materials", description: page.seo.description, keywords: page.slug.replaceAll("-", " ") })),
-    ...nativeIndustries.filter(page => !isRetiredIndustry(`industries/${page.slug}`)).map(page => ({ title: page.hero.title, href: `/industries/${page.slug}`, type: "industries", description: page.seo.description, keywords: page.slug })),
+    ...industryCards.map(industry => ({ title: industry.label + " CNC Machining", href: industry.href, type: "industries", description: industry.text, keywords: industry.label + " equipment machining custom parts" })),
     ...articles.map(article => ({ title: article.displayTitle || article.title, href: `/blog/${article.slug}`, type: "resources", description: `Engineering guide${blogCategoryFor(article.slug)?` · ${blogCategoryFor(article.slug).name}`:''} from the CNCPioneer machining resource library.`, keywords: `${article.slug.replaceAll("-", " ")} ${blogCategoryFor(article.slug)?.name||''}` })),
   ];
   return [...new Map(pages.map(page => [page.href, {

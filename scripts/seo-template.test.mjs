@@ -12,7 +12,7 @@ test('page identities and navigation preserve URL semantics', () => {
   assert.equal(normalizeInternalHref('http://127.0.0.1:4321/materials/'), '/materials');
   assert.equal(normalizeInternalHref('/blog/index.html'), '/blog');
   assert.equal(normalizeInternalHref('?s=steel', '/search'), '/search?s=steel');
-  assert.equal(normalizeInternalHref('/blog/medical-swiss-machining'), '/industries/medical-swiss-machining');
+  assert.equal(normalizeInternalHref('/blog/medical-swiss-machining'), '/industries/medical');
   for (const value of ['https://example.com/blog/', '//example.com/blog/', 'mailto:info@cncpioneer.com', 'tel:+8613725562746', '#steel', '/wp-content/uploads/a.jpg?size=2', '/files/drawing.step', '/blog/a/feed/']) assert.equal(normalizeInternalHref(value), value);
 });
 

@@ -1,0 +1,71 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import QuoteCta from './QuoteCta.astro';
+import { jsonLd } from '../../data/articleSchema.mjs';
+import '../../styles/automation-equipment.css';
+
+const { profile, slug } = Astro.props;
+const seo = {
+  title: profile.title + ' | CNCPioneer',
+  description: profile.description,
+  canonical: '/industries/' + slug,
+  type: 'website',
+  image: profile.image,
+};
+const faqSchema = {
+  '@context':'https://schema.org',
+  '@type':'FAQPage',
+  mainEntity:profile.faqs.map(([question,answer]) => ({'@type':'Question',name:question,acceptedAnswer:{'@type':'Answer',text:answer}})),
+};
+---
+<BaseLayout seo={seo}>
+  <script slot="head" type="application/ld+json" set:html={jsonLd(faqSchema)} />
+  <div class="automation-page">
+    <section class="ae-hero" aria-labelledby="equipment-title">
+      <div class="ae-shell">
+        <nav class="ae-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/industries">Industries</a><span aria-hidden="true">/</span><span aria-current="page">{profile.name}</span></nav>
+        <div class="ae-hero-grid">
+          <div>
+            <h1 id="equipment-title">{profile.title}</h1>
+            <p class="ae-lead">{profile.intro}</p>
+            <div class="ae-actions"><a class="ae-button" href="#equipment-quote">Send Your Drawings <span aria-hidden="true">→</span></a><a class="ae-button ae-outline" href="#equipment-parts">View Parts</a></div>
+          </div>
+          <figure><img src={profile.image} width="1200" height="900" alt={profile.imageAlt} loading="eager" fetchpriority="high" decoding="async"/><figcaption class="caption">Representative application illustration</figcaption></figure>
+        </div>
+      </div>
+    </section>
+    <section id="equipment-parts" class="ae-section ae-shell" aria-labelledby="equipment-parts-title">
+      <div class="ae-section-heading">
+        <div><h2 id="equipment-parts-title">Mechanical Parts We Machine</h2><p>Custom parts for your equipment drawings, with critical interfaces reviewed at quotation.</p></div>
+        <a class="ae-text-link" href="/custom-cnc-parts">Browse Custom CNC Parts <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="ae-parts-grid">
+        {profile.parts.map(part => <article><a href={part.href}><img src={part.image} width="800" height="600" alt={part.title} loading="lazy" decoding="async"/><h3>{part.title}</h3></a><p>{part.text}</p></article>)}
+      </div>
+      <p class="caption ae-image-note">Images illustrate representative geometries and equipment applications.</p>
+    </section>
+    <section class="ae-surface"><div class="ae-shell ae-section">
+      <div class="ae-section-heading"><div><h2>Drawing and Assembly Review</h2><p>Define the features that control installation and repeatability before releasing the order.</p></div></div>
+      <div class="ae-benefits">{profile.checks.map(([title,text]) => <article><h3>{title}</h3><p>{text}</p></article>)}</div>
+    </div></section>
+    <section class="ae-shell ae-section ae-capabilities" aria-labelledby="equipment-capabilities-title">
+      <figure><img src="/assets/images/cnc-machining-centers-equipment-photo.webp" width="733" height="549" alt="CNC machining centers in the factory equipment portfolio" loading="lazy" decoding="async"/><figcaption>Factory equipment photograph</figcaption></figure>
+      <div>
+        <h2 id="equipment-capabilities-title">Machining and Inspection</h2>
+        <p>We review each part by material, geometry, fixture access and required inspection.</p>
+        <dl>
+          <div><dt>Milling</dt><dd><a href="/services/3-axis-cnc-machining">3-axis milling</a> for plates, brackets and accessible pockets, and <a href="/services/5-axis-cnc-machining">5-axis milling</a> for angled and multi-face features.</dd></div>
+          <div><dt>Turning</dt><dd><a href="/services/cnc-turning-and-milling">CNC turning and milling</a> and <a href="/services/swiss-machining">Swiss machining</a> for pins, bushes and threaded components.</dd></div>
+          <div><dt>Materials</dt><dd>Aluminum, stainless steel, carbon and alloy steel, brass and engineering plastics, subject to drawing review.</dd></div>
+          <div><dt>Inspection</dt><dd>CMM, optical measurement and gauges. Confirm measurements, sampling and report requirements for the order.</dd></div>
+        </dl>
+        <a class="ae-text-link" href="/resources/equipment-list">View Equipment List <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+    <section class="ae-surface"><div class="ae-shell ae-section ae-faq">
+      <div><h2>Frequently Asked Questions</h2><p>For complete machine builds, explore our <a href="/industries/automation-equipment">automation equipment machining service</a>.</p></div>
+      <div>{profile.faqs.map(([question,answer]) => <details><summary>{question}<span aria-hidden="true">+</span></summary><p>{answer}</p></details>)}</div>
+    </div></section>
+  </div>
+  <QuoteCta id="equipment-quote" idPrefix={slug+'-project'} formName={profile.name+' Project Enquiry'} title="Request a Drawing Review" description="Send your drawings, material, quantities, critical dimensions and target delivery date. Include mating parts and any requested inspection records." />
+</BaseLayout>
