@@ -10,10 +10,10 @@ test('every live part belongs to one nonempty category and reviewed ambiguous pa
   assert.equal(new Set(catalogParts.map(p=>p.slug)).size,catalogParts.length);
   assert.equal(catalogCategories.reduce((sum,c)=>sum+c.count,0),catalogParts.length);
   assert.equal(catalogCategories.length,8);
-  for(const [slug,expected] of Object.entries({'connector-pins':'pins','brass-contact-pins':'pins','liquid-cooling-connectors':'fittings','bearing-housing':'housings','screw-threaded-sleeve':'bushings','titanium-swiss-screw-machined-parts':'components','humanoid-robot-finger-joints':'structures','hydraulic-cylinder-piston-machining':'structures'})){
+  for(const [slug,expected] of Object.entries({'connector-pins':'pins','brass-contact-pins':'pins','metric-thread-adapter':'fittings','bearing-housing':'housings','screw-threaded-sleeve':'bushings','titanium-swiss-screw-machined-parts':'components','humanoid-robot-finger-joints':'structures','hydraulic-cylinder-piston-machining':'structures'})){
     assert.equal(catalogParts.find(p=>p.slug===slug)?.category,expected,slug);
   }
-  assert.equal(classifyPart({slug:'gearbox-housing'}).id,'housings');
+  assert.equal(classifyPart({slug:'bearing-housing'}).id,'housings');
 });
 test('Custom Parts navigation points to the existing directory and all eight valid category filters',()=>{
   const nav=getSiteNavigation('/custom-cnc-parts/bearing-housing');
@@ -53,7 +53,7 @@ test('category menu deep links render the correct parts, heading and filtered pa
   assert.equal(elements.get('[data-pl-heading]').textContent,'Custom Machined Components');
   const html=elements.get('[data-pl-results]').innerHTML;
   for(const part of parts.slice(24))assert.ok(html.includes(part.href));
-  assert.ok(!html.includes('/custom-cnc-parts/liquid-cooling-connectors'));
+  assert.ok(!html.includes('/custom-cnc-parts/metric-thread-adapter'));
   assert.match(elements.get('[data-pl-count]').textContent,new RegExp(`of ${parts.length} parts`));
   assert.match(elements.get('[data-pl-pagination]').innerHTML,/type=components/);
   assert.doesNotMatch(elements.get('[data-pl-pagination]').innerHTML,/#parts-catalog/);

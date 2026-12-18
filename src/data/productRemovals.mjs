@@ -21,6 +21,16 @@ export const removedProductSlugs = new Set([
   'reducer-shaft',
   'stainless-steel-precision-turning-shaft',
   'aluminum-shafts-cnc-turning',
+  'motor-housings',
+  'electric-motor-stator-housing-machining',
+  'gearbox-housing',
+  'battery-housings',
+  'chassis',
+  'ev-housing-cnc-machining',
+  'liquid-cooling-plate',
+  'liquid-cooling-connectors',
+  'heat-sinks',
+  'cnc-custom-aluminum-shift-knob',
 ]);
 export const removedProductRoutes = [...removedProductSlugs].map(slug => `/custom-cnc-parts/${slug}`);
 export const isRemovedProductRoute = route => removedProductRoutes.includes(`/${route.replace(/^\/+|\/+$/g, '')}`);

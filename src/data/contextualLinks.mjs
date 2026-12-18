@@ -13,7 +13,6 @@ const rules = [
   ['/custom-cnc-parts/semiconductor-probe-pin', /\bsemiconductor probe pins?\b/i, 'topic'],
   ['/custom-cnc-parts/robotic-machining-cells', /\brobotic machining cells?\b/i, 'topic'],
   ['/custom-cnc-parts/radar-systems-parts-machining', /\bradar (?:system )?(?:components|parts)\b/i, 'topic'],
-  ['/custom-cnc-parts/cnc-custom-aluminum-shift-knob', /\balumin(?:um|ium) shift knobs?\b/i, 'topic'],
   ['/custom-cnc-parts/5-axis-cnc-machining-mechanical-parts', /\b5-axis machined mechanical parts\b/i, 'topic'],
   ['/industries/oil-gas-swiss-machining', /\bSwiss machining for oil and gas\b/i, 'topic'],
   ['/industries/defense-swiss-machining', /\bSwiss machining for defen[sc]e\b/i, 'topic'],
@@ -27,7 +26,7 @@ const rules = [
 const bridges = {
   '/industries/semiconductor': ['Handling fixtures, guides', ' See the <a href="/blog/cnc-machining-for-semiconductor-industry">semiconductor machining guide</a> for more component examples and inspection considerations.'],
   '/services/5-axis-cnc-machining': ['Angled features, contoured surfaces', ' Examples to review include <a href="/custom-cnc-parts/5-axis-cnc-machining-mechanical-parts">multi-face mechanical parts</a> and components used in <a href="/custom-cnc-parts/robotic-machining-cells">robotic machining cells</a>.'],
-  '/services/cnc-turning-and-milling': ['For parts that combine turned diameters', ' Part families include <a href="/custom-cnc-parts/cnc-turning-precision-washers">precision turned washers</a>, <a href="/custom-cnc-parts/screw-threaded-sleeve">threaded sleeves</a> and <a href="/custom-cnc-parts/cnc-custom-aluminum-shift-knob">custom aluminum shift knobs</a>; each requires its own drawing review.'],
+  '/services/cnc-turning-and-milling': ['For parts that combine turned diameters', ' Part families include <a href="/custom-cnc-parts/cnc-turning-precision-washers">precision turned washers</a>, <a href="/custom-cnc-parts/screw-threaded-sleeve">threaded sleeves</a> and <a href="/custom-cnc-parts/metric-thread-adapter">metric thread adapters</a>; each requires its own drawing review.'],
   '/services/swiss-machining': ['Custom pins, shafts, terminals', ' For an application-specific starting point, see <a href="/custom-cnc-parts/semiconductor-probe-pin">semiconductor probe pins</a>, <a href="/industries/defense-swiss-machining">small turned defense components</a> or <a href="/industries/oil-gas-swiss-machining">Swiss-machined oil and gas components</a>.'],
   '/industries/defense': ['Get defense precision', ' For radar-related hardware, see <a href="/custom-cnc-parts/radar-systems-parts-machining">radar system component machining</a>.'],
   '/materials/nylon-cnc-machining': ['Nylon parts should be quoted', ' If the drawing specifies PA66, review the grade-specific considerations for <a href="/materials/nylon-66-cnc-machining">Nylon 66 machining</a>.'],
