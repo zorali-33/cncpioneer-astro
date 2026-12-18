@@ -28,12 +28,12 @@ test('nested blog breadcrumbs preserve outer layout and do not create nested nav
 });
 
 test('visible industry parent links are retained and match BreadcrumbList data',()=>{
- const route='/industries/automotive-swiss-machining';
- const source=html('<nav aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/industries">Industries</a> / <a href="/industries/automotive">Automotive</a> / <span>Automotive Swiss Machining</span></nav><h1>Automotive Swiss Machining</h1>');
+ const route='/industries/medical/equipment-example';
+ const source=html('<nav aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/industries">Industries</a> / <a href="/industries/medical">Medical</a> / <span>Equipment Example</span></nav><h1>Equipment Example</h1>');
  const result=applyPageSeoTemplate(applySiteBreadcrumbs(source,route),route);
  const schema=JSON.parse(result.match(/<script type="application\/ld\+json" data-site-breadcrumb>([\s\S]*?)<\/script>/)[1]);
- assert.deepEqual(schema.itemListElement.map(c=>c.name),['Home','Industries','Automotive','Automotive Swiss Machining']);
- assert.ok(result.includes('href="/industries/automotive"'));
+ assert.deepEqual(schema.itemListElement.map(c=>c.name),['Home','Industries','Medical','Equipment Example']);
+ assert.ok(result.includes('href="/industries/medical"'));
 });
 
 test('paginated archives show a linked parent and the current page number',()=>{

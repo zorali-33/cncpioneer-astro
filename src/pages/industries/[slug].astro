@@ -4,7 +4,7 @@ import { nativeIndustries } from "../../data/nativeIndustries.mjs";
 import { isRetiredIndustry } from "../../data/industryRedirects.mjs";
 
 export function getStaticPaths() {
-  return nativeIndustries.filter((page) => !isRetiredIndustry(`industries/${page.slug}`)).map((page) => ({
+  return nativeIndustries.filter((page) => !isRetiredIndustry(`industries/${page.slug}`) && !["consumer-electronics","medical"].includes(page.slug)).map((page) => ({
     params: { slug: page.slug },
     props: { page },
   }));

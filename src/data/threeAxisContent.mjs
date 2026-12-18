@@ -44,7 +44,7 @@ export const processSteps = [
 export const industries = [
   {title:'Robotics & Automation', text:'Mounting plates, connecting brackets, fixtures and equipment frames.', href:'/industries/robotics'},
   {title:'Semiconductor Equipment', text:'Equipment baseplates, covers, mounting blocks and accessible pocketed parts.', href:'/industries/semiconductor'},
-  {title:'Automotive & EV Equipment', text:'Test fixtures, assembly tooling and equipment mounting brackets.', href:'/industries/automotive'},
+  {title:'Industrial Machinery', text:'Machine mounting blocks, equipment covers, fixture plates and support brackets.', href:'/industries/industrial-machinery'},
   {title:'Electronics & Instrumentation', text:'Enclosures, panels, covers and mounting interfaces.', href:'/industries/consumer-electronics'},
 ];
 

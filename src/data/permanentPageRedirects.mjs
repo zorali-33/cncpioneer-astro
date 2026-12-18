@@ -15,7 +15,7 @@ export const permanentPageRedirects = {
   '/blog/cnc-locating-pinsi': '/blog/cnc-locating-pins',
   '/blog/cnc-machining-defense': '/blog/cnc-milling-and-turning-defense',
   '/blog/cnc-milling-parts': '/blog/cnc-milling-machine-parts',
-  '/blog/medical-swiss-machining': '/industries/medical-swiss-machining',
+  '/blog/medical-swiss-machining': '/industries/medical',
   '/custom-cnc-parts/cnc-turning-milling-parts': '/custom-cnc-parts/cnc-turning-and-milling-parts',
   '/custom-cnc-parts/machined-contacts': '/custom-cnc-parts/precision-connector-contacts',
   '/custom-cnc-parts/aluminum-alloy-5-axis-cnc-machining': '/custom-cnc-parts/5-axis-aluminum-cnc-machining-parts',

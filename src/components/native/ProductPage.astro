@@ -7,6 +7,7 @@ import ProductQuality from "./FlangeQualityControl.astro";
 import ProductFaq from "./FlangeFaq.astro";
 import { productContent } from "../../data/productContent.mjs";
 import { getProductMaterialLinks } from "../../data/productMaterialLinks.mjs";
+import { isRemovedIndustry } from "../../data/industryRedirects.mjs";
 
 const { page, related = [], applicationsLink = null } = Astro.props;
 const product = productContent[page.slug];
@@ -22,14 +23,14 @@ const industryNames = {
 };
 const applicationGroups = new Map();
 for (const card of product.applications) {
-  if (!card.href) continue;
+  if (!card.href || isRemovedIndustry(card.href)) continue;
   const group = applicationGroups.get(card.href);
   if (group) group.count += 1;
   else applicationGroups.set(card.href, { card, count: 1 });
 }
 // Keep each repeated destination once below the cards. Other industry links
 // stay on their own cards; an explicit page override keeps its chosen layout.
-const applicationFooterLinks = industryLinksOnEveryCard ? [] : applicationsLink ? [applicationsLink] : [...applicationGroups.values()]
+const applicationFooterLinks = industryLinksOnEveryCard ? [] : applicationsLink && !isRemovedIndustry(applicationsLink.href) ? [applicationsLink] : [...applicationGroups.values()]
   .filter((group) => group.count > 1)
   .map(({ card }) => {
     const industry = industryNames[card.href.split("/").pop()] || (card.industry || card.title).toLowerCase();
@@ -40,7 +41,7 @@ const applicationFooterLinks = industryLinksOnEveryCard ? [] : applicationsLink 
     };
   });
 const footerIndustryHrefs = new Set(applicationFooterLinks.map((link) => link.href));
-const hasCardIndustryLink = (card) => Boolean(card.href) && (industryLinksOnEveryCard || (!applicationsLink && !footerIndustryHrefs.has(card.href)));
+const hasCardIndustryLink = (card) => Boolean(card.href) && !isRemovedIndustry(card.href) && (industryLinksOnEveryCard || (!applicationsLink && !footerIndustryHrefs.has(card.href)));
 const heroTitle = product.h1 || product.label;
 const titleWords = heroTitle.split(/\s+/);
 const accentWords = titleWords.length > 5 ? 3 : titleWords.length > 2 ? 2 : 1;
@@ -137,7 +138,7 @@ const heroTrust = product.heroTrust || [
         <div class="portfolio-grid parts-grid">
           {product.applicationDetail.cards.map((card) => <article class="portfolio-card"><div class="portfolio-image"><img src={card.image} alt={card.title} loading="lazy" /></div><h3>{card.title}</h3><p>{card.text}</p></article>)}
         </div>
-        <div class="application-industry-cta"><p>{product.applicationDetail.note}</p><a class="industry-overview-link" href={product.applicationDetail.industryLink.href}>{product.applicationDetail.industryLink.label}<span aria-hidden="true"> →</span></a></div>
+        {!isRemovedIndustry(product.applicationDetail.industryLink.href) && <div class="application-industry-cta"><p>{product.applicationDetail.note}</p><a class="industry-overview-link" href={product.applicationDetail.industryLink.href}>{product.applicationDetail.industryLink.label}<span aria-hidden="true"> →</span></a></div>}
       </div>
     </section>}
 

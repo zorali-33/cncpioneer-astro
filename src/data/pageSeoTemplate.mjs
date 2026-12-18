@@ -5,6 +5,7 @@ import { getPageModifiedTime } from './pageDates.mjs';
 import { jsonLd } from './articleSchema.mjs';
 import {getReviewedSeo} from './pageSeoOverrides.mjs';
 import { isRemovedProductRoute } from './productRemovals.mjs';
+import { isRemovedIndustry } from './industryRedirects.mjs';
 import {blogCategoryById} from './blogCategories.mjs';
 
 const sectionNames = { blog: 'Blog', 'custom-cnc-parts': 'Custom CNC Parts', materials: 'Materials', industries: 'Industries', services: 'Services', resources: 'Resources' };
@@ -80,7 +81,7 @@ export function applyPageSeoTemplate(html, pathname) {
     if (['a', 'area'].includes(node.name) && node.attributes.href !== undefined && node.attributes.download === undefined) {
       const original = attr(node, 'href');
       const normalized = normalizeInternalHref(original, route);
-      if (node.name === 'a' && isRemovedProductRoute(normalized.split(/[?#]/)[0])) {
+      if (node.name === 'a' && (isRemovedProductRoute(normalized.split(/[?#]/)[0]) || isRemovedIndustry(normalized.split(/[?#]/)[0]))) {
         replaceTag(node, '');
         if (node.loc[1]) edits.push({ start: node.loc[1].start, end: node.loc[1].end, replacement: '' });
       } else if (normalized !== original) replaceAttribute(node, 'href', normalized);

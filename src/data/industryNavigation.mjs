@@ -1,22 +1,14 @@
+export const industryCards = [
+  {label:'Automation Equipment',slug:'automation-equipment',image:'automation-parts-hero',text:'Custom fixtures, locating components and mounting parts for special-purpose machine builders.'},
+  {label:'Industrial Robotics',slug:'robotics',image:'cnc-machining-robotics',text:'Gripper fingers, brackets, bearing interfaces and mechanical mounting hardware.'},
+  {label:'Semiconductor Equipment',slug:'semiconductor',image:'semiconductor-industry',text:'Precision mounting, handling and locating components for process and inspection equipment.'},
+  {label:'Consumer Electronics Equipment',slug:'consumer-electronics',image:'automation-equipment-test-fixture',text:'Assembly nests, test fixtures, probe mounts and equipment enclosures.'},
+  {label:'Medical Equipment',slug:'medical',image:'medical-device-assembly-scene',text:'Mechanical support, positioning, guiding and connection parts for equipment assemblies.'},
+  {label:'Industrial Machinery',slug:'industrial-machinery',image:'automation-fixture-set-packing',text:'Machine mounting plates, support blocks, bushings and custom mechanical hardware.'},
+].map(industry => ({...industry,href:'/industries/'+industry.slug}));
+
 export const industryNavigation = [
-  {label:'Aerospace & Defense',children:[
-    {label:'Aerospace',href:'/industries/aerospace'},
-    {label:'Defense',href:'/industries/defense'},
-    {label:'eVTOL',href:'/industries/evtol'},
-    {label:'Satellites',href:'/industries/satellites'},
-  ]},
-  {label:'Industrial & Transportation',children:[
-    {label:'Automation Equipment Parts',href:'/industries/automation-equipment'},
-    {label:'Automotive',href:'/industries/automotive'},
-    {label:'Robotics',href:'/industries/robotics'},
-    {label:'Humanoid Robotics',href:'/industries/humanoid-robot-cnc-machining'},
-    {label:'Oil & Gas',href:'/industries/oil-gas'},
-    {label:'Railway',href:'/industries/railway'},
-  ]},
-  {label:'Medical & Electronics',children:[
-    {label:'Medical',href:'/industries/medical'},
-    {label:'Semiconductor',href:'/industries/semiconductor'},
-    {label:'Consumer Electronics',href:'/industries/consumer-electronics'},
-    {label:'Server',href:'/industries/server'},
-  ]},
+  {label:'Automation & Robotics',children:industryCards.slice(0,2)},
+  {label:'Electronics Equipment',children:industryCards.slice(2,4)},
+  {label:'Medical & Industrial Equipment',children:industryCards.slice(4,6)},
 ];

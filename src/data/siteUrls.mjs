@@ -14,7 +14,7 @@ export const legacyRetiredPages = {
   '/blog/cnc-locating-pinsi': '/blog/cnc-locating-pins',
   '/blog/cnc-machining-defense': '/blog/cnc-milling-and-turning-defense',
   '/blog/cnc-milling-parts': '/blog/cnc-milling-machine-parts',
-  '/blog/medical-swiss-machining': '/industries/medical-swiss-machining',
+  '/blog/medical-swiss-machining': '/industries/medical',
   '/blog/swiss-machining-defense': '/services/swiss-machining',
 };
 export const retiredPageTargets = {
