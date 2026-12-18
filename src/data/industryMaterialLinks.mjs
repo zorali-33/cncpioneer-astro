@@ -29,7 +29,7 @@ function getStandardIndustryMaterialLinks(material) {
     const description = `${name} ${spec}`;
     const grades = ['625', '718'].filter((grade) => description.includes(grade));
     if (grades.length) return grades.map((grade) => link(`Inconel ${grade}`, `inconel-${grade}-cnc-machining`));
-    return [link('Inconel', 'inconel-cnc-machining'), link('Nickel', 'nickel-swiss-machining')];
+    return [link('Inconel', 'inconel-cnc-machining')];
   }
   if (['Plastic', 'Engineering Plastics'].includes(tab)) {
     const options = [
@@ -55,10 +55,6 @@ const swissDestinations = {
   'stainless-steel-cnc-machining': ['Stainless Steel', 'stainless-steel-swiss-machining'],
   'brass-cnc-machining': ['Brass', 'brass-swiss-machining'],
   'peek-cnc-machining': ['PEEK', 'peek-swiss-machining'],
-  'inconel-cnc-machining': ['Nickel', 'nickel-swiss-machining'],
-  'inconel-625-cnc-machining': ['Nickel', 'nickel-swiss-machining'],
-  'inconel-718-cnc-machining': ['Nickel', 'nickel-swiss-machining'],
-  'nickel-swiss-machining': ['Nickel', 'nickel-swiss-machining'],
 };
 
 export function getIndustryMaterialLinks(material, { process = 'cnc' } = {}) {

@@ -2,4 +2,8 @@
 export const materialRedirects = {
   "/materials/6061-aluminum-cnc-machining": "/materials/6061-t6-aluminum-cnc-machining"
 };
-export const isRetiredMaterial = route => Object.hasOwn(materialRedirects, `/${route.replace(/^\/+|\/+$/g, "")}`);
+export const removedMaterialRoutes = new Set(['/materials/nickel-swiss-machining']);
+export const isRetiredMaterial = route => {
+  const path = `/${route.replace(/^\/+|\/+$/g, "")}`;
+  return Object.hasOwn(materialRedirects, path) || removedMaterialRoutes.has(path);
+};
