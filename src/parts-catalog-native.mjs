@@ -21,7 +21,7 @@ const titleOverrides = {
 const featured = [
   "stainless-steel-cnc-turning-flanges", "brass-contact-pins",
   "titanium-swiss-screw-machined-parts", "aluminium-alloy-cnc-turning-bushing",
-  "stainless-steel-precision-turning-shaft", "5-axis-aluminum-cnc-machining-parts",
+  "5-axis-aluminum-cnc-machining-parts",
   "brass-pipe-fittings", "robot-actuator-housings", "aerospace-fasteners",
   "semiconductor-probe-pin", "bronze-sleeve-bushings", "stainless-steel-fittings",
 ];

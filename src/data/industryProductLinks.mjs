@@ -1,5 +1,6 @@
 import { nativeParts } from './nativeParts.mjs';
 import { isRetiredProduct } from './productRedirects.mjs';
+import { isRemovedProductRoute } from './productRemovals.mjs';
 
 // Reviewed destinations for industry cards that did not have product links.
 // Keep existing product links, layouts, descriptions and suitable product photos.
@@ -119,13 +120,16 @@ const activeProducts = new Set(nativeParts
 export const hasIndustryProductLinks = (slug) => Object.hasOwn(industryProductLinks, slug);
 
 export function withIndustryProductLinks(slug, detail) {
-  const destinations = industryProductLinks[slug];
-  if (!destinations || !detail?.parts) return detail;
+  const destinations = industryProductLinks[slug] || {};
+  if (!detail?.parts) return detail;
   return {
     ...detail,
     parts: {
       ...detail.parts,
-      items: detail.parts.items.map((part) => {
+      items: detail.parts.items.filter(part => {
+        const destination = destinations[part.title];
+        return !isRemovedProductRoute(part.href || (destination ? `/custom-cnc-parts/${destination.slug}` : ""));
+      }).map((part) => {
         if (part.href) return part;
         const destination = destinations[part.title];
         if (!destination) return part;

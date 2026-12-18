@@ -1338,8 +1338,8 @@ export const productScopeMetadata = {
   }
 };
 export function applyProductScopeCorrections(content) {
-  for (const slug of Object.keys(content)) if (isRemovedProductRoute(`/custom-cnc-parts/${slug}`)) delete content[slug];
   for (const [slug, product] of Object.entries(productScopeCorrections)) content[slug] = { ...structuredClone(product), scopeReviewed: true };
+  for (const slug of Object.keys(content)) if (isRemovedProductRoute(`/custom-cnc-parts/${slug}`)) delete content[slug];
 }
 export function applyProductScopeMetadata(pages) {
   for (let i = pages.length - 1; i >= 0; i--) if (isRemovedProductRoute(`/custom-cnc-parts/${pages[i].slug}`)) pages.splice(i, 1);

@@ -1,5 +1,6 @@
 import { productContent } from "./productContent.mjs";
 import { nativeParts } from "./nativeParts.mjs";
+import { isRemovedProductRoute } from "./productRemovals.mjs";
 
 const relatedProductSlugs = {
   "brass-swiss-machining": [
@@ -32,9 +33,9 @@ const productCardImages = {
 
 export function getMaterialRelatedParts(materialSlug, fallbackParts) {
   const slugs = relatedProductSlugs[materialSlug];
-  if (!slugs) return fallbackParts;
+  if (!slugs) return fallbackParts.filter(part => !part.href || !isRemovedProductRoute(part.href));
 
-  return slugs.map((slug) => {
+  return slugs.filter(slug => !isRemovedProductRoute(`/custom-cnc-parts/${slug}`)).map((slug) => {
     const product = productContent[slug];
     const nativeProduct = nativeParts.find((part) => part.slug === slug);
     const name = product?.label || nativeProduct?.title;
