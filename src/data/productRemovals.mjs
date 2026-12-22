@@ -31,6 +31,10 @@ export const removedProductSlugs = new Set([
   'liquid-cooling-connectors',
   'heat-sinks',
   'cnc-custom-aluminum-shift-knob',
+  'dental-implant-manufacturing',
+  'introducer-needles',
+  'planetary-gearbox',
+  'robot-shaft-parts',
 ]);
 export const removedProductRoutes = [...removedProductSlugs].map(slug => `/custom-cnc-parts/${slug}`);
 export const isRemovedProductRoute = route => removedProductRoutes.includes(`/${route.replace(/^\/+|\/+$/g, '')}`);

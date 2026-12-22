@@ -23,7 +23,6 @@ export const permanentPageRedirects = {
   '/custom-cnc-parts/server-parts': '/custom-cnc-parts/server-components',
   '/custom-cnc-parts/custom-flange-manufacturing': '/custom-cnc-parts/flanges',
   '/custom-cnc-parts/harmonic-drive-components': '/custom-cnc-parts/harmonic-drive-gearbox',
-  '/custom-cnc-parts/planetary-gearbox-components': '/custom-cnc-parts/planetary-gearbox',
   '/custom-cnc-parts/radar': '/custom-cnc-parts/radar-systems-parts-machining',
   '/custom-cnc-parts/rails': '/custom-cnc-parts/rail-machining',
   '/custom-cnc-parts/semiconductor-vacuum-chamber-parts': '/custom-cnc-parts/semiconductor-vacuum-chamber',
