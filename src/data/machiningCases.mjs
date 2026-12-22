@@ -1,5 +1,5 @@
 // Example drawing values are design inputs. They are not inspection results.
-export const machiningCases = [
+const caseExamples = [
   {
     slug: "dual-pocket-fixture-plate",
     title: "Dual-Pocket Fixture Plate",
@@ -9,7 +9,7 @@ export const machiningCases = [
     assemblyImage: {
       src: "/assets/images/case-studies/fixture-plate-tool-clearance.webp",
       alt: "Tooling finger projecting into one of two pockets in a machined aluminum fixture plate",
-      caption: "AI-generated illustration. The tooling finger needs clearance above the pocket floor.",
+      caption: "The tooling finger needs clearance above the pocket floor.",
     },
     detailImages: [
       {
@@ -25,10 +25,11 @@ export const machiningCases = [
     ],
     highlight: "240 × 100 × 20 mm · 6061 aluminum",
     summary: "Keep the tooling clear while the plate returns to the same location after changeover.",
-    source: "Dimensions adapted from our existing illustrative fixture plate example.",
+    source: "Sample drawing limits for a fixture plate and its changeover interface.",
     rows: [
       ["Blank and finish", "6061 aluminum. 240 × 100 × 20 mm. As machined and deburred.", "Verify the material and overall dimensions. Check seating edges for burrs."],
       ["Pocket width and depth", "±0.05 mm from each drawing dimension.", "Record the width and depth of both pockets separately."],
+      ["Mounting and locating", "Mounting face flatness 0.05 mm. Two locating bores Ø8.000–8.015 mm, center spacing 160.00 ±0.02 mm.", "Measure flatness in the specified support condition. Establish datums from the seating face and edges and inspect the bore size and pattern with a CMM."],
       ["Selected machined surface", "Ra 1.6 µm on the surface identified on the drawing.", "Measure roughness on the marked surface."],
     ],
     analysis: {
@@ -49,7 +50,7 @@ export const machiningCases = [
     assemblyImage: {
       src: "/assets/images/case-studies/shoulder-pin-fixture-assembly.webp",
       alt: "Exploded view of a fixture plate above a shoulder locating pin seated in a steel base",
-      caption: "AI-generated assembly illustration. The pin stays in the base as the fixture plate lifts off.",
+      caption: "The pin stays in the base as the fixture plate lifts off.",
     },
     detailImages: [
       {
@@ -88,7 +89,7 @@ export const machiningCases = [
     assemblyImage: {
       src: "/assets/images/case-studies/bronze-bushing-shaft-assembly.webp",
       alt: "Steel guide shaft aligned above a bronze sleeve pressed into a steel housing",
-      caption: "AI-generated assembly illustration. Shaft clearance is checked against the bore after the sleeve is pressed into the housing.",
+      caption: "Shaft clearance is checked against the bore after the sleeve is pressed into the housing.",
     },
     detailImages: [
       {
@@ -126,7 +127,7 @@ export const machiningCases = [
     assemblyImage: {
       src: "/assets/images/case-studies/threaded-adapter-seating.webp",
       alt: "Threaded adapter with a hex wrench body and an exposed seating shoulder beside a mating block",
-      caption: "AI-generated assembly illustration. The shoulder seats against the mating face, and the hex flats provide wrench access.",
+      caption: "The shoulder seats against the mating face, and the hex flats provide wrench access.",
     },
     detailImages: [
       {
@@ -157,4 +158,108 @@ export const machiningCases = [
     quote: "Include the thread designations, available wrench clearance and an assembly view showing the seating faces.",
     reference: ["/custom-cnc-parts/metric-thread-adapter", "See a related adapter geometry"],
   },
+];
+
+const newCases = [
+  {
+    slug: "matched-custom-gripper-fingers",
+    title: "Matched Custom Gripper Fingers",
+    application: "Robot end-of-arm tooling",
+    image: "/assets/images/case-studies/gripper-main.webp",
+    alt: "Representative matched CNC machined aluminum gripper fingers",
+    assemblyImage: {
+      src: "/assets/images/case-studies/gripper-assembly.webp",
+      alt: "Two machined gripper fingers mounted on a parallel actuator around a representative sample",
+      caption: "Inspect both fingers against the specified gripper and workpiece.",
+    },
+    highlight: "6061 aluminum · R10 contact profiles",
+    summary: "Keep the picked workpiece centered and make the replacement finger pair fit the same mounting interface.",
+    source: "Sample drawing limits for a matched pair. The actual grip force, actuator travel and workpiece shape must be specified.",
+    rows: [
+      ["Contact contour", "R10.00 mm nominal. Profile of a line 0.10 mm total at specified inspection sections, relative to the mounting references.", "Measure the contact contour by CMM or calibrated optical measurement using the drawing datums. Inspect the left and right fingers independently."],
+      ["Mounting interface", "Mounting face flatness 0.03 mm. Two locating holes at 20.00 ±0.02 mm center spacing.", "Establish the seating datum and measure the locating pattern before fitting the fingers."],
+      ["Pair alignment", "At the specified jaw position with a Ø20.00 mm master, center offset ≤0.05 mm from the nominal pickup center.", "Mount the matched pair on the specified actuator. Check the master center position and contact at the same closing condition."],
+    ],
+    detailImages: [
+      {file:"gripper-profile",title:"Contact-profile geometry",limit:"Profile of a line 0.10 mm total",point:[69,66],contact:"Optical view of the concave contact contour",alt:"Optical measuring head positioned above a curved gripper contact profile",method:"Align the part to its mounting references. Compare the measured contact curve to the nominal R10 contour at the required sections. Remove any burrs that would interfere with the workpiece.",risk:"A profile mismatch concentrates contact and may shift or mark the workpiece."},
+      {file:"gripper-pair",title:"Matched pair alignment",limit:"Center offset ≤0.05 mm",point:[44,50],contact:"The two contact faces meet a cylindrical master",alt:"Matched opposing gripper jaws closing around a cylindrical master",method:"Install the two fingers in their designated orientation. Close lightly on the approved master at a defined actuator position. Establish the nominal pickup center from the actuator references and measure the master center.",risk:"Two fingers can pass their individual drawings and still shift the pickup center if their contact locations combine unfavorably."},
+    ],
+    analysis:{
+      title:"Why two acceptable fingers can shift the pickup center",
+      scenario:"In a simplified one-dimensional contact model, the two nominal opposing contact positions are −10.00 and +10.00 mm. If the measured equivalents are −9.95 and +10.05 mm, their midpoint is +0.05 mm. If an extra 0.02 mm mounting shift affects both in the same direction, the midpoint becomes +0.07 mm, exceeding the example 0.05 mm limit even when the individual profile errors meet their limits.",
+      isolate:"Check finger mounting faces and locating holes before evaluating the contact shape. Trial the pair at the same actuator position with an approved master. Record contact symmetry, any mounting adjustment and pickup center. Repeat after removing and reinstalling the fingers.",
+      release:"Approve the individual drawings and a separate assembled center-position check. Define which left and right fingers belong together, and whether a replacement finger must fit all grippers or is inspected as part of a matched pair. Verify gripping force and release clearance in the actual application.",
+    },
+    quote:"Send the gripper model, workpiece drawing, contact geometry, opening range and the required pickup alignment.",
+    reference:["/industries/robotics","Explore machined robotics hardware"],
+  },
+  {
+    slug:"gripper-mounting-plate",
+    title:"Gripper Mounting Plate",
+    application:"Equipment mounting interface",
+    image:"/assets/images/case-studies/mounting-plate-main.webp",
+    alt:"Rectangular aluminum adapter plate with mounting and locating bores",
+    assemblyImage:{
+      src:"/assets/images/case-studies/mounting-plate-assembly.webp",
+      alt:"Representative gripper and machined adapter plate with locating interfaces",
+      caption:"The locating bores register the interface; the screws secure the faces.",
+    },
+    highlight:"100 × 65 × 12 mm · 6061 aluminum",
+    summary:"Position the gripper on its adapter without relying on screw clearance or excessive tightening.",
+    source:"Sample drawing limits for a removable gripper interface. Define the mating actuator drawing and locator arrangement before production.",
+    rows:[
+      ["Mounting plane", "Flatness 0.03 mm over the seating face in the agreed free-state support condition.", "Use a calibrated indicator or CMM over the complete functional plane. Establish functional support and avoid edge breaks."],
+      ["Locating pattern", "Two Ø6.005–6.015 mm bores, center spacing 50.00 ±0.02 mm. Locate the primary bore from datums A, B and C.", "Measure both bore diameters and center positions relative to the datum system. Check the mating locator pattern separately."],
+      ["Fastening and thickness", "12.00 ±0.05 mm thickness; four counterbored fastener holes per mating drawing.", "Verify thickness and head clearance. Confirm screws do not bottom before the faces seat."],
+    ],
+    detailImages:[
+      {file:"mounting-plate-pattern",title:"Locating-hole pattern",limit:"50.00 ±0.02 mm center spacing",point:[67.6,53.7],contact:"Ruby ball positioned inside a locating bore",alt:"CMM stylus measuring a locating bore on an adapter plate",method:"Establish the mounting face as datum A and the specified edge references. Probe both bores below the chamfers, then calculate center spacing and inspect each bore location against the drawing.",risk:"One locating hole may pass by size while the pattern remains incompatible with the mating plate."},
+      {file:"mounting-plate-flatness",title:"Mounting face flatness",limit:"0.03 mm across specified seating plane",point:[64.7,49],contact:"Indicator stylus on the seating surface",alt:"Test indicator contacting an aluminum adapter plate supported on a surface plate",method:"Support the plate in the agreed inspection condition. Sweep the seating face on an appropriate grid, excluding the holes and chamfers. Account for plane alignment and evaluate flatness with the specified method.",risk:"A warped seat can tilt the gripper or change the pickup position under screw preload."},
+    ],
+    analysis:{
+      title:"Why the screws can enter but the locating pattern still binds",
+      scenario:"Suppose two round mounting pins are Ø5.995 mm and two bores are at their lower limit Ø6.005 mm. Each pair has 0.010 mm diametral clearance, or 0.005 mm radial clearance. With rigid geometry the two equal clearances can accommodate up to 0.010 mm mismatch along the center line. If the pin spacing is 50.015 mm and the hole spacing 49.985 mm, the 0.030 mm mismatch exceeds this budget by 0.020 mm, despite each spacing falling within ±0.02 mm.",
+      isolate:"First check each pin and bore separately, then compare the complete locating pattern on the two mating parts. Check the seating face for burrs and verify the fastener stack. If the assembly binds only with both locators engaged, assess the spacing mismatch rather than enlarging holes without approval.",
+      release:"Agree the assembled fit and interchangeability requirement. Where the mechanism allows, use a relieved secondary locator or a suitably designed clearance feature. Confirm final fastener engagement and mounted gripper position before releasing the design.",
+    },
+    quote:"Include drawings of the actuator and mounting plate, the complete locator pattern, screw specification and installation datum.",
+    reference:["/services/3-axis-cnc-machining","Explore 3-axis milling for plates and brackets"],
+  },
+  {
+    slug:"precision-bearing-support-housing",
+    title:"Precision Bearing Support Housing",
+    application:"Machine motion support",
+    image:"/assets/images/case-studies/bearing-main.webp",
+    alt:"One-piece machined aluminum bearing support with a horizontal cylindrical bore and mounting feet",
+    assemblyImage:{
+      src:"/assets/images/case-studies/bearing-assembly.webp",
+      alt:"Bearing installed in a representative machine support housing with a shaft through it",
+      caption:"Bore geometry and center height matter relative to the installed base.",
+    },
+    highlight:"Ø32 mm bearing bore · 45 mm center height",
+    summary:"Control the bearing support bore and its height from the machine mounting plane.",
+    source:"Illustrative bearing housing limits. The required housing fit must be selected for the actual bearing, load, temperature and installation condition.",
+    rows:[
+      ["Bearing seat", "Ø32.000–32.015 mm bore. Roundness 0.008 mm and Ra 1.6 µm on the specified seat.", "Measure bore size at several depths and directions with a calibrated bore gauge. Verify roundness and roughness using separate appropriate instruments."],
+      ["Bore center height", "45.00 ±0.02 mm from mounting datum A to the bore axis.", "Establish datum A and measure the bore cylinder by CMM. Calculate the axis height and check its orientation relative to the base."],
+      ["Mounting interface", "Base seating flatness 0.03 mm; bore-axis parallelism 0.03 mm over the specified length relative to A.", "Inspect the base in the agreed support condition. Measure the axis at multiple sections, then verify seating in the assembly."],
+    ],
+    detailImages:[
+      {file:"bearing-bore",title:"Bearing bore size",limit:"Ø32.000–32.015 mm",point:[45,66],contact:"Bore gauge contact on the internal cylindrical seat",alt:"Two-point bore gauge measuring the bore of a machined housing",method:"Set the gauge against an appropriate calibrated reference. Rock through the correct measurement position and check the bore at specified depths and directions. Use the specified roundness method and check roughness separately.",risk:"A tight or distorted seat may interfere with bearing installation. An oversized seat can reduce the intended support or retention."},
+      {file:"bearing-center-cmm",title:"Bore axis and center height",limit:"45.00 ±0.02 mm relative to datum A",point:[56,45],contact:"CMM probe measuring the bearing bore relative to the base",alt:"Coordinate measuring machine stylus positioned at a bearing housing bore",method:"Probe the mounting plane to establish datum A. Collect sufficient points at multiple bore sections to construct the cylinder axis. Evaluate center height and axis orientation relative to A.",risk:"A bore can be within size tolerance while its axis is too high or tilted for the mating shaft and support."},
+    ],
+    analysis:{
+      title:"Why individually acceptable supports can misalign the assembly",
+      scenario:"Two support housings share a mounting base. The center height of one measures 44.980 mm and the other 45.020 mm, both within the example individual limits. Their center-height difference is 0.040 mm. Over 200 mm spacing this corresponds to approximately 0.2 mrad (0.011°) of geometric slope in a simplified rigid alignment model.",
+      isolate:"Check seating and debris beneath both supports, then inspect both bore axes relative to the common assembly datum. Compare the individual height difference and angular relationship. Bearing clearance, shaft deflection and machine alignment requirements must be considered separately.",
+      release:"Define whether the housings are interchangeable or matched to a mounting set. Confirm the bearing fit and the assembly's acceptable misalignment, and record the agreed final checks. Do not infer bearing performance from bore dimensions alone.",
+    },
+    quote:"Send the housing drawing, bearing designation, base datum and mating support locations. Include any specified assembled alignment check.",
+    reference:["/custom-cnc-parts/bearing-housing","Explore custom bearing support housings"],
+  },
+];
+
+export const machiningCases = [
+  ...caseExamples.filter(item => item.slug !== "threaded-actuator-adapter"),
+  ...newCases,
 ];

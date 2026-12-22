@@ -1,7 +1,7 @@
 # T19 Dist Route Manifest
 
 Status: generated
-Date: 2026-12-07 07:04:44
+Date: 2026-12-18 09:05:08
 
 ## Scope
 
@@ -9,10 +9,10 @@ Generated a page-level manifest from the current `dist` HTML output.
 
 ## Summary
 
-- HTML routes listed: 353
-- Indexable routes: 352
+- HTML routes listed: 316
+- Indexable routes: 315
 - Noindex routes: 1
-- Routes marked in sitemap: 352
+- Routes marked in sitemap: 315
 
 ## Output
 

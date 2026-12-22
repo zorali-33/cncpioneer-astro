@@ -14,7 +14,7 @@ export const threeAxisPartsBlogPost = {
 <p>Most features on these <a href="/services/3-axis-cnc-machining#part-examples">plates, nests and open frames</a> are reachable from above. A flip or side setup gives the cutter access to the remaining faces. The drawing needs to show which features must line up once the parts are installed.</p>
 <figure>
   <img src="/assets/images/three-axis-guides/three-axis-parts-automation-hardware.webp" width="1200" height="800" alt="Mounting plate, fixture plate and open aluminum equipment frame on a workbench" loading="eager" fetchpriority="high" decoding="async">
-  <figcaption>Plate, nest and frame geometries like those used in the tray station example. AI-generated illustration.</figcaption>
+  <figcaption>Plate, nest and frame geometries like those used in the tray station example.</figcaption>
 </figure>
 <h2 id="mounting-plates">The sensor plate needs room for adjustment</h2>
 <p>The sensor must see the edge of a seated tray without standing in the gripper's path. A flat plate with a slot, counterbores and a machined seating face is a good candidate for 3-axis milling. Put the useful adjustment travel on the drawing. Check the travel with the screw head and washer in place, since the usable range can be shorter than the slot looks in CAD.</p>
@@ -24,14 +24,14 @@ export const threeAxisPartsBlogPost = {
 <p>One way to locate a removable nest uses a round pin to set position and a diamond pin to control rotation. The diamond pin leaves clearance along the line between the two holes, so slight variation in hole spacing is less likely to make the nest bind. The fasteners hold the nest down against the seating surface. Review the pin fits and relief direction for the actual layout. Carr Lane illustrates the arrangement in its <a href="https://www.carrlane.com/engineering-resources/technical-information/manual-workholding/locating-devices/locating-pins">locating pin guide</a>.</p>
 <figure>
   <img src="/assets/images/three-axis-guides/three-axis-parts-locating-plate.webp" width="1200" height="800" alt="Milled fixture plate with locating pins, a clamp and a workpiece" loading="lazy" decoding="async">
-  <figcaption>A fixture showing the separate jobs of locating and clamping. AI-generated illustration.</figcaption>
+  <figcaption>A fixture showing the separate jobs of locating and clamping.</figcaption>
 </figure>
 <p>A nest <a href="/blog/automation-parts-supplied-inspected-as-sets">fitted and checked with one specific base</a> can pass the assembly test there and still be a poor spare. If the spare must fit every station built from that revision, put the common locating pattern and its acceptance check on the order.</p>
 <h2 id="equipment-frames">The U-shaped frame has to clear the gripper</h2>
 <p>The open center can be profiled from above, along with the holes and pads on the arms. Support matters once those arms get long and thin. A frame that sits flat under clamp load can move when released. Identify which pads must lie in the same plane and specify the support condition when checking them. If clearance is defined with the frame bolted down, include that assembly check as well.</p>
 <figure>
   <img src="/assets/images/three-axis-guides/three-axis-parts-equipment-frame.webp" width="1200" height="800" alt="Open U-shaped aluminum equipment frame with radiused corners and drilled mounting holes" loading="lazy" decoding="async">
-  <figcaption>The inside contour is accessible from above. The two arms need support during the cut. AI-generated illustration.</figcaption>
+  <figcaption>The inside contour is accessible from above. The two arms need support during the cut.</figcaption>
 </figure>
 <h2 id="when-to-change-route">The change that can add a setup</h2>
 <p>Suppose the sensor cable has to pass through the side of the frame. A perpendicular hole in an accessible face might only need a side setup. If an angled bore has to line up with a locating feature on the top face, compare <a href="/blog/3-axis-vs-5-axis-cnc-machining#drawing-first">an angle fixture with an indexed setup</a>. The position of the bore relative to the locator is what you need to check on either route.</p>

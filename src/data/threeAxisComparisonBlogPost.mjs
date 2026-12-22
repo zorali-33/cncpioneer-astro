@@ -14,7 +14,7 @@ export const threeAxisComparisonBlogPost = {
 <p>Start with 3-axis when the cutter can reach the critical features in a few practical setups. Consider indexed 3+2 when features need different approach angles but each cut can run at a fixed angle. If the tool must change its orientation <em>while cutting</em> to reach or finish the surface, review simultaneous 5-axis.</p>
 <figure>
   <img src="/assets/images/three-axis-guides/axis-comparison-brackets.webp" width="1200" height="800" alt="Flat pocketed aluminum plate beside a bracket with a drilled angled mounting face" loading="eager" fetchpriority="high" decoding="async">
-  <figcaption>The flat plate and angled bracket create different tool access problems. AI-generated illustration.</figcaption>
+  <figcaption>The flat plate and angled bracket create different tool access problems.</figcaption>
 </figure>
 <h2 id="axis-comparison">How the three machining routes differ</h2>
 <figure class="wp-block-table" role="region" tabindex="0" aria-label="Comparison of milling routes">
@@ -35,13 +35,13 @@ export const threeAxisComparisonBlogPost = {
 <p>With <a href="/services/3-axis-cnc-machining">3-axis milling</a>, the pocket and dowel holes can often be cut from above before the plate is flipped. An extra clamping can be inexpensive if the back only needs clearance holes or a light face cut. When a back-side hole must line up with the front dowel pattern, use machined references to locate the plate after the flip.</p>
 <figure>
   <img src="/assets/images/three-axis-guides/axis-comparison-vertical-setup.webp" width="1200" height="800" alt="Vertical spindle above an upward-facing aluminum pocket in a milling vise" loading="lazy" decoding="async">
-  <figcaption>A vertical setup gives direct access to the pocket from above. AI-generated illustration.</figcaption>
+  <figcaption>A vertical setup gives direct access to the pocket from above.</figcaption>
 </figure>
 <h3>A bracket with an angled port and a locating bore</h3>
 <p>A three-axis shop could hold the bracket in an angle fixture for the port. An indexed setup may cut both features without releasing the part. That can reduce variation in the port's position relative to the bore, though the rotary setup still needs to be checked. Confirm which face is against the jaws. The clamped face can still need another operation on either route.</p>
 <figure>
   <img src="/assets/images/three-axis-guides/axis-comparison-indexed-setup.webp" width="1200" height="800" alt="Tilted rotary workholding beneath the vertical spindle of a CNC mill" loading="lazy" decoding="async">
-  <figcaption>Rotary workholding can reorient a part between cuts. AI-generated illustration.</figcaption>
+  <figcaption>Rotary workholding can reorient a part between cuts.</figcaption>
 </figure>
 <h3>A contour that crowds the cutter holder</h3>
 <p>Imagine a sculpted pocket clear at the opening but tight below a shoulder. Several indexed positions might cover the exposed areas. If they leave unreachable sections or awkward blend lines across a functional surface, <a href="/services/5-axis-cnc-machining">simultaneous five-axis milling</a> may let the tool change angle through the cut. Check whether the proposed orientation gives a shorter cutter enough clearance and how the finished surface will be inspected.</p>

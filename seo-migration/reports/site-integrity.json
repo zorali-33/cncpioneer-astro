@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-07T07:04:33.073Z",
+  "generatedAt": "2026-12-18T09:04:46.570Z",
   "build": "D:\\cncpioneer.com-astro\\dist",
-  "pages": 354,
-  "indexable": 352,
-  "sitemapUrls": 352,
-  "references": 48201,
-  "fragments": 994,
-  "searchRecords": 314,
+  "pages": 317,
+  "indexable": 315,
+  "sitemapUrls": 315,
+  "references": 39664,
+  "fragments": 1009,
+  "searchRecords": 278,
   "errorCounts": {},
   "warningCounts": {
-    "title_length_review": 4,
-    "description_length_review": 1
+    "title_length_review": 8,
+    "description_length_review": 3
   },
   "errors": [],
   "warnings": [
@@ -33,6 +33,36 @@
       "page": "/",
       "code": "title_length_review",
       "length": 62
+    },
+    {
+      "page": "/industries/consumer-electronics",
+      "code": "title_length_review",
+      "length": 63
+    },
+    {
+      "page": "/resources/case-studies/gripper-mounting-plate",
+      "code": "description_length_review",
+      "length": 163
+    },
+    {
+      "page": "/resources/case-studies/matched-custom-gripper-fingers",
+      "code": "title_length_review",
+      "length": 61
+    },
+    {
+      "page": "/resources/case-studies/matched-custom-gripper-fingers",
+      "code": "description_length_review",
+      "length": 172
+    },
+    {
+      "page": "/resources/case-studies/precision-bearing-support-housing",
+      "code": "title_length_review",
+      "length": 64
+    },
+    {
+      "page": "/resources/case-studies/press-fit-guide-bushing",
+      "code": "title_length_review",
+      "length": 61
     },
     {
       "page": "/resources/equipment-list",
@@ -1185,43 +1215,11 @@
       "noindex": false
     },
     {
-      "route": "/custom-cnc-parts/aerospace-connector-pins",
-      "title": "Custom Aerospace Connector Pins | CNCPioneer",
-      "description": "Get custom aerospace connector pins from CNCPioneer, a manufacturer in China. Request quotes for precision machined pins with plating and inspection options.",
-      "h1": "Custom AerospaceConnector Pins",
-      "canonical": "https://www.cncpioneer.com/custom-cnc-parts/aerospace-connector-pins",
-      "noindex": false
-    },
-    {
       "route": "/custom-cnc-parts/aerospace-fasteners",
       "title": "Custom Aerospace Fastener | CNCPioneer",
       "description": "Get custom aerospace fastener quotes from CNCPioneer, a manufacturer in China. CNC machined fasteners made to your drawings with finishing and inspection.",
       "h1": "CustomAerospace Fastener",
       "canonical": "https://www.cncpioneer.com/custom-cnc-parts/aerospace-fasteners",
-      "noindex": false
-    },
-    {
-      "route": "/custom-cnc-parts/aerospace-fittings",
-      "title": "Custom Aerospace Fittings | CNCPioneer",
-      "description": "Get custom aerospace fittings from CNCPioneer, a manufacturer in China. Request quotes for CNC machined hydraulic, pipe and hose fittings to your drawings.",
-      "h1": "CustomAerospace Fittings",
-      "canonical": "https://www.cncpioneer.com/custom-cnc-parts/aerospace-fittings",
-      "noindex": false
-    },
-    {
-      "route": "/custom-cnc-parts/aerospace-precision-shafts",
-      "title": "Custom Aerospace Shafts | CNCPioneer",
-      "description": "CNCPioneer, a manufacturer in China, offers aerospace shafts custom cnc turning. Request quotes for precision parts made to your drawings and specifications.",
-      "h1": "CustomAerospace Shafts",
-      "canonical": "https://www.cncpioneer.com/custom-cnc-parts/aerospace-precision-shafts",
-      "noindex": false
-    },
-    {
-      "route": "/custom-cnc-parts/aerospace-precision-terminals",
-      "title": "Custom Aerospace Terminal | CNCPioneer",
-      "description": "Get aerospace terminal custom cnc turning from CNCPioneer, a manufacturer in China. Request quotes for precision terminals with plating and inspection options.",
-      "h1": "CustomAerospace Terminal",
-      "canonical": "https://www.cncpioneer.com/custom-cnc-parts/aerospace-precision-terminals",
       "noindex": false
     },
     {
@@ -1273,14 +1271,6 @@
       "noindex": false
     },
     {
-      "route": "/custom-cnc-parts/aluminum-shafts-cnc-turning",
-      "title": "Aluminum Shafts CNC Turning | CNCPioneer",
-      "description": "Get aluminum shafts cnc turning quotes from CNCPioneer in China. Custom shafts with material options, precision diameters, surface finishing and inspection.",
-      "h1": "Aluminum ShaftsCNC Turning",
-      "canonical": "https://www.cncpioneer.com/custom-cnc-parts/aluminum-shafts-cnc-turning",
-      "noindex": false
-    },
-    {
       "route": "/custom-cnc-parts/aluminum-swiss-screw-machined-parts",
       "title": "Aluminum Swiss Screw Machined Parts | CNCPioneer",
       "description": "Aluminum Swiss screw machined parts manufacturer in China. Get quotes for custom CNC parts made to your drawings, with material and inspection support.",
@@ -1294,14 +1284,6 @@
       "description": "Get custom aluminum threaded bushings from CNCPioneer, a factory in China. Request quotes for CNC machined bushings with thread, finish and inspection options.",
       "h1": "Custom AluminumThreaded Bushings",
       "canonical": "https://www.cncpioneer.com/custom-cnc-parts/aluminum-threaded-bushings",
-      "noindex": false
-    },
-    {
-      "route": "/custom-cnc-parts/battery-housings",
-      "title": "Custom Battery Housing | CNCPioneer",
-      "description": "Custom battery housing manufacturing in China. Get quotes from a CNC manufacturer for enclosures made to your drawings, with material and inspection support.",
-      "h1": "CustomBattery Housing",
-      "canonical": "https://www.cncpioneer.com/custom-cnc-parts/battery-housings",
       "noindex": false
     },
     {
@@ -1401,22 +1383,6 @@
       "noindex": false
     },
     {
-      "route": "/custom-cnc-parts/chassis",
-      "title": "Custom CNC Machined Chassis | CNCPioneer",
-      "description": "Custom CNC Machined Chassis from CNCPioneer, a manufacturer in China. Request quotes for precision machining, custom designs, materials and surface finishes.",
-      "h1": "Custom CNCMachined Chassis",
-      "canonical": "https://www.cncpioneer.com/custom-cnc-parts/chassis",
-      "noindex": false
-    },
-    {
-      "route": "/custom-cnc-parts/cnc-custom-aluminum-shift-knob",
-      "title": "Custom Aluminum Shift Knobs | CNCPioneer",
-      "description": "CNCPioneer is a cnc custom aluminum shift knob manufacturer in China. Request quotes for precision machining, finish options, and parts made to your drawings.",
-      "h1": "Custom AluminumShift Knobs",
-      "canonical": "https://www.cncpioneer.com/custom-cnc-parts/cnc-custom-aluminum-shift-knob",
-      "noindex": false
-    },
-    {
       "route": "/custom-cnc-parts/cnc-machined-brass-parts",
       "title": "CNC Machined Brass Parts | CNCPioneer",
       "description": "CNCPioneer is an IATF 16949 certified CNC machined brass parts specialist - 78+ Swiss CNC lathes and 66+ MAZAK mill-turn centers",
@@ -1470,14 +1436,6 @@
       "description": "CNC Machining Servo Motor Parts | Actuator Component Manufacturer from CNCPioneer, featuring custom CNC machined components, materials, tolerances.",
       "h1": "CNC Machining ServoMotor Parts",
       "canonical": "https://www.cncpioneer.com/custom-cnc-parts/cnc-machining-servo-motor-parts",
-      "noindex": false
-    },
-    {
-      "route": "/custom-cnc-parts/cnc-propeller-machining",
-      "title": "CNC Propeller Machining | CNCPioneer",
-      "description": "CNCPioneer offers CNC propeller machining in China. Request quotes for custom propeller hubs, blade grips and precision components made to your drawings.",
-      "h1": "CNCPropeller Machining",
-      "canonical": "https://www.cncpioneer.com/custom-cnc-parts/cnc-propeller-machining",
       "noindex": false
     },
     {
@@ -1569,14 +1527,6 @@
       "noindex": false
     },
     {
-      "route": "/custom-cnc-parts/cylinder-head-machining",
-      "title": "CNC Machining Cylinder Head | CNCPioneer",
-      "description": "Get cnc machining cylinder head quotes from CNCPioneer in China. Custom machining for cylinder heads with drawing review, material options and inspection.",
-      "h1": "CNC MachiningCylinder Head",
-      "canonical": "https://www.cncpioneer.com/custom-cnc-parts/cylinder-head-machining",
-      "noindex": false
-    },
-    {
       "route": "/custom-cnc-parts/defense-cnc-machining-parts",
       "title": "CNC Machining Parts for Defense | CNCPioneer",
       "description": "CNC Machining Parts for Defense from CNCPioneer features custom CNC machined components, material options, tolerances, finishing, inspection, and fast",
@@ -1593,27 +1543,11 @@
       "noindex": false
     },
     {
-      "route": "/custom-cnc-parts/electric-motor-stator-housing-machining",
-      "title": "Electric Motor Stator Housing Machining | CNCPioneer",
-      "description": "Get quotes for electric motor stator housing machining in China. Custom housings and end caps made to your drawings with material and dimensional inspection.",
-      "h1": "Electric Motor StatorHousing Machining",
-      "canonical": "https://www.cncpioneer.com/custom-cnc-parts/electric-motor-stator-housing-machining",
-      "noindex": false
-    },
-    {
       "route": "/custom-cnc-parts/electrical-connectors",
       "title": "Custom Electrical Connectors | CNCPioneer",
       "description": "Custom electrical connectors manufacturer in China. Get quotes for CNC-machined contact pins, sockets and shells made to your drawings, with inspection support.",
       "h1": "CustomElectrical Connectors",
       "canonical": "https://www.cncpioneer.com/custom-cnc-parts/electrical-connectors",
-      "noindex": false
-    },
-    {
-      "route": "/custom-cnc-parts/ev-battery-connectors",
-      "title": "Custom EV Battery Connector | CNCPioneer",
-      "description": "Custom EV Battery Connector for OEM applications in China. Get quotes for CNC-machined contacts and terminals made to your drawings, with inspection support.",
-      "h1": "Custom EVBattery Connector",
-      "canonical": "https://www.cncpioneer.com/custom-cnc-parts/ev-battery-connectors",
       "noindex": false
     },
     {
@@ -1625,43 +1559,11 @@
       "noindex": false
     },
     {
-      "route": "/custom-cnc-parts/ev-charging-connector",
-      "title": "EV Connector Sleeves and Inserts | CNCPioneer",
-      "description": "Machined sleeves, receptacle inserts and locating components for EV connectors. Define bore-to-diameter relationships, shoulders, retention details and finish.",
-      "h1": "EV Connector Sleevesand Inserts",
-      "canonical": "https://www.cncpioneer.com/custom-cnc-parts/ev-charging-connector",
-      "noindex": false
-    },
-    {
-      "route": "/custom-cnc-parts/ev-charging-gun",
-      "title": "EV Charging Gun Contact Pins | CNCPioneer",
-      "description": "Custom machined contact pins for charging-gun assemblies. Review contact profiles, locating shoulders, cable-side termination features and plating requirements.",
-      "h1": "EV Charging GunContact Pins",
-      "canonical": "https://www.cncpioneer.com/custom-cnc-parts/ev-charging-gun",
-      "noindex": false
-    },
-    {
-      "route": "/custom-cnc-parts/ev-charging-plug",
-      "title": "EV Charging Plug Contact Components | CNCPioneer",
-      "description": "CNC-machined contact components for EV charging plugs, reviewed around mating dimensions, insertion depth, termination geometry and final plated condition.",
-      "h1": "EV Charging PlugContact Components",
-      "canonical": "https://www.cncpioneer.com/custom-cnc-parts/ev-charging-plug",
-      "noindex": false
-    },
-    {
       "route": "/custom-cnc-parts/ev-components",
       "title": "Custom EV Components | CNCPioneer",
       "description": "CNCPioneer is a custom ev components manufacturer in China. Request quotes for CNC machined motor housings, cooling plates, battery parts, and rotor shafts.",
       "h1": "CustomEV Components",
       "canonical": "https://www.cncpioneer.com/custom-cnc-parts/ev-components",
-      "noindex": false
-    },
-    {
-      "route": "/custom-cnc-parts/ev-housing-cnc-machining",
-      "title": "EV Housing CNC Machining | CNCPioneer",
-      "description": "CNCPioneer is an ev housing cnc machining factory in China. Request quotes for custom enclosures with material options, finishes and dimensional inspection.",
-      "h1": "EV HousingCNC Machining",
-      "canonical": "https://www.cncpioneer.com/custom-cnc-parts/ev-housing-cnc-machining",
       "noindex": false
     },
     {
@@ -1681,27 +1583,11 @@
       "noindex": false
     },
     {
-      "route": "/custom-cnc-parts/gearbox-housing",
-      "title": "Gearbox Housing Machining | CNCPioneer",
-      "description": "Get gearbox housing machining quotes from CNCPioneer in China. Custom CNC machining with material options, bearing bore control, finishing and inspection.",
-      "h1": "GearboxHousing Machining",
-      "canonical": "https://www.cncpioneer.com/custom-cnc-parts/gearbox-housing",
-      "noindex": false
-    },
-    {
       "route": "/custom-cnc-parts/harmonic-drive-gearbox",
       "title": "Custom Harmonic Drive Gear Box | CNCPioneer",
       "description": "Get custom harmonic drive gear box quotes from CNCPioneer, a manufacturer in China. CNC machined components with material options, finishing and inspection.",
       "h1": "Custom Harmonic DriveGear Box",
       "canonical": "https://www.cncpioneer.com/custom-cnc-parts/harmonic-drive-gearbox",
-      "noindex": false
-    },
-    {
-      "route": "/custom-cnc-parts/heat-sinks",
-      "title": "cnc machined heat sink | CNCPioneer",
-      "description": "CNC machined heat sink solutions from CNCPioneer in China. Request quotes for custom aluminum and copper heat sinks made to your drawings and specifications.",
-      "h1": "cnc machinedheat sink",
-      "canonical": "https://www.cncpioneer.com/custom-cnc-parts/heat-sinks",
       "noindex": false
     },
     {
@@ -1801,22 +1687,6 @@
       "noindex": false
     },
     {
-      "route": "/custom-cnc-parts/liquid-cooling-connectors",
-      "title": "Custom Liquid Cooling Connector | CNCPioneer",
-      "description": "Get custom liquid cooling connector quotes from CNCPioneer, a manufacturer in China. CNC machined connectors with material, thread and inspection options.",
-      "h1": "Custom LiquidCooling Connector",
-      "canonical": "https://www.cncpioneer.com/custom-cnc-parts/liquid-cooling-connectors",
-      "noindex": false
-    },
-    {
-      "route": "/custom-cnc-parts/liquid-cooling-plate",
-      "title": "High Precision Liquid Cooling Plate Machining | CNCPioneer",
-      "description": "Get quotes for high precision liquid cooling plate machining from CNCPioneer in China. Custom cold plates with flow channels, seal grooves, and mounting holes.",
-      "h1": "High Precision LiquidCooling Plate Machining",
-      "canonical": "https://www.cncpioneer.com/custom-cnc-parts/liquid-cooling-plate",
-      "noindex": false
-    },
-    {
       "route": "/custom-cnc-parts/male-female-thread-nipple",
       "title": "Custom Male Female Thread Nipple | CNCPioneer",
       "description": "Get quotes for a custom male female thread nipple from a manufacturer in China. CNC machined fittings made to your drawings with material and thread inspection.",
@@ -1865,30 +1735,6 @@
       "noindex": false
     },
     {
-      "route": "/custom-cnc-parts/motor-housings",
-      "title": "Motor Housing Machining | CNCPioneer",
-      "description": "Get quotes for motor housing machining from CNCPioneer in China. Custom housings with precision bearing bores, mounting faces, and drawing-based inspection.",
-      "h1": "MotorHousing Machining",
-      "canonical": "https://www.cncpioneer.com/custom-cnc-parts/motor-housings",
-      "noindex": false
-    },
-    {
-      "route": "/custom-cnc-parts/motor-shaft",
-      "title": "Motor Shaft Machining | CNCPioneer",
-      "description": "Request custom motor shaft machining. Review bearing journals, rotor seats, runout, drive features, material, and inspection with your drawing.",
-      "h1": "MotorShaft Machining",
-      "canonical": "https://www.cncpioneer.com/custom-cnc-parts/motor-shaft",
-      "noindex": false
-    },
-    {
-      "route": "/custom-cnc-parts/nickel-swiss-machining-parts",
-      "title": "Nickel Swiss Machining Parts | CNCPioneer",
-      "description": "Get quotes for nickel swiss machining parts from CNCPioneer in China. Precision turned components with alloy options, finishing and inspection to your drawings.",
-      "h1": "Nickel SwissMachining Parts",
-      "canonical": "https://www.cncpioneer.com/custom-cnc-parts/nickel-swiss-machining-parts",
-      "noindex": false
-    },
-    {
       "route": "/custom-cnc-parts/oil-gas-machining-components",
       "title": "Oil & Gas Machining Components | CNCPioneer",
       "description": "CNCPioneer is a leading precision oil and gas machining components manufacturer since 2011. Specializing in NACE MR0175 sour service compliant parts,",
@@ -1929,14 +1775,6 @@
       "noindex": false
     },
     {
-      "route": "/custom-cnc-parts/page/6",
-      "title": "Custom CNC Parts Library - Page 6 | CNCPioneer",
-      "description": "Browse custom CNC parts, page 6: pins, fittings, bushings, shafts, and housings. Review component examples and send your drawing for a quotation.",
-      "h1": "Custom CNC parts library",
-      "canonical": "https://www.cncpioneer.com/custom-cnc-parts/page/6",
-      "noindex": false
-    },
-    {
       "route": "/custom-cnc-parts/pipe-fittings",
       "title": "Custom Pipe Fittings CNC Manufacturing | CNCPioneer",
       "description": "CNCPioneer is an IATF 16949 and AS9100D certified China custom pipe fittings CNC manufacturing factory operating 78+ Swiss CNC lathes",
@@ -1969,27 +1807,11 @@
       "noindex": false
     },
     {
-      "route": "/custom-cnc-parts/precision-actuator-parts",
-      "title": "CNC Machining For Precision Actuator Parts | CNCPioneer",
-      "description": "Get quotes for cnc machining for precision actuator parts from CNCPioneer in China. Custom parts made to your drawing, with finishing and inspection support.",
-      "h1": "CNC Machining ForPrecision Actuator Parts",
-      "canonical": "https://www.cncpioneer.com/custom-cnc-parts/precision-actuator-parts",
-      "noindex": false
-    },
-    {
       "route": "/custom-cnc-parts/precision-connector-contacts",
       "title": "Custom Machined Connector Contacts | CNCPioneer",
       "description": "Custom machined pin, socket and crimp contacts for connector assemblies. Define mating geometry, wire interfaces, alloy, plating and inspection needs.",
       "h1": "Custom MachinedConnector Contacts",
       "canonical": "https://www.cncpioneer.com/custom-cnc-parts/precision-connector-contacts",
-      "noindex": false
-    },
-    {
-      "route": "/custom-cnc-parts/precision-turned-ev-charging-pins",
-      "title": "Precision Turned EV Charging Pins | CNCPioneer",
-      "description": "Get quotes for precision turned EV charging pins from CNCPioneer in China. Custom power and signal contacts machined to your drawings and specifications.",
-      "h1": "Precision Turned EVCharging Pins",
-      "canonical": "https://www.cncpioneer.com/custom-cnc-parts/precision-turned-ev-charging-pins",
       "noindex": false
     },
     {
@@ -2014,14 +1836,6 @@
       "description": "Get custom reducer hex nipple quotes from CNCPioneer, a manufacturer in China. CNC machined fittings with custom thread sizes, materials and finish options.",
       "h1": "Custom ReducerHex Nipple",
       "canonical": "https://www.cncpioneer.com/custom-cnc-parts/reducer-hex-nipple",
-      "noindex": false
-    },
-    {
-      "route": "/custom-cnc-parts/reducer-shaft",
-      "title": "High-End Reducer Shaft Turning Machining | CNCPioneer",
-      "description": "Get quotes for high-end reducer shaft turning machining from CNCPioneer, a factory in China. Precision shafts made to your drawings and surface requirements.",
-      "h1": "High-End Reducer ShaftTurning Machining",
-      "canonical": "https://www.cncpioneer.com/custom-cnc-parts/reducer-shaft",
       "noindex": false
     },
     {
@@ -2078,14 +1892,6 @@
       "description": "Get quotes for Satellite Bracket Machining from CNCPioneer in China. Custom brackets with precision mounting holes and interfaces made to your drawings.",
       "h1": "SatelliteBracket Machining",
       "canonical": "https://www.cncpioneer.com/custom-cnc-parts/satellite-brackets",
-      "noindex": false
-    },
-    {
-      "route": "/custom-cnc-parts/satellite-connectors",
-      "title": "Satellite Connector Machining | CNCPioneer",
-      "description": "Get satellite connector machining quotes from CNCPioneer in China. Custom connector bodies and contacts with material options, surface finishing and inspection.",
-      "h1": "SatelliteConnector Machining",
-      "canonical": "https://www.cncpioneer.com/custom-cnc-parts/satellite-connectors",
       "noindex": false
     },
     {
@@ -2265,14 +2071,6 @@
       "noindex": false
     },
     {
-      "route": "/custom-cnc-parts/stainless-steel-precision-turning-shaft",
-      "title": "Stainless Steel Precision Turning Shaft | OEM | CNCPioneer",
-      "description": "CNCPioneer is an AS9100D and IATF 16949 certified China stainless steel precision turning shaft factory operating 78+ Swiss CNC lathes",
-      "h1": "Stainless Steel PrecisionTurning Shafts",
-      "canonical": "https://www.cncpioneer.com/custom-cnc-parts/stainless-steel-precision-turning-shaft",
-      "noindex": false
-    },
-    {
       "route": "/custom-cnc-parts/swiss-machined-parts",
       "title": "Swiss Machined Parts | CNCPioneer",
       "description": "Get quotes for Swiss machined parts from CNCPioneer in China. Custom precision pins, shafts, bushings and connectors made to your drawings and specifications.",
@@ -2305,35 +2103,11 @@
       "noindex": false
     },
     {
-      "route": "/custom-cnc-parts/turned-cooling-fittings",
-      "title": "Custom Turned Cooling Fittings | CNCPioneer",
-      "description": "Get custom turned cooling fittings quotes from CNCPioneer, a manufacturer in China. CNC turned parts with custom threads, materials and inspection options.",
-      "h1": "Custom TurnedCooling Fittings",
-      "canonical": "https://www.cncpioneer.com/custom-cnc-parts/turned-cooling-fittings",
-      "noindex": false
-    },
-    {
       "route": "/",
       "title": "Custom CNC Machining Services | Milling & Turning | CNCPioneer",
       "description": "Custom CNC machining for metal and plastic parts, from prototypes to production. Explore milling, turning, Swiss machining and finishing. Request a quote.",
       "h1": "Custom CNC Machining Services",
       "canonical": "https://www.cncpioneer.com/",
-      "noindex": false
-    },
-    {
-      "route": "/industries/aerospace",
-      "title": "Aerospace CNC Machining Services | CNCPioneer",
-      "description": "Explore aerospace cnc machining services for precision components, with CNC milling, turning, Swiss machining, material traceability, and inspection support.",
-      "h1": "Aerospace CNC Machining Services",
-      "canonical": "https://www.cncpioneer.com/industries/aerospace",
-      "noindex": false
-    },
-    {
-      "route": "/industries/aerospace-swiss-machining",
-      "title": "Aerospace Swiss Machining | CNCPioneer",
-      "description": "Aerospace Swiss machining for small pins, contacts, fittings, and threaded hardware, with drawing-led material selection and inspection planning.",
-      "h1": "Aerospace Swiss Machining",
-      "canonical": "https://www.cncpioneer.com/industries/aerospace-swiss-machining",
       "noindex": false
     },
     {
@@ -2345,107 +2119,35 @@
       "noindex": false
     },
     {
-      "route": "/industries/automotive",
-      "title": "Automotive CNC Machining Services | CNCPioneer",
-      "description": "Explore automotive cnc machining services for shafts, connectors, and precision components, with CNC turning, milling, material traceability, and inspection.",
-      "h1": "Automotive CNC Machining Services",
-      "canonical": "https://www.cncpioneer.com/industries/automotive",
-      "noindex": false
-    },
-    {
-      "route": "/industries/automotive-swiss-machining",
-      "title": "Automotive Swiss Machining | CNCPioneer",
-      "description": "Automotive Swiss machining for sensor housings, shafts, pins, and electrical terminals, supporting engineering samples and repeat component supply.",
-      "h1": "Automotive Swiss Machining",
-      "canonical": "https://www.cncpioneer.com/industries/automotive-swiss-machining",
-      "noindex": false
-    },
-    {
       "route": "/industries/consumer-electronics",
-      "title": "Consumer Electronics CNC Machining Services | CNCPioneer",
-      "description": "Explore consumer electronics cnc machining services for precision housings, connectors, and device components, with custom finishes and dimensional inspection.",
-      "h1": "Consumer Electronics CNC Machining Services",
+      "title": "CNC Machining for Electronics Production Equipment | CNCPioneer",
+      "description": "Custom machined fixtures, nests, probe mounts and enclosures for electronics assembly and testing equipment. Review locating features and mating interfaces.",
+      "h1": "CNC Machining for Electronics Production Equipment",
       "canonical": "https://www.cncpioneer.com/industries/consumer-electronics",
-      "noindex": false
-    },
-    {
-      "route": "/industries/defense",
-      "title": "Defense Precision CNC Machining Services | CNCPioneer",
-      "description": "Get defense precision cnc machining services for complex components, with CNC turning, milling, Swiss machining, material traceability, and inspection support.",
-      "h1": "Defense Precision CNC Machining Services",
-      "canonical": "https://www.cncpioneer.com/industries/defense",
-      "noindex": false
-    },
-    {
-      "route": "/industries/defense-swiss-machining",
-      "title": "Defense Swiss Machining | CNCPioneer",
-      "description": "Swiss machining for connector contacts, sensor bodies, sleeves, and precision support hardware for defense electronics and instrumentation.",
-      "h1": "Defense Swiss Machining",
-      "canonical": "https://www.cncpioneer.com/industries/defense-swiss-machining",
-      "noindex": false
-    },
-    {
-      "route": "/industries/evtol",
-      "title": "eVTOL Precision CNC Machining | CNCPioneer",
-      "description": "eVTOL CNC machining for motor shafts, tilt-system hardware, actuator housings, and structural fittings, supporting program-specific component supply.",
-      "h1": "eVTOL Precision CNC Machining",
-      "canonical": "https://www.cncpioneer.com/industries/evtol",
-      "noindex": false
-    },
-    {
-      "route": "/industries/humanoid-robot-cnc-machining",
-      "title": "Humanoid Robot CNC Machining | CNCPioneer",
-      "description": "Humanoid robot CNC machining for actuator housings, limb joints, hand components, and torso hardware, supporting prototypes and design iterations.",
-      "h1": "Humanoid Robot CNC Machining",
-      "canonical": "https://www.cncpioneer.com/industries/humanoid-robot-cnc-machining",
       "noindex": false
     },
     {
       "route": "/industries",
       "title": "CNC Machining Industries Served | CNCPioneer",
-      "description": "Explore CNC machining for medical, aerospace, electronics, semiconductor, defense, oil and gas, railway, and automotive components.",
+      "description": "Custom CNC machining for automation, robotics, semiconductor equipment, electronics production, medical equipment and industrial machinery.",
       "h1": "CNC Machining for Your Industry",
       "canonical": "https://www.cncpioneer.com/industries",
       "noindex": false
     },
     {
+      "route": "/industries/industrial-machinery",
+      "title": "CNC Machining for Industrial Machinery | CNCPioneer",
+      "description": "Custom mounting plates, brackets, bushings, bearing housings and mechanical hardware for machine builders. Send drawings for prototype or repeat orders.",
+      "h1": "CNC Machining for Industrial Machinery",
+      "canonical": "https://www.cncpioneer.com/industries/industrial-machinery",
+      "noindex": false
+    },
+    {
       "route": "/industries/medical",
-      "title": "Medical CNC Machining Services | CNCPioneer",
-      "description": "Explore medical cnc machining services for precision device components, with CNC milling, turning, Swiss machining, material traceability, and inspection.",
-      "h1": "Medical CNC Machining Services",
+      "title": "CNC Machining for Medical Equipment | CNCPioneer",
+      "description": "Drawing-based CNC machining of mechanical supports, mounting plates, bushes, pins and instrument housing parts for medical equipment manufacturing.",
+      "h1": "CNC Machining for Medical Equipment",
       "canonical": "https://www.cncpioneer.com/industries/medical",
-      "noindex": false
-    },
-    {
-      "route": "/industries/medical-swiss-machining",
-      "title": "Medical Swiss Machining | CNCPioneer",
-      "description": "Medical Swiss machining for instrument shafts, connectors, sleeves, and small threaded components, with drawing-led materials and inspection.",
-      "h1": "Medical Swiss Machining",
-      "canonical": "https://www.cncpioneer.com/industries/medical-swiss-machining",
-      "noindex": false
-    },
-    {
-      "route": "/industries/oil-gas",
-      "title": "Oil and Gas CNC Machining Services | CNCPioneer",
-      "description": "Explore oil and gas cnc machining services for valves, fittings, and downhole components, with corrosion-resistant materials, traceability, and inspection.",
-      "h1": "Oil and Gas CNC Machining Services",
-      "canonical": "https://www.cncpioneer.com/industries/oil-gas",
-      "noindex": false
-    },
-    {
-      "route": "/industries/oil-gas-swiss-machining",
-      "title": "Oil & Gas Swiss Machining | CNCPioneer",
-      "description": "Oil and gas Swiss machining for valve stems, instrumentation pins, fittings, and sensor hardware, with material and inspection requirements reviewed.",
-      "h1": "Oil & Gas Swiss Machining",
-      "canonical": "https://www.cncpioneer.com/industries/oil-gas-swiss-machining",
-      "noindex": false
-    },
-    {
-      "route": "/industries/railway",
-      "title": "Railroad CNC Machining Services | CNCPioneer",
-      "description": "Explore railroad cnc machining services for shafts, bushings, fittings, and rail equipment components, with material traceability and dimensional inspection.",
-      "h1": "Railroad CNC Machining Services",
-      "canonical": "https://www.cncpioneer.com/industries/railway",
       "noindex": false
     },
     {
@@ -2457,27 +2159,11 @@
       "noindex": false
     },
     {
-      "route": "/industries/satellites",
-      "title": "Satellite Component CNC Machining | CNCPioneer",
-      "description": "Satellite component CNC machining from CNCPioneer in China. Get quotes for custom spacecraft structures, housings, mechanisms, RF hardware and CubeSat parts.",
-      "h1": "Satellite Component CNC Machining",
-      "canonical": "https://www.cncpioneer.com/industries/satellites",
-      "noindex": false
-    },
-    {
       "route": "/industries/semiconductor",
       "title": "Semiconductor CNC Machining Services | CNCPioneer",
       "description": "Explore semiconductor cnc machining services for vacuum chambers, gas manifolds, and wafer handling parts, with material traceability and precision inspection.",
       "h1": "Semiconductor CNC Machining Services",
       "canonical": "https://www.cncpioneer.com/industries/semiconductor",
-      "noindex": false
-    },
-    {
-      "route": "/industries/server",
-      "title": "CNC Machining for Server & Data Center Hardware | CNCPioneer",
-      "description": "CNC machining for server and data center hardware, including cooling components, chassis parts, shielding hardware, and connector interfaces.",
-      "h1": "CNC Machining for Server & Data Center Hardware",
-      "canonical": "https://www.cncpioneer.com/industries/server",
       "noindex": false
     },
     {
@@ -2657,14 +2343,6 @@
       "noindex": false
     },
     {
-      "route": "/materials/nickel-swiss-machining",
-      "title": "Nickel Swiss Machining Service | CNCPioneer",
-      "description": "Discuss custom Nickel CNC parts with CNCPioneer. Share the drawing and quantity, and review alloy, bar-stock features, tooling access, and inspection.",
-      "h1": "Nickel Swiss Machining Service",
-      "canonical": "https://www.cncpioneer.com/materials/nickel-swiss-machining",
-      "noindex": false
-    },
-    {
       "route": "/materials/nitinol-cnc-machining",
       "title": "Nitinol CNC Machining Service | CNCPioneer",
       "description": "Request Nitinol CNC machining quotes from CNCPioneer in China. Share drawings, material condition, quantity and inspection needs for engineering review.",
@@ -2798,6 +2476,62 @@
       "description": "Discuss custom ULTEM CNC parts with CNCPioneer. Share the drawing and quantity, and review PEI grade, stock condition, mating interfaces, and inspection.",
       "h1": "Ultem CNC Machining Service",
       "canonical": "https://www.cncpioneer.com/materials/ultem-cnc-machining",
+      "noindex": false
+    },
+    {
+      "route": "/resources/case-studies/dual-pocket-fixture-plate",
+      "title": "Dual-Pocket Fixture Plate Machining Example | CNCPioneer",
+      "description": "Keep the tooling clear while the plate returns to the same location after changeover. Review illustrative drawing dimensions, fits and inspection checks.",
+      "h1": "Dual-Pocket Fixture Plate",
+      "canonical": "https://www.cncpioneer.com/resources/case-studies/dual-pocket-fixture-plate",
+      "noindex": false
+    },
+    {
+      "route": "/resources/case-studies/gripper-mounting-plate",
+      "title": "Gripper Mounting Plate Machining Example | CNCPioneer",
+      "description": "Position the gripper on its adapter without relying on screw clearance or excessive tightening. Review illustrative drawing dimensions, fits and inspection checks.",
+      "h1": "Gripper Mounting Plate",
+      "canonical": "https://www.cncpioneer.com/resources/case-studies/gripper-mounting-plate",
+      "noindex": false
+    },
+    {
+      "route": "/resources/case-studies",
+      "title": "CNC Machining Case Studies | CNCPioneer",
+      "description": "Explore six custom automation part examples with drawing dimensions, fit calculations and inspection plans for CNC machining.",
+      "h1": "Machining Case Studies",
+      "canonical": "https://www.cncpioneer.com/resources/case-studies",
+      "noindex": false
+    },
+    {
+      "route": "/resources/case-studies/matched-custom-gripper-fingers",
+      "title": "Matched Custom Gripper Fingers Machining Example | CNCPioneer",
+      "description": "Keep the picked workpiece centered and make the replacement finger pair fit the same mounting interface. Review illustrative drawing dimensions, fits and inspection checks.",
+      "h1": "Matched Custom Gripper Fingers",
+      "canonical": "https://www.cncpioneer.com/resources/case-studies/matched-custom-gripper-fingers",
+      "noindex": false
+    },
+    {
+      "route": "/resources/case-studies/precision-bearing-support-housing",
+      "title": "Precision Bearing Support Housing Machining Example | CNCPioneer",
+      "description": "Control the bearing support bore and its height from the machine mounting plane. Review illustrative drawing dimensions, fits and inspection checks.",
+      "h1": "Precision Bearing Support Housing",
+      "canonical": "https://www.cncpioneer.com/resources/case-studies/precision-bearing-support-housing",
+      "noindex": false
+    },
+    {
+      "route": "/resources/case-studies/press-fit-guide-bushing",
+      "title": "Press-Fit Bronze Guide Bushing Machining Example | CNCPioneer",
+      "description": "Check the shaft clearance in the installed bushing, where the fit matters. Review illustrative drawing dimensions, fits and inspection checks.",
+      "h1": "Press-Fit Bronze Guide Bushing",
+      "canonical": "https://www.cncpioneer.com/resources/case-studies/press-fit-guide-bushing",
+      "noindex": false
+    },
+    {
+      "route": "/resources/case-studies/shoulder-locating-pin",
+      "title": "Shoulder Locating Pin Machining Example | CNCPioneer",
+      "description": "Hold the pin in the base and let the fixture lift off the locating end. Review illustrative drawing dimensions, fits and inspection checks.",
+      "h1": "Shoulder Locating Pin",
+      "canonical": "https://www.cncpioneer.com/resources/case-studies/shoulder-locating-pin",
       "noindex": false
     },
     {

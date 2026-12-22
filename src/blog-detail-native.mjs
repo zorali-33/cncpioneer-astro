@@ -10,6 +10,7 @@ import { repairBlogArticleLinks, repairBlogLinkIds, repairBlogMedia } from "./bl
 import { applyReviewedInternalLinks } from "./blog-internal-links.mjs";
 import { blogConsolidatedArticles } from "./data/blogConsolidatedArticles.mjs";
 import { nativeBlogPosts } from './data/nativeBlogPosts.mjs';
+import { applyAutomationEditorialLinks, automationEditedBlogSlugs } from "./data/automationEditorialLinks.mjs";
 
 export const nativeStaticBlogSlugs = new Set([
   "5-axis-cnc-machining-manufacturers-in-china",
@@ -68,13 +69,13 @@ export function getBlogDetailEntries(pages) {
   return articles.map((article) => {
     const nativePost = nativeBlogPosts.find(post => post.slug === article.slug);
     if (nativePost) {
-      const articleHtml = prepareArticleHtml(nativePost.articleHtml, article.slug, true);
+      const articleHtml = applyAutomationEditorialLinks(prepareArticleHtml(nativePost.articleHtml, article.slug, true), article.slug) + '<p class="text-small">Application images are illustrative and AI-generated.</p>';
       const canonicalPath = `/blog/${article.slug}`;
       return {...article, detail: {
         slug: article.slug, authorSlug: article.authorSlug, contributors: [], title: `${nativePost.seoTitle || nativePost.title} | CNCPioneer`,
         articleTitle: nativePost.title, description: nativePost.description, ogDescription: nativePost.description,
         canonical: siteUrl + canonicalPath, canonicalPath,
-        publishedTime: nativePost.published, modifiedTime: nativePost.modifiedTime,
+        publishedTime: nativePost.published, modifiedTime: automationEditedBlogSlugs.includes(article.slug) ? "2026-12-18" : nativePost.modifiedTime,
         publishedDate: dateOnly(nativePost.published), publishedTimeLabel: formatTime(nativePost.published),
         image: nativePost.image, imageWidth: nativePost.imageWidth, imageHeight: nativePost.imageHeight, imageType: 'image/webp',
         readingTime: `${Math.ceil(cleanText(articleHtml).split(/\s+/).length / 200)} minutes`,
@@ -104,7 +105,7 @@ export function parseBlogDetail(html, article) {
   const ogDescription = seo.description || editorial?.description || decodeHtml(optionalMeta(html, "og:description") || description);
   const canonicalPath = `/blog/${article.slug}`;
   const publishedTime = optionalMeta(html, "article:published_time") || article.published;
-  const modifiedTime = (blogContextLinks[article.slug] ? "2026-10-23T00:00:00+08:00" : null) || ((blogContentAmendments[article.slug] || blogNextSteps[article.slug]) ? "2026-10-22T00:00:00+08:00" : null) || editorial?.modifiedTime || optionalMeta(html, "article:modified_time");
+  const modifiedTime = (automationEditedBlogSlugs.includes(article.slug) ? "2026-12-18" : null) || (blogContextLinks[article.slug] ? "2026-10-23T00:00:00+08:00" : null) || ((blogContentAmendments[article.slug] || blogNextSteps[article.slug]) ? "2026-10-22T00:00:00+08:00" : null) || editorial?.modifiedTime || optionalMeta(html, "article:modified_time");
   // The archive has already selected an existing article image when the old OG file is missing.
   const originalImage = optionalMeta(html, "og:image");
   const image = editorial?.image || article.image || originalImage;
@@ -116,7 +117,7 @@ export function parseBlogDetail(html, article) {
   const bodyClass = html.match(/<body[^>]*class="([^"]*)"/i)?.[1] || "blog-detail-page single single-post";
   const preparedHtml = prepareArticleHtml(editorial?.articleHtml || extractArticleHtml(html), article.slug, editorial?.reviewedTechnical);
   const amendedHtml = editorial?.reviewedTechnical ? preparedHtml : applyContextualBlogLinks(amendBlogContent(preparedHtml, article.slug), article.slug);
-  const articleHtml = repairBlogMedia(repairBlogLinkIds(amendedHtml), article.slug);
+  const articleHtml = applyAutomationEditorialLinks(repairBlogMedia(repairBlogLinkIds(amendedHtml), article.slug), article.slug);
   const tocItems = extractTocItems(articleHtml);
 
   return {

@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-07T07:04:42.625Z",
+  "generatedAt": "2026-12-18T09:05:04.747Z",
   "status": "pass",
-  "pages": 354,
-  "parts": 143,
+  "pages": 317,
+  "parts": 114,
   "categories": [
     {
       "id": "pins",
       "label": "Pins & Contacts",
-      "count": 27
+      "count": 19
     },
     {
       "id": "shafts",
       "label": "Shafts & Drive Components",
-      "count": 10
+      "count": 3
     },
     {
       "id": "bushings",
@@ -22,12 +22,12 @@
     {
       "id": "fittings",
       "label": "Fittings, Flanges & Valves",
-      "count": 20
+      "count": 17
     },
     {
       "id": "housings",
       "label": "Housings & Enclosures",
-      "count": 16
+      "count": 10
     },
     {
       "id": "fasteners",
@@ -37,12 +37,12 @@
     {
       "id": "structures",
       "label": "Structural & Motion Parts",
-      "count": 18
+      "count": 15
     },
     {
       "id": "components",
       "label": "Custom Machined Components",
-      "count": 37
+      "count": 35
     }
   ],
   "errors": []

@@ -8,6 +8,7 @@ export function getStaticPaths() {
 }
 
 const { item } = Astro.props;
+const related = machiningCases.filter(example => example.slug !== item.slug);
 const seo = {
   title: `${item.title} Machining Example | CNCPioneer`,
   description: item.summary + " Review illustrative drawing dimensions, fits and inspection checks.",
@@ -24,6 +25,7 @@ const seo = {
         <p class="case-label">Illustrative machining example</p>
         <h1>{item.title}</h1>
         <p>{item.summary}</p>
+        <p class="case-note text-small" style="margin-top: 12px">Example drawing limits and AI-generated inspection imagery.</p>
       </div>
     </header>
     <article class="case-shell case-detail">
@@ -58,7 +60,7 @@ const seo = {
       </section>
       <section class="case-image-section" aria-labelledby="case-images-title">
         <h2 id="case-images-title">Critical Inspection Points</h2>
-        <p class="case-note">AI-generated illustrations show where to measure. Limits and fits are illustrative.</p>
+        <p class="case-note">Drawing limits and inspection contact points</p>
         <div class="case-image-grid">
           {item.detailImages.map((detail) => {
             const image = `/assets/images/case-studies/${detail.file}.webp`;
@@ -98,6 +100,10 @@ const seo = {
           <div><dt>What to verify before release</dt><dd>{item.analysis.release}</dd></div>
         </dl>
         <a class="case-link" href={item.reference[0]}>{item.reference[1]} <span aria-hidden="true">→</span></a>
+      </section>
+      <section class="case-acceptance" aria-labelledby="related-cases-title">
+        <h2 id="related-cases-title">Related Automation Machining Examples</h2>
+        <ul>{related.map(example => <li><a href={`/resources/case-studies/${example.slug}`}>{example.title}</a></li>)}</ul>
       </section>
       <div class="case-rfq">
         <p>{item.quote}</p>

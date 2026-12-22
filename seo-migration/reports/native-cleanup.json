@@ -1,127 +1,127 @@
 {
-  "generatedAt": "2026-12-07T07:04:39.445Z",
-  "pages": 354,
+  "generatedAt": "2026-12-18T09:04:59.388Z",
+  "pages": 317,
   "nativeArchivePages": 20,
   "archives": [
     {
       "route": "/blog/page/2",
       "posts": 9,
       "stylesheets": 5,
-      "htmlBytes": 46353
+      "htmlBytes": 46015
     },
     {
       "route": "/blog/page/3",
       "posts": 9,
       "stylesheets": 5,
-      "htmlBytes": 46569
+      "htmlBytes": 46231
     },
     {
       "route": "/blog/page/4",
       "posts": 9,
       "stylesheets": 5,
-      "htmlBytes": 46098
+      "htmlBytes": 45760
     },
     {
       "route": "/blog/page/5",
       "posts": 9,
       "stylesheets": 5,
-      "htmlBytes": 45948
+      "htmlBytes": 45610
     },
     {
       "route": "/blog/page/6",
       "posts": 9,
       "stylesheets": 5,
-      "htmlBytes": 46724
+      "htmlBytes": 46386
     },
     {
       "route": "/blog/page/7",
       "posts": 9,
       "stylesheets": 5,
-      "htmlBytes": 46537
+      "htmlBytes": 46199
     },
     {
       "route": "/blog/page/8",
       "posts": 9,
       "stylesheets": 5,
-      "htmlBytes": 46394
+      "htmlBytes": 46056
     },
     {
       "route": "/blog/page/9",
       "posts": 9,
       "stylesheets": 5,
-      "htmlBytes": 45860
+      "htmlBytes": 45522
     },
     {
       "route": "/blog/page/10",
       "posts": 9,
       "stylesheets": 5,
-      "htmlBytes": 45603
+      "htmlBytes": 45265
     },
     {
       "route": "/blog/page/11",
       "posts": 5,
       "stylesheets": 5,
-      "htmlBytes": 40837
+      "htmlBytes": 40499
     },
     {
       "route": "/author/david-li",
       "posts": 9,
       "stylesheets": 5,
-      "htmlBytes": 44695
+      "htmlBytes": 44357
     },
     {
       "route": "/author/david-li/page/2",
       "posts": 9,
       "stylesheets": 5,
-      "htmlBytes": 46661
+      "htmlBytes": 46323
     },
     {
       "route": "/author/david-li/page/3",
       "posts": 3,
       "stylesheets": 5,
-      "htmlBytes": 39187
+      "htmlBytes": 38849
     },
     {
       "route": "/author/ryan-wang/page/2",
       "posts": 9,
       "stylesheets": 5,
-      "htmlBytes": 47506
+      "htmlBytes": 47168
     },
     {
       "route": "/author/ryan-wang/page/3",
       "posts": 9,
       "stylesheets": 5,
-      "htmlBytes": 47317
+      "htmlBytes": 46979
     },
     {
       "route": "/author/ryan-wang/page/4",
       "posts": 9,
       "stylesheets": 5,
-      "htmlBytes": 47484
+      "htmlBytes": 47146
     },
     {
       "route": "/author/ryan-wang/page/5",
       "posts": 9,
       "stylesheets": 5,
-      "htmlBytes": 47246
+      "htmlBytes": 46908
     },
     {
       "route": "/author/ryan-wang/page/6",
       "posts": 9,
       "stylesheets": 5,
-      "htmlBytes": 46487
+      "htmlBytes": 46149
     },
     {
       "route": "/author/ryan-wang/page/7",
       "posts": 9,
       "stylesheets": 5,
-      "htmlBytes": 46521
+      "htmlBytes": 46183
     },
     {
       "route": "/author/ryan-wang/page/8",
       "posts": 4,
       "stylesheets": 5,
-      "htmlBytes": 39902
+      "htmlBytes": 39564
     }
   ],
   "errors": []

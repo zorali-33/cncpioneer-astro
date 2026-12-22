@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import CompactQuoteForm from '../../components/native/CompactQuoteForm.astro';
+import { machiningCases } from "../../data/machiningCases.mjs";
 import { jsonLd } from '../../data/articleSchema.mjs';
 import { automationSeo, automationParts, automationBenefits, automationCapabilities, automationSteps, automationFaqs } from '../../data/automationContent.mjs';
 import '../../styles/automation-equipment.css';
@@ -11,7 +12,7 @@ const faqSchema = {'@context':'https://schema.org','@type':'FAQPage',mainEntity:
   <div class="automation-page">
     <section class="ae-hero" aria-labelledby="automation-title"><div class="ae-shell">
       <nav class="ae-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/industries">Industries</a><span aria-hidden="true">/</span><span aria-current="page">Automation Equipment Parts</span></nav>
-      <div class="ae-hero-grid"><div><p class="ae-kicker">AUTOMATION EQUIPMENT</p><h1 id="automation-title">Automation Equipment cnc machining services</h1><p class="ae-lead">Plates, brackets, shafts and fixtures for special-purpose machine builders. Bring your BOM together for a drawing-based machining review.</p><div class="ae-actions"><a class="ae-button" href="#rfq">Send Your BOM <span aria-hidden="true">→</span></a><a class="ae-button ae-outline" href="#parts">View Parts</a></div></div>
+      <div class="ae-hero-grid"><div><p class="ae-kicker">AUTOMATION EQUIPMENT</p><h1 id="automation-title">Automation Equipment cnc machining services</h1><p class="ae-lead">Plates, brackets, shafts and fixtures for special-purpose machine builders. Bring your BOM together for a drawing-based machining review.</p><div class="ae-actions"><a class="ae-button" href="#rfq">Send Your BOM <span aria-hidden="true">→</span></a><a class="ae-button ae-outline" href="#parts">View Parts</a></div><p class="caption" style="margin-top: 12px">Illustrative application imagery.</p></div>
         <figure><img class="hero-img" src="/assets/images/automation-parts-hero.webp" width="1200" height="900" alt="Representative plates, brackets, shafts and fixture components for custom automation equipment" loading="eager" fetchpriority="high" decoding="async" /></figure>
       </div>
     </div></section>
@@ -25,7 +26,11 @@ const faqSchema = {'@context':'https://schema.org','@type':'FAQPage',mainEntity:
           <a class="text-small" href={part.href}>{part.linkLabel} <span aria-hidden="true">→</span></a>
         </article>)}
       </div>
-      <p class="ae-image-note caption">AI-generated application images illustrate part types and workflows; they are not photographs of delivered projects.</p>
+      
+    </section>
+    <section class="ae-section ae-shell" aria-labelledby="ae-case-title">
+      <div class="ae-section-heading"><div><h2 id="ae-case-title">Machining Examples and Inspection</h2><p>Review the drawing limits, mating interfaces and proposed inspection checks for representative parts.</p></div><a class="ae-text-link" href="/resources/case-studies">View All Six Examples <span aria-hidden="true">→</span></a></div>
+      <div class="ae-benefits">{machiningCases.slice(0,3).map(item => <article><a href={`/resources/case-studies/${item.slug}`}><img src={item.image} alt={item.alt} width="800" height="600" loading="lazy" decoding="async"/><h3>{item.title}</h3></a><p>{item.summary}</p></article>)}</div>
     </section>
     <section class="ae-surface"><div class="ae-section ae-shell"><div class="ae-heading"><h2>Built for how machine builders buy</h2><p>Many different parts, a few of each, all needed for the same build.</p></div><div class="ae-benefits">{automationBenefits.map(item=><article><img src={`/assets/images/${item.image}.webp`} width="900" height="600" alt={item.alt} loading="lazy" decoding="async"/><h3>{item.title}</h3><p>{item.text}</p></article>)}</div></div></section>
     <section class="ae-section ae-shell ae-capabilities" aria-labelledby="capabilities-title"><figure><img src="/assets/images/cnc-machining-centers-equipment-photo.webp" width="733" height="549" alt="CNC machining centers documented in the factory equipment portfolio" loading="lazy" decoding="async"/><figcaption>Factory equipment photograph · CNC machining centers</figcaption></figure><div><h2 id="capabilities-title">Capabilities at a glance</h2><p>Match the machining route to the interfaces, materials and finishes your assembly needs.</p><dl>{automationCapabilities.map(([label,value])=><div><dt>{label}</dt><dd>{value}</dd></div>)}</dl><a class="ae-text-link" href="/resources/equipment-list">View equipment documentation <span aria-hidden="true">→</span></a></div></section>

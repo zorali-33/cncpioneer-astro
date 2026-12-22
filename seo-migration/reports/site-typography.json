@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-07T07:04:41.819Z",
+  "generatedAt": "2026-12-18T09:05:03.597Z",
   "status": "pass",
-  "pages": 354,
-  "stylesheets": 21,
-  "fontDeclarations": 4061,
-  "headingDeclarations": 729,
+  "pages": 317,
+  "stylesheets": 22,
+  "fontDeclarations": 3579,
+  "headingDeclarations": 611,
   "fontFaces": [
     {
       "file": "D:\\cncpioneer.com-astro\\dist\\brand-theme.css",

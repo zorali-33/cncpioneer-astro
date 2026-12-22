@@ -1,7 +1,7 @@
 # T11 Site Indexing Assets
 
 Status: complete
-Date: 2026-12-07 07:04:30
+Date: 2026-12-18 09:04:40
 
 ## Scope
 
@@ -9,8 +9,8 @@ Generated production indexing assets from the built `dist` directory.
 
 ## Summary
 
-- HTML index pages scanned: 353
-- URLs included in sitemap: 352
+- HTML index pages scanned: 316
+- URLs included in sitemap: 315
 - URLs excluded from sitemap: 1
 - Robots file: `dist/robots.txt`
 - Sitemap file: `dist/sitemap.xml`

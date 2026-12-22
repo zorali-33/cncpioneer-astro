@@ -14,7 +14,7 @@ export const threeAxisDesignBlogPost = {
 <p>A useful 3-axis design review follows the part through the machine: where the stock sits, how the tool approaches, which features get cut together and what changes after the flip. Do this before tightening tolerances or signing off the drawing.</p>
 <figure>
   <img src="/assets/images/three-axis-guides/three-axis-design-pocketed-block.webp" width="1200" height="800" alt="Machined aluminum block with an open pocket, radiused internal corners and mounting holes" loading="eager" fetchpriority="high" decoding="async">
-  <figcaption>The pocket, corner radii and mounting holes can be reviewed from the same tool approach. AI-generated illustration.</figcaption>
+  <figcaption>The pocket, corner radii and mounting holes can be reviewed from the same tool approach.</figcaption>
 </figure>
 <h2 id="tool-approach">Check the whole tool from the approach direction</h2>
 <p>In a <a href="/services/3-axis-cnc-machining">3-axis milling setup</a>, the workpiece stays in a fixed orientation. View the part along the spindle axis and mark the features you can reach. Next, look from the side. Check for lips, bosses or tall walls that could interfere with the tool holder. A side-facing hole usually needs another orientation. An undercut may be possible with a suitable cutter and entry path, but you need room to bring that cutter into and out of the feature.</p>
@@ -25,14 +25,14 @@ export const threeAxisDesignBlogPost = {
 <p>For deep pockets, the deciding dimension is often the reach required by the narrowest feature at the bottom. A generous opening can admit a more rigid tool. A tiny slot in a deep floor can undo that advantage. Look at moving the slot up, opening its ends or making the pocket shallower if the assembly permits. Xometry's <a href="https://xometry.pro/en-uk/articles/cnc-machining-design-tips/">design tips for machined parts</a> give additional examples of how deep cavities and tight radii constrain tooling.</p>
 <figure>
   <img src="/assets/images/three-axis-guides/three-axis-design-tool-clearance.webp" width="1200" height="800" alt="End mill extending below a wider tool holder over a pocketed block" loading="lazy" decoding="async">
-  <figcaption>Reach includes space for the shank and holder as the cutting edge moves down the pocket. AI-generated illustration.</figcaption>
+  <figcaption>Reach includes space for the shank and holder as the cutting edge moves down the pocket.</figcaption>
 </figure>
 <h2 id="holes-and-threads">Make hole requirements unambiguous</h2>
 <p>For a blind tapped hole, give the thread designation and the minimum usable thread depth. The drill may need to go deeper than that depth to leave room for the drill point, threading tool and chips. If the wall behind the hole limits depth, show that limit on the section view. A flat-bottomed blind hole is a separate manufacturing requirement, so call it out only where the assembly needs it.</p>
 <p>Tell the shop which holes locate a pin and which simply clear a screw. Give the finished size and position for a locating bore, including any change after coating. Ordinary fastener holes can follow the drawing's general tolerances where the assembly allows. When <a href="/blog/cnc-drilling">drilling through a plate</a>, mark the exit edge if a burr there would prevent the part from seating.</p>
 <figure>
   <img src="/assets/images/three-axis-guides/three-axis-design-blind-holes.webp" width="1200" height="800" alt="Aluminum block with counterbored and threaded hole features beside a cap screw" loading="lazy" decoding="async">
-  <figcaption>Counterbore depth, thread engagement and remaining material serve different functions on the drawing. AI-generated illustration.</figcaption>
+  <figcaption>Counterbore depth, thread engagement and remaining material serve different functions on the drawing.</figcaption>
 </figure>
 <h2 id="clamp-and-flip">Plan the clamp and the flip together</h2>
 <p>A plate can measure flat while clamped and spring back when released. Thin walls can also move as material comes off or under clamp load. Give the supplier a place to hold and support the stock near the cut. Point out thin arms, finished faces that must stay free of marks and how you expect flatness to be checked. If stock is removed mainly from one side, discuss roughing and finishing in separate stages before prescribing a final inspection fixture.</p>

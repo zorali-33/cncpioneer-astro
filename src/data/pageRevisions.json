@@ -1,6 +1,35 @@
 {
   "revisions": [
     {
+      "date": "2026-12-18",
+      "reason": "Published six illustrative automation machining cases and reviewed contextual links in relevant engineering articles.",
+      "routes": [
+        "/resources/case-studies",
+        "/resources/case-studies/dual-pocket-fixture-plate",
+        "/resources/case-studies/shoulder-locating-pin",
+        "/resources/case-studies/press-fit-guide-bushing",
+        "/resources/case-studies/matched-custom-gripper-fingers",
+        "/resources/case-studies/gripper-mounting-plate",
+        "/resources/case-studies/precision-bearing-support-housing",
+        "/industries/automation-equipment",
+        "/resources",
+        "/blog/3-axis-cnc-machining-design-guide",
+        "/blog/3-axis-vs-5-axis-cnc-machining",
+        "/blog/cnc-locating-pins",
+        "/blog/cnc-drilling",
+        "/blog/cnc-boring",
+        "/blog/cnc-precision-parts",
+        "/blog/cnc-machining-costs",
+        "/blog/low-volume-cnc-machining",
+        "/blog/cnc-machining-robot-parts",
+        "/blog/cnc-machining-quality-testing",
+        "/blog/automation-parts-supplied-inspected-as-sets",
+        "/blog/automation-parts-one-supplier-or-several",
+        "/blog/parts-suitable-for-3-axis-cnc-machining",
+        "/blog/spm-machined-vs-bought-parts"
+      ]
+    },
+    {
       "date": "2026-12-03",
       "reason": "Clarified EV charging component scope and inspection requirements, added contextual milling links, and refined two editorial title tags.",
       "routes": [

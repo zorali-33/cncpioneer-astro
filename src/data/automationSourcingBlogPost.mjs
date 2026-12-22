@@ -27,7 +27,7 @@ export const automationSourcingBlogPost = {
   articleHtml: `
 <figure>
   <img src="/assets/images/automation-assembly-station-parts.webp" width="1200" height="800" alt="Automation assembly station with a machined base plate, fixture nest, gripper fingers and sensor brackets" loading="eager" fetchpriority="high" decoding="async">
-  <figcaption>Machined parts for an assembly station. AI-generated illustration.</figcaption>
+  <figcaption>Machined parts for an assembly station.</figcaption>
 </figure>
 <p>The plate is on the bench, the nest has arrived, and both suppliers have sent inspection reports. But the nest binds on the dowels when the fitter goes to install it. Now someone has to check the hole patterns against the assembly drawing and decide who needs to rework what.</p>
 <p><strong>Keep parts on one order when you want the shop to check them together.</strong> Split out parts when a specialist can meet a process or delivery requirement and you have someone lined up to check the fit. Make that decision on the BOM before sending out the RFQ.</p>
@@ -38,7 +38,7 @@ export const automationSourcingBlogPost = {
 <p>For a dowelled nest, each shop can measure its hole pattern to the drawing. If you need the supplier to verify that the actual nest seats on the actual plate, ask for a trial fit on the order. Give the shop the dowels or specify which ones to use. Say whether the fit is checked after finishing and what record you want back.</p>
 <figure>
   <img src="/assets/images/automation-fixture-plate-fit-check.webp" width="1050" height="700" alt="Technician positioning a machined nest over two locating dowels on a tooling plate" loading="lazy" decoding="async">
-  <figcaption>Positioning a nest over the locating dowels before a trial fit. AI-generated illustration.</figcaption>
+  <figcaption>Positioning a nest over the locating dowels before a trial fit.</figcaption>
 </figure>
 <table>
   <thead><tr><th scope="col">Parts</th><th scope="col">Acceptance check</th><th scope="col">What to quote together</th></tr></thead>
@@ -60,7 +60,7 @@ export const automationSourcingBlogPost = {
 <p>Give each shop its drawing revisions on the purchase order. If the bearing changes, review both drawings and make sure both suppliers have the updated issue before they continue work. Keep the dates for each delivery against the assembly schedule so you can see which late part will hold up the build.</p>
 <figure>
   <img src="/assets/images/automation-shaft-and-sensor-brackets.webp" width="1050" height="700" alt="Ground guide shaft on V-blocks with separate trays of machined brackets and gripper fingers" loading="lazy" decoding="async">
-  <figcaption>A ground shaft and separate batches of brackets and fingers at a receiving bench. AI-generated illustration.</figcaption>
+  <figcaption>A ground shaft and separate batches of brackets and fingers at a receiving bench.</figcaption>
 </figure>
 
 <h2>Example order for one assembly station</h2>

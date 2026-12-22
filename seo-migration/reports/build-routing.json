@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-07T07:04:34.079Z",
+  "generatedAt": "2026-12-18T09:04:48.840Z",
   "permanentRedirects": 38,
-  "removedRoutes": 60,
-  "notFoundVariants": 180,
+  "removedRoutes": 105,
+  "notFoundVariants": 315,
   "families": [
     {
       "route": "/author/david-li",
@@ -56,8 +56,8 @@
     },
     {
       "route": "/custom-cnc-parts",
-      "pages": 6,
-      "items": 143
+      "pages": 5,
+      "items": 114
     }
   ],
   "errors": []

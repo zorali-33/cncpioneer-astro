@@ -1,6 +1,7 @@
 import { nativeParts } from "./data/nativeParts.mjs";
 import { productContent } from "./data/productContent.mjs";
 import { nativeMaterials } from "./data/nativeMaterials.mjs";
+import { machiningCases } from "./data/machiningCases.mjs";
 import { industryCards } from "./data/industryNavigation.mjs";
 import { isRetiredProduct } from "./data/productRedirects.mjs";
 import {blogCategories,blogCategoryFor} from './data/blogCategories.mjs';
@@ -28,6 +29,8 @@ export function buildSearchIndex(articles = []) {
     { title: "CNC Machining Services", href: "/services", type: "services", description: "Explore machining processes and discuss your drawing requirements." },
     { title: "CNC Machining Materials", href: "/materials", type: "materials", description: "Explore aluminum, stainless steel, titanium, brass and engineering plastics." },
     { title: "Industries We Serve", href: "/industries", type: "industries", description: "Explore CNC machining for automation, robotics, semiconductor, electronics, medical and industrial equipment." },
+    { title: "Machining Case Studies", href: "/resources/case-studies", type: "resources", description: "Six representative custom automation part examples with drawing and inspection plans." },
+    ...machiningCases.map(item => ({title:item.title,href:`/resources/case-studies/${item.slug}`,type:"resources",description:item.summary,keywords:item.application+" automation inspection"})),
     { title: "Resources & Engineering Guides", href: "/resources", type: "resources", description: "Machining resources, design guidance and answers to common questions." },
     { title: "CNC Machining FAQ", href: "/resources/faqs", type: "resources", description: "Questions about drawings, materials, quotations, manufacturing and inspection." },
     { title: "Equipment List", href: "/resources/equipment-list", type: "resources", description: "Download equipment and inspection lists grouped by CNC turning and milling and Swiss machining services.", keywords: "equipment machines machine list CNC turning milling mill turn Swiss machining lathe measurement metrology inspection PDF" },

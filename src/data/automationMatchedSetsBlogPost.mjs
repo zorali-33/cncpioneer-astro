@@ -26,7 +26,7 @@ export const automationMatchedSetsBlogPost = {
   imageWidth: 1200,
   imageHeight: 800,
   articleHtml: `
-<figure><img src="/assets/images/automation-split-housing-matched-set.webp" width="1200" height="800" alt="Machined split bearing housing base and removable cap with their fasteners and locating dowels" loading="eager" fetchpriority="high" decoding="async"><figcaption>A split housing base and cap. AI-generated illustration.</figcaption></figure>
+<figure><img src="/assets/images/automation-split-housing-matched-set.webp" width="1200" height="800" alt="Machined split bearing housing base and removable cap with their fasteners and locating dowels" loading="eager" fetchpriority="high" decoding="async"><figcaption>A split housing base and cap.</figcaption></figure>
 <p>A purchase order can list a housing base and cap on separate lines while still requiring them to stay together through machining, inspection and packing. If the bore is finished with the two pieces bolted together, receiving needs to know which cap belongs to which base.</p>
 <p>Other parts need a different arrangement. A pair of gripper fingers may need a trial with a sample workpiece, while replacement fixture nests may be required to fit every base already in service. The RFQ should state the pairing or interchangeability requirement before the shop quotes.</p>
 
@@ -52,7 +52,7 @@ export const automationMatchedSetsBlogPost = {
 <p>A finger pair can be checked for its contact with a sample component, opening clearance and release at the specified jaw position. To quote that work, the shop needs the gripper model, current workpiece revision and an actual sample or agreed gauge.</p>
 <p>Record mounting adjustments used during the trial. If the fingers are intended for several identical grippers, state whether acceptance covers the supplied gripper only or includes a defined interchangeability check.</p>
 <p>A stationary trial establishes contact and clearance under its recorded conditions. A requirement to hold the part during machine movement needs its own operating conditions and acceptance criteria. Finger length and load limits should follow the selected gripper's documentation. <a href="https://schunk.com/us/en/gripping-systems/parallel-gripper/wsg/wsg-050-110-b/p/000000000000306120" target="_blank" rel="noopener noreferrer">Manufacturer technical reference</a>.</p>
-<figure><img src="/assets/images/automation-matched-gripper-fingers.webp" width="1200" height="800" alt="Two custom machined fingers mounted on a parallel gripper around a sample workpiece" loading="lazy" decoding="async"><figcaption>Gripper fingers shown with a sample workpiece. AI-generated illustration.</figcaption></figure>
+<figure><img src="/assets/images/automation-matched-gripper-fingers.webp" width="1200" height="800" alt="Two custom machined fingers mounted on a parallel gripper around a sample workpiece" loading="lazy" decoding="async"><figcaption>Gripper fingers shown with a sample workpiece.</figcaption></figure>
 
 <h2>Decide how replacement nests will fit</h2>
 <p>Suppose, as an example, a builder orders two fixture bases and two nests, then plans to buy replacement nests later. Checking base A with nest A and base B with nest B verifies those two combinations. The builder still needs an agreed way to accept a new nest for either base.</p>
@@ -67,7 +67,7 @@ export const automationMatchedSetsBlogPost = {
 <h2>Specify the delivered condition and packing</h2>
 <p>Identify which checks take place after coating, plating, heat treatment or other outside processing. If the order requires a final trial assembly, state the condition in which the pieces will be checked and whether they ship assembled or separated for protection.</p>
 <p>At receiving, the report and packing list should let someone find every piece of the checked set. Include the part numbers, drawing revisions, set ID, any selected shims and the hardware required by the order. Separately protected pieces can share a clearly identified package.</p>
-<figure><img src="/assets/images/automation-fixture-set-packing.webp" width="1200" height="800" alt="Fixture base, locating nest and mounting screws protected in separate foam pockets within one shipping box" loading="lazy" decoding="async"><figcaption>A fixture set grouped in protective packaging. AI-generated illustration.</figcaption></figure>
+<figure><img src="/assets/images/automation-fixture-set-packing.webp" width="1200" height="800" alt="Fixture base, locating nest and mounting screws protected in separate foam pockets within one shipping box" loading="lazy" decoding="async"><figcaption>A fixture set grouped in protective packaging.</figcaption></figure>
 
 <h2>Example purchase-order note</h2>
 <p>For a fixture base and nest, an order note could read as follows.</p>
